@@ -1,0 +1,166 @@
+export type SearchItem = {
+    label: string;
+    href: string;
+    category: string;
+    description: string;
+    keywords: string[];
+};
+
+export const siteSearchItems: SearchItem[] = [
+    {
+        label: 'Lục Phong',
+        href: '/nhan-vat/luc-phong',
+        category: 'Nhân vật',
+        description: 'Nhân vật chính của Phàm Nhân Tu Tiên',
+        keywords: ['luc phong', 'pham nhan tu tien', 'nguyen anh', 'tinh nguyet mon']
+    },
+    {
+        label: 'Lâm Bạch',
+        href: '/nhan-vat/lam-bach',
+        category: 'Nhân vật',
+        description: 'Nhân vật mẫu cho Võ Động Càn Khôn',
+        keywords: ['lam bach', 'vo dong can khoan', 'tao hoa canh']
+    },
+    {
+        label: 'Dương Vân',
+        href: '/nhan-vat/duong-van',
+        category: 'Nhân vật',
+        description: 'Nhân vật phụ từ Đấu Phá Thương Khung',
+        keywords: ['duong van', 'dau pha thuong khung', 'au tuong']
+    },
+    {
+        label: 'Phàm Nhân Tu Tiên',
+        href: '/bo-truyen',
+        category: 'Bộ truyện',
+        description: 'Mẫu bộ truyện tu tiên kinh điển để test giao diện',
+        keywords: ['pham nhan tu tien', 'han lap', 'tien hiep', 'bo truyen']
+    },
+    {
+        label: 'Võ Động Càn Khôn',
+        href: '/bo-truyen',
+        category: 'Bộ truyện',
+        description: 'Bộ truyện mẫu thứ hai để kiểm tra lọc và gợi ý',
+        keywords: ['vo dong can khoan', 'linh dao', 'canh gioi', 'bo truyen']
+    },
+    {
+        label: 'Đấu Phá Thương Khung',
+        href: '/bo-truyen',
+        category: 'Bộ truyện',
+        description: 'Bộ truyện mẫu thứ ba với nhịp phát triển nhanh',
+        keywords: ['dau pha thuong khung', 'danh sach', 'bo truyen']
+    },
+    {
+        label: 'Kim Đan',
+        href: '/canh-gioi',
+        category: 'Cảnh giới',
+        description: 'Cảnh giới trung gian trong tu luyện',
+        keywords: ['kim dan', 'canh gioi', 'tu tien']
+    },
+    {
+        label: 'Nguyên Anh',
+        href: '/canh-gioi',
+        category: 'Cảnh giới',
+        description: 'Mốc đột phá quan trọng của nhiều hệ thống tu luyện',
+        keywords: ['nguyen anh', 'canh gioi', 'dot pha']
+    },
+    {
+        label: 'Luyện Khí',
+        href: '/canh-gioi',
+        category: 'Cảnh giới',
+        description: 'Mẫu cảnh giới nhập môn để test dạng lộ trình',
+        keywords: ['luyen khi', 'canh gioi', 'nhap mon']
+    },
+    {
+        label: 'Linh Căn',
+        href: '/thuat-ngu',
+        category: 'Thuật ngữ',
+        description: 'Khái niệm nhập môn của tiên hiệp',
+        keywords: ['linh can', 'thuat ngu', 'tu tien']
+    },
+    {
+        label: 'Thần Thức',
+        href: '/thuat-ngu',
+        category: 'Thuật ngữ',
+        description: 'Năng lực cảm nhận và điều khiển bằng ý niệm',
+        keywords: ['than thuc', 'thuat ngu', 'tu tien']
+    },
+    {
+        label: 'Pháp Bảo',
+        href: '/thuat-ngu',
+        category: 'Thuật ngữ',
+        description: 'Vật phẩm, trang bị hoặc pháp khí trong thế giới tu tiên',
+        keywords: ['phap bao', 'phap khi', 'trang bi']
+    }
+];
+
+export const sampleSections = {
+    boTruyen: [
+        {
+            title: 'Phàm Nhân Tu Tiên',
+            slug: 'pham-nhan-tu-tien',
+            tagline: 'Con đường tu tiên của phàm nhân',
+            description: 'Mẫu bộ truyện tiêu biểu, gắn với nhân vật Lục Phong để test kết nối giữa các trang.',
+            stats: ['24 quyển', 'Hàn Mạc', 'Dị giới tu tiên'],
+            highlights: ['Tông môn', 'Cơ duyên', 'Tu vi tăng tiến']
+        },
+        {
+            title: 'Võ Động Càn Khôn',
+            slug: 'vo-dong-can-khon',
+            tagline: 'Thiên hướng tăng trưởng sức mạnh',
+            description: 'Bộ truyện mẫu có nhịp chiến đấu nhanh, hợp để kiểm tra layout thẻ và text dài.',
+            stats: ['18 quyển', 'Lâm Động', 'Thượng cổ truyền thừa'],
+            highlights: ['Tổ phù', 'Cổ tộc', 'Đột phá']
+        },
+        {
+            title: 'Đấu Phá Thương Khung',
+            slug: 'dau-pha-thuong-khung',
+            tagline: 'Dòng tu luyện kinh điển nhiều điểm nhấn',
+            description: 'Dùng để test danh sách, thẻ tag và độ dài mô tả trên mobile.',
+            stats: ['19 quyển', 'Tiêu Viêm', 'Dị hỏa'],
+            highlights: ['Dị hỏa', 'Gia tộc', 'Đan dược']
+        }
+    ],
+    canhGioi: [
+        {
+            title: 'Luyện Khí',
+            slug: 'luyen-khi',
+            description: 'Giai đoạn nhập môn, tập trung rèn nền tảng cơ bản của người tu hành.',
+            level: 'Sơ khởi',
+            note: 'Phù hợp để kiểm tra danh sách ngắn và thẻ mô tả.'
+        },
+        {
+            title: 'Kim Đan',
+            slug: 'kim-dan',
+            description: 'Mốc ngưng tụ đạo cơ, thường là bước ngoặt trong phần giữa của truyện.',
+            level: 'Trung kỳ',
+            note: 'Dùng để test badge và trạng thái nổi bật.'
+        },
+        {
+            title: 'Nguyên Anh',
+            slug: 'nguyen-anh',
+            description: 'Tầng cao của nhiều hệ thống tu luyện, thể hiện bước nhảy về thần thức và pháp lực.',
+            level: 'Cao kỳ',
+            note: 'Mẫu rất hợp cho mô tả dài hơn trên mobile.'
+        }
+    ],
+    thuatNgu: [
+        {
+            title: 'Linh Căn',
+            slug: 'linh-can',
+            description: 'Tư chất tu luyện, ảnh hưởng mạnh đến tốc độ hấp thụ linh khí.',
+            synonym: 'Tư chất'
+        },
+        {
+            title: 'Thần Thức',
+            slug: 'than-thuc',
+            description: 'Sức mạnh tinh thần dùng để dò xét, điều khiển pháp bảo và hỗ trợ chiến đấu.',
+            synonym: 'Tinh thần lực'
+        },
+        {
+            title: 'Pháp Bảo',
+            slug: 'phap-bao',
+            description: 'Vũ khí hoặc vật phẩm được luyện chế, mang sức mạnh hỗ trợ tu hành.',
+            synonym: 'Trang bị'
+        }
+    ]
+};

@@ -4,13 +4,13 @@ import LayoutComp from '../../layouts/Layout.astro';
 export const Layout = LayoutComp;
 // 1. Hàm getStaticPaths sinh đường dẫn tĩnh
 export async function getStaticPaths() {
-  const cacNhanVat = await getCollection('nhanVat');
-  console.log(cacNhanVat);
-  return cacNhanVat.map(nhanVat => ({
-    // Astro v6 sử dụng nhanVat.id làm định danh mặc định cho file (thay vì .slug)
-    params: { slug: nhanVat.id }, 
-    props: { nhanVat },
-  }));
+    const cacNhanVat = await getCollection('nhanVat');
+    console.log(cacNhanVat);
+    return cacNhanVat.map((nhanVat) => ({
+        // Astro v6 sử dụng nhanVat.id làm định danh mặc định cho file (thay vì .slug)
+        params: { slug: nhanVat.id },
+        props: { nhanVat }
+    }));
 }
 
 // 2. Lấy dữ liệu ra
@@ -18,147 +18,204 @@ const { nhanVat } = Astro.props;
 
 // Kiểm tra nhanh xem data có tồn tại không để tránh lỗi nát trang
 if (!nhanVat) {
-  return Astro.redirect('/404');
+    return Astro.redirect('/404');
 }
 
 // Cách render nội dung Markdown mới của Astro v6
 const { Content } = await render(nhanVat);
 ---
+
 <Layout title={nhanVat.data.ten}>
-  <main class="container">
+    <main class="page-shell">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb surface">
+            <a href="/">Trang chủ</a> ›
+            <a href="/nhan-vat">Nhân vật</a> ›
+            <span>{nhanVat.data.ten}</span>
+        </nav>
 
-    <!-- Breadcrumb -->
-    <nav class="breadcrumb">
-      <a href="/">Trang chủ</a> ›
-      <a href="/nhan-vat">Nhân vật</a> ›
-      <span>{nhanVat.data.ten}</span>
-    </nav>
+        <div class="layout">
+            <!-- Sidebar thông tin -->
+            <aside class="sidebar surface">
+                <div class="avatar-lg">
+                    {nhanVat.data.ten.charAt(0)}
+                </div>
+                <h1>{nhanVat.data.ten}</h1>
+                <p class="bo-truyen">{nhanVat.data.boTruyen}</p>
 
-    <div class="layout">
+                <div class="tags">
+                    {nhanVat.data.tags.map((tag) => <span class="tag">{tag}</span>)}
+                </div>
 
-      <!-- Sidebar thông tin -->
-      <aside class="sidebar">
-        <div class="avatar-lg">
-          {nhanVat.data.ten.charAt(0)}
+                <table class="info-table">
+                    <tr>
+                        <td class="label">Cảnh giới</td>
+                        <td>{nhanVat.data.canhGioi}</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Xuất thân</td>
+                        <td>{nhanVat.data.xuatThan}</td>
+                    </tr>
+                    {
+                        nhanVat.data.monPhai && (
+                            <tr>
+                                <td class="label">Môn phái</td>
+                                <td>{nhanVat.data.monPhai}</td>
+                            </tr>
+                        )
+                    }
+                </table>
+            </aside>
+
+            <!-- Nội dung markdown -->
+            <article class="content surface markdown">
+                <Content />
+            </article>
         </div>
-        <h1>{nhanVat.data.ten}</h1>
-        <p class="bo-truyen">{nhanVat.data.boTruyen}</p>
-
-        <div class="tags">
-          {nhanVat.data.tags.map(tag => (
-            <span class="tag">{tag}</span>
-          ))}
-        </div>
-
-        <table class="info-table">
-          <tr>
-            <td class="label">Cảnh giới</td>
-            <td>{nhanVat.data.canhGioi}</td>
-          </tr>
-          <tr>
-            <td class="label">Xuất thân</td>
-            <td>{nhanVat.data.xuatThan}</td>
-          </tr>
-          {nhanVat.data.monPhai && (
-            <tr>
-              <td class="label">Môn phái</td>
-              <td>{nhanVat.data.monPhai}</td>
-            </tr>
-          )}
-        </table>
-      </aside>
-
-      <!-- Nội dung markdown -->
-      <article class="content">
-        <Content />
-      </article>
-
-    </div>
-  </main>
+    </main>
 </Layout>
 
 <style>
-  .container { max-width: 1000px; margin: 40px auto; padding: 0 24px; }
+    .breadcrumb {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        padding: 0.8rem 1rem;
+        border-radius: 999px;
+        font-size: 0.9rem;
+        color: rgba(98, 74, 48, 0.82);
+        margin-bottom: 1.25rem;
+    }
 
-  .breadcrumb { font-size: 13px; color: #6b6b8a; margin-bottom: 28px; }
-  .breadcrumb a { color: #8888aa; text-decoration: none; }
-  .breadcrumb a:hover { color: #c084fc; }
-  .breadcrumb span { color: #c084fc; }
+    .breadcrumb a {
+        color: #8a5d14;
+    }
+    .breadcrumb span {
+        color: #4c3826;
+    }
 
-  .layout {
-    display: grid;
-    grid-template-columns: 240px 1fr;
-    gap: 32px;
-    align-items: start;
-  }
+    .layout {
+        display: grid;
+        grid-template-columns: minmax(240px, 280px) minmax(0, 1fr);
+        gap: 1.25rem;
+        align-items: start;
+    }
 
-  /* Sidebar */
-  .sidebar {
-    background: #1a1a2e;
-    border: 1px solid #2a2a4e;
-    border-radius: 12px;
-    padding: 24px;
-    text-align: center;
-    position: sticky;
-    top: 80px;
-  }
+    /* Sidebar */
+    .sidebar {
+        padding: 1.25rem;
+        text-align: center;
+        position: sticky;
+        top: 6.25rem;
+    }
 
-  .avatar-lg {
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
-    background: #2a1a4e;
-    border: 3px solid #c084fc;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 32px;
-    font-weight: 600;
-    color: #c084fc;
-    margin: 0 auto 16px;
-  }
+    .avatar-lg {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, rgba(215, 180, 106, 0.24), rgba(233, 204, 140, 0.18));
+        border: 1px solid rgba(161, 110, 32, 0.18);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 32px;
+        font-weight: 600;
+        color: #7f541a;
+        margin: 0 auto 16px;
+    }
 
-  .sidebar h1 { font-size: 20px; color: #e2c97e; margin-bottom: 4px; }
-  .bo-truyen { font-size: 12px; color: #8888aa; margin-bottom: 14px; }
+    .sidebar h1 {
+        font-size: 1.35rem;
+        color: #4c3826;
+        margin-bottom: 0.35rem;
+    }
+    .bo-truyen {
+        font-size: 0.84rem;
+        color: #77634f;
+        margin-bottom: 0.9rem;
+    }
 
-  .tags { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin-bottom: 16px; }
-  .tag {
-    font-size: 11px;
-    padding: 3px 10px;
-    border-radius: 20px;
-    background: #1e1235;
-    color: #c084fc;
-    border: 1px solid #3a2a5e;
-  }
+    .tags {
+        display: flex;
+        gap: 0.45rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+    .tag {
+        font-size: 0.72rem;
+        padding: 0.25rem 0.6rem;
+        border-radius: 20px;
+        background: rgba(207, 162, 72, 0.12);
+        color: #8a5d14;
+        border: 1px solid rgba(161, 110, 32, 0.16);
+    }
 
-  .info-table { width: 100%; font-size: 13px; text-align: left; }
-  .info-table tr { border-bottom: 1px solid #2a2a3e; }
-  .info-table tr:last-child { border: none; }
-  .info-table td { padding: 8px 4px; color: #e2e2f0; }
-  .info-table .label { color: #6b6b8a; width: 80px; }
+    .info-table {
+        width: 100%;
+        font-size: 0.93rem;
+        text-align: left;
+        border-collapse: collapse;
+    }
+    .info-table tr {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .info-table tr:last-child {
+        border: none;
+    }
+    .info-table td {
+        padding: 0.75rem 0.25rem;
+        color: #4f3b28;
+        vertical-align: top;
+    }
+    .info-table .label {
+        color: rgba(98, 74, 48, 0.72);
+        width: 5rem;
+    }
 
-  /* Nội dung markdown */
-  .content {
-    background: #1a1a2e;
-    border: 1px solid #2a2a4e;
-    border-radius: 12px;
-    padding: 32px;
-  }
+    /* Nội dung markdown */
+    .content {
+        padding: clamp(1.1rem, 2.5vw, 2rem);
+    }
 
-  .content :global(h2) {
-    font-size: 18px;
-    color: #e2c97e;
-    margin: 24px 0 12px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid #2a2a3e;
-  }
-  .content :global(p) { color: #c0c0d8; line-height: 1.8; margin-bottom: 14px; }
-  .content :global(ul) { padding-left: 20px; color: #c0c0d8; line-height: 2; }
-  .content :global(strong) { color: #e2c97e; }
+    .content :global(h2) {
+        font-size: 1.15rem;
+        color: #5b4025;
+        margin: 1.5rem 0 0.75rem;
+        padding-bottom: 8px;
+        border-bottom: 1px solid rgba(161, 110, 32, 0.12);
+    }
+    .content :global(p) {
+        color: #4f3b28;
+        line-height: 1.8;
+        margin-bottom: 0.9rem;
+    }
+    .content :global(ul) {
+        padding-left: 1.25rem;
+        color: #4f3b28;
+        line-height: 1.9;
+    }
+    .content :global(strong) {
+        color: #7c5318;
+    }
+    .content :global(a) {
+        color: #8a5d14;
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+    }
 
-  /* Responsive mobile */
-  @media (max-width: 640px) {
-    .layout { grid-template-columns: 1fr; }
-    .sidebar { position: static; }
-  }
+    /* Responsive mobile */
+    @media (max-width: 640px) {
+        .layout {
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+        .sidebar {
+            position: static;
+        }
+        .breadcrumb {
+            width: 100%;
+            border-radius: 1rem;
+        }
+    }
 </style>

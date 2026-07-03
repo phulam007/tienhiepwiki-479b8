@@ -1,85 +1,660 @@
 ---
 interface Props {
-  title: string;
+    title: string;
 }
 const { title } = Astro.props;
+import '../styles/globals.css';
 ---
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="vi">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{title} | Tiên Hiệp Wiki</title>
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>{title} | Tiên Hiệp Wiki</title>
+    </head>
+    <body>
+        <div class="site-shell">
+            <!-- HEADER -->
+            <header class="site-header">
+                <a href="/" class="logo" aria-label="Tiên Hiệp Wiki trang chủ">
+                    <span class="logo-mark">TH</span>
+                    <span class="logo-text">Tiên Hiệp <strong>Wiki</strong></span>
+                </a>
+                <div class="site-header__content">
+                    <nav class="site-nav" aria-label="Điều hướng chính">
+                        <a href="/nhan-vat">Nhân vật</a>
+                        <a href="/bo-truyen">Bộ truyện</a>
+                        <a href="/thuat-ngu">Thuật ngữ</a>
+                        <a href="/canh-gioi">Cảnh giới</a>
+                    </nav>
 
-  <!-- HEADER -->
-  <header>
-    <a href="/" class="logo">Tiên Hiệp <span>Wiki</span></a>
-    <nav>
-      <a href="/nhan-vat">Nhân vật</a>
-      <a href="/bo-truyen">Bộ truyện</a>
-      <a href="/thuat-ngu">Thuật ngữ</a>
-      <a href="/canh-gioi">Cảnh giới</a>
-    </nav>
-  </header>
+                    <div class="site-search" data-search-root>
+                        <div class="site-search__control">
+                            <span class="site-search__icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="7"></circle>
+                                    <path d="m20 20-3.5-3.5"></path>
+                                </svg>
+                            </span>
+                            <label class="sr-only" for="site-search-input">Tìm kiếm</label>
+                            <input
+                                id="site-search-input"
+                                class="site-search__input"
+                                type="search"
+                                placeholder="Tìm nhân vật, bộ truyện, cảnh giới..."
+                                autocomplete="off"
+                                spellcheck="false"
+                                aria-autocomplete="list"
+                                aria-expanded="false"
+                                aria-controls="site-search-list"
+                            />
+                            <button type="button" class="site-search__clear" aria-label="Xóa tìm kiếm">×</button>
+                        </div>
+                        <div class="site-search__panel" id="site-search-list" role="listbox" aria-label="Gợi ý tìm kiếm"></div>
+                    </div>
+                </div>
+            </header>
 
-  <!-- NỘI DUNG TRANG -->
-  <slot />
+            <!-- NỘI DUNG TRANG -->
+            <main class="site-main">
+                <slot />
+            </main>
 
-  <!-- FOOTER -->
-  <footer>
-    <p>© 2025 Tiên Hiệp Wiki — Không vì lợi nhuận</p>
-  </footer>
+            <!-- FOOTER -->
+            <footer class="site-footer">
+                <p>© 2025 Tiên Hiệp Wiki · Không vì lợi nhuận</p>
+            </footer>
+        </div>
 
-</body>
+        <script>
+            const searchRoot = document.querySelector('[data-search-root]');
+
+            if (searchRoot) {
+                const input = searchRoot.querySelector('.site-search__input');
+                const panel = searchRoot.querySelector('.site-search__panel');
+                const clearButton = searchRoot.querySelector('.site-search__clear');
+                const control = searchRoot.querySelector('.site-search__control');
+                let ignoreNextDocumentClick = false;
+                let closeTimer;
+                let debounceTimer;
+                let items = null;
+                let itemsPromise = null;
+
+                const normalize = (value) =>
+                    value
+                        .toLowerCase()
+                        .normalize('NFD')
+                        .replace(/\p{Diacritic}/gu, '')
+                        .replace(/đ/g, 'd')
+                        .replace(/[^a-z0-9\s-]/g, ' ')
+                        .replace(/\s+/g, ' ')
+                        .trim();
+
+                const escapeHtml = (value) =>
+                    String(value)
+                        .replaceAll('&', '&amp;')
+                        .replaceAll('<', '&lt;')
+                        .replaceAll('>', '&gt;')
+                        .replaceAll('"', '&quot;')
+                        .replaceAll("'", '&#39;');
+
+                const stripMarks = (value) =>
+                    value
+                        .normalize('NFD')
+                        .replace(/\p{Diacritic}/gu, '')
+                        .replace(/đ/g, 'd')
+                        .replace(/Đ/g, 'D');
+
+                const buildMatchRanges = (text, query) => {
+                    const normalizedQuery = normalize(query);
+
+                    if (!normalizedQuery) {
+                        return [];
+                    }
+
+                    const lookup = [];
+                    let folded = '';
+
+                    for (let index = 0; index < text.length; index += 1) {
+                        const chars = stripMarks(text[index]);
+                        for (const char of chars.toLowerCase()) {
+                            folded += char;
+                            lookup.push(index);
+                        }
+                    }
+
+                    const ranges = [];
+                    let searchFrom = 0;
+
+                    while (searchFrom < folded.length) {
+                        const foundIndex = folded.indexOf(normalizedQuery, searchFrom);
+
+                        if (foundIndex === -1) {
+                            break;
+                        }
+
+                        ranges.push({
+                            start: lookup[foundIndex],
+                            end: lookup[foundIndex + normalizedQuery.length - 1] + 1
+                        });
+
+                        searchFrom = foundIndex + normalizedQuery.length;
+                    }
+
+                    return ranges;
+                };
+
+                const highlightText = (text, query) => {
+                    const ranges = buildMatchRanges(text, query);
+
+                    if (!ranges.length) {
+                        return escapeHtml(text);
+                    }
+
+                    const mergedRanges = [];
+
+                    for (const range of ranges) {
+                        const last = mergedRanges[mergedRanges.length - 1];
+                        if (last && range.start <= last.end) {
+                            last.end = Math.max(last.end, range.end);
+                        } else {
+                            mergedRanges.push({ ...range });
+                        }
+                    }
+
+                    let result = '';
+                    let cursor = 0;
+
+                    for (const range of mergedRanges) {
+                        result += escapeHtml(text.slice(cursor, range.start));
+                        result += `<mark class="site-search__highlight">${escapeHtml(text.slice(range.start, range.end))}</mark>`;
+                        cursor = range.end;
+                    }
+
+                    result += escapeHtml(text.slice(cursor));
+                    return result;
+                };
+
+                const loadItems = async () => {
+                    if (items) {
+                        return items;
+                    }
+
+                    if (itemsPromise) {
+                        return itemsPromise;
+                    }
+
+                    itemsPromise = fetch('/search-index.json')
+                        .then((response) => {
+                            if (!response.ok) {
+                                throw new Error(`Failed to load search index: ${response.status}`);
+                            }
+
+                            return response.json();
+                        })
+                        .then((data) => {
+                            items = Array.isArray(data) ? data : [];
+                            return items;
+                        })
+                        .catch(() => {
+                            items = [];
+                            return items;
+                        });
+
+                    return itemsPromise;
+                };
+
+                const updateClearState = () => {
+                    const hasValue = Boolean(input?.value.trim());
+                    searchRoot.dataset.hasValue = String(hasValue);
+                    clearButton?.toggleAttribute('hidden', !hasValue);
+                };
+
+                const renderItems = (query = '') => {
+                    if (!items) {
+                        panel.innerHTML = '<div class="site-search__empty">Đang tải dữ liệu tìm kiếm...</div>';
+                        searchRoot.setAttribute('data-open', 'true');
+                        input?.setAttribute('aria-expanded', 'true');
+                        return;
+                    }
+
+                    const normalizedQuery = normalize(query);
+                    const matches = !normalizedQuery
+                        ? items.slice(0, 6)
+                        : items.filter((item) => {
+                              const haystack = normalize([item.label, item.category, item.description, ...(item.keywords || [])].join(' '));
+                              return haystack.includes(normalizedQuery);
+                          }).slice(0, 6);
+
+                    if (!matches.length) {
+                        panel.innerHTML = '<div class="site-search__empty">Không có gợi ý phù hợp.</div>';
+                        searchRoot.setAttribute('data-open', 'true');
+                        input?.setAttribute('aria-expanded', 'true');
+                        return;
+                    }
+
+                    panel.innerHTML = matches
+                        .map(
+                            (item) => `
+                                <a class="site-search__item" href="${item.href}" role="option">
+                                    <span class="site-search__category">${highlightText(item.category, query)}</span>
+                                    <strong>${highlightText(item.label, query)}</strong>
+                                    <span>${highlightText(item.description, query)}</span>
+                                    ${normalizedQuery ? `<span class="site-search__keywords">${item.keywords.filter((keyword) => normalize(keyword).includes(normalizedQuery)).map((keyword) => `<span class="site-search__keyword">${highlightText(keyword, query)}</span>`).join('')}</span>` : ''}
+                                </a>`
+                        )
+                        .join('');
+
+                    searchRoot.setAttribute('data-open', 'true');
+                    input?.setAttribute('aria-expanded', 'true');
+                };
+
+                const navigateFromSuggestion = (event) => {
+                    const link = event.target.closest('.site-search__item');
+
+                    if (!link) {
+                        return;
+                    }
+
+                    event.preventDefault();
+                    ignoreNextDocumentClick = true;
+                    closePanel();
+                    window.location.assign(link.href);
+                };
+
+                panel?.addEventListener('click', navigateFromSuggestion);
+
+                const closePanel = () => {
+                    searchRoot.removeAttribute('data-open');
+                    input?.setAttribute('aria-expanded', 'false');
+                };
+
+                const scheduleRender = (query) => {
+                    window.clearTimeout(debounceTimer);
+                    debounceTimer = window.setTimeout(() => {
+                        renderItems(query);
+                    }, 180);
+                };
+
+                input?.addEventListener('input', () => {
+                    updateClearState();
+                    if (!input.value.trim()) {
+                        closePanel();
+                        return;
+                    }
+
+                    if (!items) {
+                        panel.innerHTML = '<div class="site-search__empty">Đang tải dữ liệu tìm kiếm...</div>';
+                        searchRoot.setAttribute('data-open', 'true');
+                        input?.setAttribute('aria-expanded', 'true');
+                        void loadItems().then(() => scheduleRender(input.value));
+                        return;
+                    }
+
+                    scheduleRender(input.value);
+                });
+
+                input?.addEventListener('focus', () => {
+                    updateClearState();
+                    void loadItems().then(() => renderItems(input.value));
+                });
+
+                input?.addEventListener('keydown', (event) => {
+                    if (event.key === 'Escape') {
+                        input.value = '';
+                        updateClearState();
+                        closePanel();
+                    }
+
+                    if (event.key === 'Enter') {
+                        event.preventDefault();
+                        const firstItem = panel.querySelector('.site-search__item');
+                        if (firstItem) {
+                            window.location.href = firstItem.href;
+                        }
+                    }
+                });
+
+                control?.addEventListener('click', () => input?.focus());
+
+                clearButton?.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    if (input) {
+                        input.value = '';
+                        input.focus();
+                        updateClearState();
+                        closePanel();
+                    }
+                });
+
+                document.addEventListener('click', (event) => {
+                    if (ignoreNextDocumentClick) {
+                        ignoreNextDocumentClick = false;
+                        return;
+                    }
+
+                    if (!searchRoot.contains(event.target)) {
+                        closePanel();
+                    }
+                });
+
+                searchRoot.addEventListener('focusin', () => {
+                    if (!items) {
+                        void loadItems().then(() => {
+                            if (input?.matches(':focus') && input.value.trim()) {
+                                renderItems(input.value);
+                            }
+                        });
+                    } else if (input?.value.trim()) {
+                        renderItems(input.value);
+                    }
+                });
+                updateClearState();
+            }
+        </script>
+    </body>
 </html>
 
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
 
-  body {
-    font-family: system-ui, sans-serif;
-    background: #0f0f1e;
-    color: #e2e2f0;
-    min-height: 100vh;
-  }
+    :global(a) {
+        color: inherit;
+        text-decoration: none;
+    }
 
-  header {
-    background: #1a1a2e;
-    border-bottom: 1px solid #2a2a4e;
-    padding: 14px 32px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-  }
+    body {
+        min-height: 100vh;
+    }
 
-  .logo {
-    font-size: 20px;
-    font-weight: 600;
-    color: #e2c97e;
-    text-decoration: none;
-  }
-  .logo span { color: #c084fc; }
+    .site-header {
+        width: min(1120px, calc(100% - 1.5rem));
+        margin: 1rem auto 0;
+        padding: 0.9rem 1rem;
+        border-radius: 1.5rem;
+        border: 1px solid rgba(161, 110, 32, 0.14);
+        background: rgba(255, 252, 246, 0.94);
+        box-shadow: 0 14px 34px rgba(101, 72, 28, 0.12);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
 
-  nav { display: flex; gap: 24px; }
-  nav a {
-    color: #8888aa;
-    text-decoration: none;
-    font-size: 14px;
-    transition: color 0.2s;
-  }
-  nav a:hover { color: #e2c97e; }
+    .site-header__content {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 1rem;
+        flex: 1;
+        min-height: 2.75rem;
+    }
 
-  footer {
-    text-align: center;
-    padding: 24px;
-    color: #6b6b8a;
-    font-size: 13px;
-    border-top: 1px solid #2a2a3e;
-    margin-top: 60px;
-  }
+    .logo {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-size: 1rem;
+        font-weight: 600;
+        color: #4d3926;
+        line-height: 1;
+    }
+
+    .logo-mark {
+        width: 2.45rem;
+        height: 2.45rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 0.85rem;
+        background: linear-gradient(135deg, rgba(215, 180, 106, 0.34), rgba(233, 204, 140, 0.2));
+        border: 1px solid rgba(161, 110, 32, 0.2);
+        color: #6e4512;
+        letter-spacing: 0.06em;
+    }
+
+    .logo-text strong {
+        color: #7f541a;
+    }
+
+    .site-nav {
+        display: flex;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .site-nav a {
+        color: #6e5a45;
+        font-size: 0.92rem;
+        padding: 0.6rem 0.85rem;
+        border-radius: 999px;
+        border: 1px solid transparent;
+        transition: all 180ms ease;
+        line-height: 1;
+    }
+
+    .site-nav a:hover {
+        color: #7c5318;
+        border-color: rgba(161, 110, 32, 0.2);
+        background: rgba(207, 162, 72, 0.1);
+    }
+
+    .site-search {
+        position: relative;
+        width: min(22rem, 100%);
+    }
+
+    .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    .site-search__control {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.35rem 0.45rem 0.35rem 0.7rem;
+        border-radius: 999px;
+        border: 1px solid rgba(161, 110, 32, 0.14);
+        background: rgba(255, 250, 243, 0.98);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        min-height: 2.75rem;
+    }
+
+    .site-search__icon {
+        display: inline-flex;
+        width: 1rem;
+        height: 1rem;
+        color: #8a5d14;
+        flex-shrink: 0;
+    }
+
+    .site-search__icon svg {
+        width: 100%;
+        height: 100%;
+    }
+
+    .site-search__input {
+        width: 100%;
+        border: 0;
+        outline: none;
+        background: transparent;
+        color: #4c3826;
+        font-size: 0.94rem;
+        line-height: 1;
+    }
+
+    .site-search__input::placeholder {
+        color: #9c856e;
+    }
+
+    .site-search__clear {
+        width: 2rem;
+        height: 2rem;
+        border: 0;
+        border-radius: 999px;
+        background: rgba(207, 162, 72, 0.14);
+        color: #7a531a;
+        cursor: pointer;
+        font-size: 1.05rem;
+        line-height: 1;
+    }
+
+    .site-search__clear[hidden] {
+        display: none;
+    }
+
+    .site-search__panel {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: calc(100% + 0.55rem);
+        display: none;
+        padding: 0.45rem;
+        border-radius: 1rem;
+        border: 1px solid rgba(161, 110, 32, 0.14);
+        background: rgba(255, 252, 246, 0.98);
+        box-shadow: 0 16px 32px rgba(101, 72, 28, 0.12);
+        max-height: 19rem;
+        overflow: auto;
+    }
+
+    .site-search[data-open='true'] .site-search__panel {
+        display: grid;
+        gap: 0.35rem;
+    }
+
+    .site-search__item {
+        display: grid;
+        gap: 0.15rem;
+        padding: 0.68rem 0.78rem;
+        border-radius: 0.8rem;
+        border: 1px solid transparent;
+        text-decoration: none;
+        color: #4c3826;
+    }
+
+    .site-search__item:hover {
+        border-color: rgba(161, 110, 32, 0.18);
+        background: rgba(207, 162, 72, 0.08);
+    }
+
+    .site-search__category {
+        font-size: 0.74rem;
+        color: #8a5d14;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+
+    .site-search__highlight {
+        background: rgba(215, 180, 106, 0.32);
+        color: inherit;
+        padding: 0 0.16rem;
+        border-radius: 0.28rem;
+    }
+
+    .site-search__keywords {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        margin-top: 0.15rem;
+    }
+
+    .site-search__keyword {
+        font-size: 0.72rem;
+        padding: 0.14rem 0.45rem;
+        border-radius: 999px;
+        background: rgba(207, 162, 72, 0.12);
+        color: #8a5d14;
+        border: 1px solid rgba(161, 110, 32, 0.16);
+    }
+
+    .site-search__item strong {
+        font-size: 0.95rem;
+    }
+
+    .site-search__item span:last-child {
+        font-size: 0.84rem;
+        color: #7a644d;
+        line-height: 1.4;
+    }
+
+    .site-search__empty {
+        padding: 0.8rem;
+        color: #7a644d;
+        font-size: 0.88rem;
+    }
+
+    .site-search[data-open='true'] .site-search__panel,
+    .site-search[data-has-value='true'] .site-search__clear {
+        display: grid;
+    }
+
+    .site-footer {
+        text-align: center;
+        width: min(1120px, calc(100% - 1.5rem));
+        margin: 0 auto 1.25rem;
+        padding: 1rem 0 0.5rem;
+        color: rgba(98, 74, 48, 0.72);
+        font-size: 0.88rem;
+    }
+
+    @media (max-width: 720px) {
+        .site-header {
+            width: min(1120px, calc(100% - 1rem));
+            margin-top: 0.5rem;
+            padding: 0.85rem;
+            border-radius: 1.15rem;
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .site-header__content {
+            width: 100%;
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .site-nav {
+            width: 100%;
+            justify-content: flex-start;
+            overflow-x: auto;
+            padding-bottom: 0.15rem;
+            scrollbar-width: none;
+        }
+
+        .site-nav::-webkit-scrollbar {
+            display: none;
+        }
+
+        .site-nav a {
+            white-space: nowrap;
+            font-size: 0.88rem;
+            padding: 0.55rem 0.8rem;
+        }
+
+        .site-search {
+            width: 100%;
+        }
+
+        .site-search__control {
+            border-radius: 999px;
+        }
+    }
 </style>

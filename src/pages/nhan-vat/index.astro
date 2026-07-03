@@ -4,90 +4,101 @@ import { getCollection } from 'astro:content';
 
 const danhSach = await getCollection('nhanVat');
 ---
-<Layout title="Nhân vật">
-  <main class="container">
-    <div class="page-header">
-      <h1>Nhân vật</h1>
-      <p>Tổng cộng {danhSach.length} nhân vật</p>
-    </div>
 
-    <div class="grid">
-      {danhSach.map(nv => (
-        <a href={`/nhan-vat/${nv.id}`} class="card">
-          <div class="avatar">
-            {nv.data.ten.charAt(0)}
-          </div>
-          <div class="info">
-            <h2>{nv.data.ten}</h2>
-            <p class="bo-truyen">{nv.data.boTruyen}</p>
-            <p class="canh-gioi">{nv.data.canhGioi}</p>
-            <div class="tags">
-              {nv.data.tags.slice(0, 2).map(tag => (
-                <span class="tag">{tag}</span>
-              ))}
-            </div>
-          </div>
-        </a>
-      ))}
-    </div>
-  </main>
+<Layout title="Nhân vật">
+    <main class="page-shell">
+        <section class="hero-panel" style="margin-bottom: 1.5rem;">
+            <span class="eyebrow">Danh mục nhân vật</span>
+            <h1 class="section-title" style="margin-top: 0.8rem; font-size: clamp(1.8rem, 4vw, 2.8rem);">Nhân vật nổi bật trong thế giới tiên hiệp</h1>
+            <p class="section-copy" style="max-width: 48rem; margin-top: 0.85rem;">
+                Tổng cộng {danhSach.length} nhân vật, trình bày theo dạng thẻ lớn để đọc thoải mái trên điện thoại.
+            </p>
+        </section>
+
+        <div class="card-grid">
+            {
+                danhSach.map((nv) => (
+                    <a href={`/nhan-vat/${nv.id}`} class="soft-card character-card">
+                        <div class="avatar">{nv.data.ten.charAt(0)}</div>
+                        <div class="info">
+                            <h2>{nv.data.ten}</h2>
+                            <p class="bo-truyen">{nv.data.boTruyen}</p>
+                            <p class="canh-gioi">{nv.data.canhGioi}</p>
+                            <div class="tags">
+                                {nv.data.tags.slice(0, 2).map((tag) => (
+                                    <span class="tag">{tag}</span>
+                                ))}
+                            </div>
+                        </div>
+                    </a>
+                ))
+            }
+        </div>
+    </main>
 </Layout>
 
 <style>
-  .container { max-width: 960px; margin: 40px auto; padding: 0 24px; }
+    .character-card {
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+        text-decoration: none;
+    }
 
-  .page-header { margin-bottom: 32px; }
-  .page-header h1 { font-size: 28px; color: #e2c97e; margin-bottom: 6px; }
-  .page-header p { color: #6b6b8a; font-size: 14px; }
+    .avatar {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, rgba(215, 180, 106, 0.24), rgba(233, 204, 140, 0.18));
+        border: 1px solid rgba(161, 110, 32, 0.18);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        font-weight: 600;
+        color: #7f541a;
+        flex-shrink: 0;
+    }
 
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 16px;
-  }
+    .info h2 {
+        font-size: 1.08rem;
+        color: #4c3826;
+        margin-bottom: 0.35rem;
+    }
+    .bo-truyen {
+        font-size: 0.88rem;
+        color: #77634f;
+        margin-bottom: 0.15rem;
+    }
+    .canh-gioi {
+        font-size: 0.9rem;
+        color: #8a6230;
+        margin-bottom: 0.8rem;
+    }
 
-  .card {
-    background: #1a1a2e;
-    border: 1px solid #2a2a4e;
-    border-radius: 12px;
-    padding: 20px;
-    display: flex;
-    gap: 16px;
-    align-items: flex-start;
-    text-decoration: none;
-    transition: border-color 0.2s, transform 0.2s;
-  }
-  .card:hover {
-    border-color: #c084fc;
-    transform: translateY(-2px);
-  }
+    .tags {
+        display: flex;
+        gap: 0.45rem;
+        flex-wrap: wrap;
+    }
+    .tag {
+        font-size: 0.72rem;
+        padding: 0.2rem 0.55rem;
+        border-radius: 20px;
+        background: rgba(207, 162, 72, 0.12);
+        color: #8a5d14;
+        border: 1px solid rgba(161, 110, 32, 0.16);
+    }
 
-  .avatar {
-    width: 52px;
-    height: 52px;
-    border-radius: 50%;
-    background: #2a1a4e;
-    border: 2px solid #c084fc;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    font-weight: 600;
-    color: #c084fc;
-    flex-shrink: 0;
-  }
+    @media (max-width: 720px) {
+        .character-card {
+            gap: 0.85rem;
+            padding: 1rem;
+        }
 
-  .info h2 { font-size: 16px; color: #e2c97e; margin-bottom: 4px; }
-  .bo-truyen { font-size: 12px; color: #8888aa; margin-bottom: 2px; }
-  .canh-gioi { font-size: 13px; color: #c4b5fd; margin-bottom: 8px; }
-
-  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
-  .tag {
-    font-size: 11px;
-    padding: 2px 8px;
-    border-radius: 20px;
-    background: #1e1235;
-    color: #c084fc;
-    border: 1px solid #3a2a5e;
-  }
+        .avatar {
+            width: 3rem;
+            height: 3rem;
+        }
+    }
 </style>
