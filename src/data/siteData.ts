@@ -90,6 +90,13 @@ export const siteSearchItems: SearchItem[] = [
         category: 'Thuật ngữ',
         description: 'Vật phẩm, trang bị hoặc pháp khí trong thế giới tu tiên',
         keywords: ['phap bao', 'phap khi', 'trang bi']
+    },
+    {
+        label: 'Bế Quan',
+        href: '/thuat-ngu',
+        category: 'Thuật ngữ',
+        description: 'Tạm gác việc bên ngoài để chuyên tâm tu luyện, dưỡng thương hoặc chuẩn bị đột phá.',
+        keywords: ['be quan', 'be quan tu luyen', 'xuat quan', 'dot pha']
     }
 ];
 
@@ -161,6 +168,12 @@ export const sampleSections = {
             slug: 'phap-bao',
             description: 'Vũ khí hoặc vật phẩm được luyện chế, mang sức mạnh hỗ trợ tu hành.',
             synonym: 'Trang bị'
+        },
+        {
+            title: 'Bế Quan',
+            slug: 'be-quan',
+            description: 'Tạm gác việc bên ngoài để chuyên tâm tu luyện. Nhân vật có thể bế quan để dưỡng thương, luyện công pháp hoặc chuẩn bị đột phá. Bế quan không phải một cảnh giới và xuất quan chỉ có nghĩa là kết thúc đợt tu luyện kín, không nhất thiết đã thăng cấp. Ví dụ: một đệ tử bế quan ba tháng để ổn định tu vi rồi trở ra mà vẫn ở cảnh giới cũ.',
+            synonym: 'Tu luyện kín'
         }
     ]
 };
