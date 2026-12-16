@@ -9,7 +9,7 @@ anh: "/images/nhan-vat/han-lap.webp"
 anhAlt: "Minh họa Hàn Lập mặc áo vải sẫm trên đường núi"
 ---
 
-**Hàn Lập** (韩立) là nhân vật chính của *Phàm Nhân Tu Tiên*, tiểu thuyết của Vong Ngữ. Hành trình của anh bắt đầu không phải từ một gia tộc tu tiên, mà từ một làng nghèo. Khi vào Thất Huyền Môn, điều anh mong lúc đầu rất cụ thể: kiếm được bạc gửi về để cha mẹ và anh chị em sống đỡ vất vả.
+**Hàn Lập** (韩立) là nhân vật chính của [*Phàm Nhân Tu Tiên*](/bo-truyen/), tiểu thuyết của Vong Ngữ. Hành trình của anh bắt đầu không phải từ một gia tộc tu tiên, mà từ một làng nghèo. Khi vào Thất Huyền Môn, điều anh mong lúc đầu rất cụ thể: kiếm được bạc gửi về để cha mẹ và anh chị em sống đỡ vất vả.
 
 ## Từ Thất Huyền Môn đến con đường tu luyện
 
