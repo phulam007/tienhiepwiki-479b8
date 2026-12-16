@@ -65,5 +65,32 @@ const shelves = [
     .shelf h3 { margin:.45rem 0 .25rem; font-size:1.16rem; color:#2f3021; }
     .shelf p { color:#584b3c; font-size:.9rem; line-height:1.5; }
     @media (max-width:780px) { .shelf-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .opening { min-height:355px; grid-template-columns:minmax(0,1fr) minmax(155px,36%); } }
-    @media (max-width:510px) { .opening { grid-template-columns:1fr; min-height:0; } .opening-copy { padding:1.3rem 1.05rem; } .opening h1 br { display:none; } .opening h1 { font-size:2.45rem; } .hero-portrait { height:175px; } .hero-portrait img { object-position:center 33%; } .shelf { padding:.8rem; } }
+    @media (max-width:510px) {
+        .page-shell { padding-top: .85rem; }
+        .opening {
+            grid-template-columns: minmax(0, 1fr) clamp(4.65rem, 26vw, 6.4rem);
+            grid-template-rows: auto auto auto auto;
+            align-items: start;
+            gap: .45rem .75rem;
+            min-height: 0;
+            padding: .9rem;
+            background: radial-gradient(ellipse at 12% 5%, #435849, #202923 78%);
+        }
+        .opening-copy { display: contents; }
+        .edition { grid-column: 1; grid-row: 1; align-self: end; margin: 0; font-size: .59rem; line-height: 1.35; letter-spacing: .1em; gap: .45rem; }
+        .edition span { flex-shrink: 0; width: 5px; height: 5px; }
+        .opening h1 { grid-column: 1; grid-row: 2; margin: 0; font-size: clamp(1.8rem, 7.5vw, 2.6rem); }
+        .opening p { grid-column: 1 / -1; grid-row: 3; font-size: .94rem; line-height: 1.55; margin-top: .15rem; }
+        .hero-portrait { grid-column: 2; grid-row: 1 / 3; height: clamp(6.25rem, 32vw, 7.5rem); width: 100%; border-radius: .5rem; overflow: hidden; }
+        .hero-portrait img { object-position: center 31%; }
+        .hero-portrait figcaption { padding: .75rem .25rem .25rem; text-align: center; line-height: 1.1; background: linear-gradient(transparent, #202923e8 55%); }
+        .hero-portrait strong { display: none; }
+        .hero-portrait small { font-size: .63rem; }
+        .entry-actions { grid-column: 1 / -1; grid-row: 4; margin-top: .25rem; gap: .15rem .7rem; }
+        .entry-actions a { font-size: .84rem; }
+        .shelves { margin-top: 1.25rem; }
+        .shelf-grid { gap: .55rem; }
+        .shelf { padding: .75rem; }
+        .shelf h3 { margin-top: .25rem; }
+    }
 </style>

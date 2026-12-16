@@ -25,11 +25,11 @@ const { Content } = await render(nhanVat);
 ---
 
 <Layout title={nhanVat.data.ten + " trong " + nhanVat.data.boTruyen} description={`Hồ sơ ${nhanVat.data.ten} trong ${nhanVat.data.boTruyen}: xuất thân, môn phái và vai trò, có minh họa và nguồn đối chiếu.`} image={nhanVat.data.anh} noindex={!nhanVat.data.anh}>
-    <main class="page-shell">
+    <main class="page-shell profile-page">
         <!-- Breadcrumb -->
-        <nav class="breadcrumb surface">
+        <nav class="breadcrumb surface" aria-label="Đường dẫn">
             <a href="/">Trang chủ</a> ›
-            <a href="/nhan-vat">Nhân vật</a> ›
+            <a href="/nhan-vat/">Nhân vật</a> ›
             <span>{nhanVat.data.ten}</span>
         </nav>
 
@@ -44,26 +44,29 @@ const { Content } = await render(nhanVat);
                 ) : (
                     <div class="avatar-lg">{nhanVat.data.ten.charAt(0)}</div>
                 )}
-                <h1>{nhanVat.data.ten}</h1>
+                <div class="identity">
+                    <h1>{nhanVat.data.ten}</h1>
                 <p class="bo-truyen">{nhanVat.data.boTruyen}</p>
 
                 <div class="tags">
                     {nhanVat.data.tags.map((tag) => <span class="tag">{tag}</span>)}
                 </div>
 
+                </div>
+
                 <table class="info-table">
                     <tr>
-                        <td class="label">Cảnh giới</td>
+                        <th scope="row" class="label">Cảnh giới</th>
                         <td>{nhanVat.data.canhGioi}</td>
                     </tr>
                     <tr>
-                        <td class="label">Xuất thân</td>
+                        <th scope="row" class="label">Xuất thân</th>
                         <td>{nhanVat.data.xuatThan}</td>
                     </tr>
                     {
                         nhanVat.data.monPhai && (
                             <tr>
-                                <td class="label">Môn phái</td>
+                                <th scope="row" class="label">Môn phái</th>
                                 <td>{nhanVat.data.monPhai}</td>
                             </tr>
                         )
@@ -171,7 +174,8 @@ const { Content } = await render(nhanVat);
     .info-table tr:last-child {
         border: none;
     }
-    .info-table td {
+    .info-table td,
+    .info-table th {
         padding: 0.75rem 0.25rem;
         color: #4f3b28;
         vertical-align: top;
@@ -179,6 +183,7 @@ const { Content } = await render(nhanVat);
     .info-table .label {
         color: rgba(98, 74, 48, 0.72);
         width: 5rem;
+        font-weight: 600;
     }
 
     /* Nội dung markdown */
@@ -203,6 +208,8 @@ const { Content } = await render(nhanVat);
         color: #4f3b28;
         line-height: 1.9;
     }
+    .content :global(ul) { list-style: disc; }
+
     .content :global(strong) {
         color: #7c5318;
     }
@@ -212,18 +219,34 @@ const { Content } = await render(nhanVat);
         text-underline-offset: 0.2em;
     }
 
-    /* Responsive mobile */
-    @media (max-width: 640px) {
-        .layout {
-            grid-template-columns: 1fr;
-            gap: 1rem;
-        }
+    @media (max-width: 720px) {
+        .profile-page { padding-top: .75rem; }
+        .layout { grid-template-columns: 1fr; gap: .75rem; }
         .sidebar {
             position: static;
+            display: grid;
+            grid-template-columns: clamp(4.5rem, 26vw, 6.25rem) minmax(0, 1fr);
+            align-items: start;
+            gap: .35rem .85rem;
+            padding: .75rem;
+            border-radius: .85rem;
+            text-align: left;
         }
-        .breadcrumb {
-            width: 100%;
-            border-radius: 1rem;
-        }
+        .portrait { width: 100%; margin: 0; }
+        .portrait img { border-radius: .45rem; }
+        .portrait figcaption { font-size: .62rem; line-height: 1.3; margin-top: .2rem; }
+        .avatar-lg { max-width: 100%; margin: 0; }
+        .identity { overflow-wrap: anywhere; align-self: center; }
+        .sidebar h1 { font: 700 clamp(1.6rem, 7.3vw, 2.15rem)/1.1 Georgia, serif; }
+        .bo-truyen { margin-bottom: .55rem; }
+        .tags { justify-content: flex-start; gap: .25rem; margin-bottom: 0; }
+        .tag { padding: .19rem .42rem; font-size: .68rem; }
+        .info-table { grid-column: 1 / -1; font-size: .87rem; }
+        .info-table tr { border-bottom: 1px solid #a16e2020; }
+        .info-table td, .info-table th { padding: .32rem .2rem; }
+        .info-table .label { width: 4.8rem; }
+        .breadcrumb { width: 100%; padding: .55rem .75rem; margin-bottom: .55rem; border-radius: .65rem; font-size: .85rem; }
+        .content { border-radius: .85rem; padding: .95rem; overflow-wrap: anywhere; }
+        .content :global(p) { line-height: 1.65; }
     }
 </style>
