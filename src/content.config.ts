@@ -10,6 +10,8 @@ const nhanVat = defineCollection({
     xuatThan: z.string(),
     monPhai: z.string().optional(),
     tags: z.array(z.string()),
+    anh: z.string().regex(/^\/images\/nhan-vat\/[a-z0-9-]+\.webp$/).optional(),
+    anhAlt: z.string().optional(),
   }),
 });
 

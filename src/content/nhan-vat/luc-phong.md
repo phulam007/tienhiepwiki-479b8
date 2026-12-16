@@ -1,11 +1,13 @@
 ---
 ten: "Lục Phong"
-boTruyen: "Phàm Nhân Tu Tiên"
+boTruyen: "Dữ liệu mẫu"
 canhGioi: "Nguyên Anh hậu kỳ"
 xuatThan: "Thường dân"
 monPhai: "Tinh Nguyệt Môn"
 tags: ["Chính diện", "Mạnh nhất", "Lôi Pháp"]
 ---
+
+*Hồ sơ mẫu để thử giao diện, không thuộc Phàm Nhân Tu Tiên.*
 
 Lục Phong xuất thân bình thường, linh căn kém cỏi nhưng nhờ sự kiên trì và cơ duyên...
 

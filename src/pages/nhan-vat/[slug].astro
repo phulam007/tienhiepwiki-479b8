@@ -37,9 +37,14 @@ const { Content } = await render(nhanVat);
         <div class="layout">
             <!-- Sidebar thông tin -->
             <aside class="sidebar surface">
-                <div class="avatar-lg">
-                    {nhanVat.data.ten.charAt(0)}
-                </div>
+                {nhanVat.data.anh ? (
+                    <figure class="portrait">
+                        <img src={nhanVat.data.anh} alt={nhanVat.data.anhAlt ?? nhanVat.data.ten} width="480" height="720" fetchpriority="high" />
+                        <figcaption>Minh họa AI, không phải tạo hình chính thức</figcaption>
+                    </figure>
+                ) : (
+                    <div class="avatar-lg">{nhanVat.data.ten.charAt(0)}</div>
+                )}
                 <h1>{nhanVat.data.ten}</h1>
                 <p class="bo-truyen">{nhanVat.data.boTruyen}</p>
 
@@ -108,6 +113,10 @@ const { Content } = await render(nhanVat);
         position: sticky;
         top: 6.25rem;
     }
+
+    .portrait { margin: 0 auto 1rem; max-width: 230px; }
+    .portrait img { display: block; width: 100%; height: auto; border-radius: 14px; }
+    .portrait figcaption { margin-top: 0.4rem; font-size: 0.72rem; color: #77634f; }
 
     .avatar-lg {
         width: 80px;

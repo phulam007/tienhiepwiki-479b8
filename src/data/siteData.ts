@@ -8,11 +8,18 @@ export type SearchItem = {
 
 export const siteSearchItems: SearchItem[] = [
     {
+        label: 'Hàn Lập',
+        href: '/nhan-vat/han-lap',
+        category: 'Nhân vật',
+        description: 'Nhân vật chính của Phàm Nhân Tu Tiên',
+        keywords: ['han lap', 'han li', '韩立', 'pham nhan tu tien', 'that huyen mon']
+    },
+    {
         label: 'Lục Phong',
         href: '/nhan-vat/luc-phong',
         category: 'Nhân vật',
-        description: 'Nhân vật chính của Phàm Nhân Tu Tiên',
-        keywords: ['luc phong', 'pham nhan tu tien', 'nguyen anh', 'tinh nguyet mon']
+        description: 'Nhân vật mẫu dùng thử giao diện',
+        keywords: ['luc phong', 'du lieu mau', 'nguyen anh', 'tinh nguyet mon']
     },
     {
         label: 'Lâm Bạch',
@@ -32,7 +39,7 @@ export const siteSearchItems: SearchItem[] = [
         label: 'Phàm Nhân Tu Tiên',
         href: '/bo-truyen',
         category: 'Bộ truyện',
-        description: 'Mẫu bộ truyện tu tiên kinh điển để test giao diện',
+        description: 'Tiểu thuyết của Vong Ngữ, theo chân Hàn Lập trên đường tu tiên',
         keywords: ['pham nhan tu tien', 'han lap', 'tien hiep', 'bo truyen']
     },
     {
@@ -106,8 +113,8 @@ export const sampleSections = {
             title: 'Phàm Nhân Tu Tiên',
             slug: 'pham-nhan-tu-tien',
             tagline: 'Con đường tu tiên của phàm nhân',
-            description: 'Mẫu bộ truyện tiêu biểu, gắn với nhân vật Lục Phong để test kết nối giữa các trang.',
-            stats: ['24 quyển', 'Hàn Mạc', 'Dị giới tu tiên'],
+            description: 'Tiểu thuyết của Vong Ngữ kể về Hàn Lập, một người xuất thân bình dân tìm đường tu tiên.',
+            stats: ['Vong Ngữ', 'Hàn Lập', 'Tiên hiệp'],
             highlights: ['Tông môn', 'Cơ duyên', 'Tu vi tăng tiến']
         },
         {

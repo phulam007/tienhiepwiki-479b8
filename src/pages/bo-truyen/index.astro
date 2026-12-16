@@ -1,6 +1,9 @@
 ---
+import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import { sampleSections } from '../../data/siteData';
+
+const profiles = await getCollection('nhanVat', ({ data }) => Boolean(data.anh));
 ---
 
 <Layout title="Bộ truyện">
@@ -19,6 +22,9 @@ import { sampleSections } from '../../data/siteData';
                     <span class="eyebrow" style="margin-bottom: 0.9rem;">📖 {item.tagline}</span>
                     <h2 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: #4c3826;">{item.title}</h2>
                     <p class="section-copy">{item.description}</p>
+                    {profiles.filter(({ data }) => data.boTruyen === item.title).map((nv) => (
+                        <a class="profile-link" href={`/nhan-vat/${nv.id}`}>Hồ sơ: {nv.data.ten}</a>
+                    ))}
                     <div class="meta-row">
                         {item.stats.map((stat) => (
                             <span class="meta-chip">{stat}</span>
@@ -41,6 +47,8 @@ import { sampleSections } from '../../data/siteData';
         flex-direction: column;
         gap: 0.75rem;
     }
+
+    .profile-link { color: #8a5d14; text-decoration: underline; text-underline-offset: 0.18em; }
 
     .meta-row {
         display: flex;
