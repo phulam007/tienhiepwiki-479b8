@@ -1,8 +1,16 @@
 ---
 interface Props {
     title: string;
+    description?: string;
+    image?: string;
+    noindex?: boolean;
 }
-const { title } = Astro.props;
+const { title, description, image, noindex = false } = Astro.props;
+const base = Astro.site ?? new URL('https://tienhiepwiki.netlify.app/');
+const pathname = Astro.url.pathname.replace(/\/+$/, '') + '/';
+const canonical = new URL(pathname, base).href;
+const pageTitle = title + " | Tiên Hiệp Wiki";
+const demo = /^\/(?:blobs|edge|image-cdn|revalidation)(?:\/|$)/.test(pathname);
 import '../styles/globals.css';
 ---
 
@@ -11,22 +19,32 @@ import '../styles/globals.css';
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>{title} | Tiên Hiệp Wiki</title>
+        <title>{pageTitle}</title>
+        <link rel="canonical" href={canonical} />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        {description && <meta name="description" content={description} />}
+        {(noindex || demo) && <meta name="robots" content="noindex,follow" />}
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:url" content={canonical} />
+        <meta property="og:locale" content="vi_VN" />
+        <meta property="og:site_name" content="Tiên Hiệp Wiki" />
+        {description && <meta property="og:description" content={description} />}
+        {image && <meta property="og:image" content={new URL(image, base).href} />}
     </head>
     <body>
         <div class="site-shell">
             <!-- HEADER -->
             <header class="site-header">
                 <a href="/" class="logo" aria-label="Tiên Hiệp Wiki trang chủ">
-                    <span class="logo-mark">TH</span>
+                    <span class="logo-mark" aria-hidden="true">TH</span>
                     <span class="logo-text">Tiên Hiệp <strong>Wiki</strong></span>
                 </a>
                 <div class="site-header__content">
                     <nav class="site-nav" aria-label="Điều hướng chính">
-                        <a href="/nhan-vat">Nhân vật</a>
-                        <a href="/bo-truyen">Bộ truyện</a>
-                        <a href="/thuat-ngu">Thuật ngữ</a>
-                        <a href="/canh-gioi">Cảnh giới</a>
+                        <a href="/nhan-vat/" aria-current={pathname.startsWith('/nhan-vat/') ? 'location' : undefined}>Nhân vật</a>
+                        <a href="/bo-truyen/" aria-current={pathname.startsWith('/bo-truyen/') ? 'location' : undefined}>Bộ truyện</a>
+                        <a href="/thuat-ngu/" aria-current={pathname.startsWith('/thuat-ngu/') ? 'location' : undefined}>Thuật ngữ</a>
+                        <a href="/canh-gioi/" aria-current={pathname.startsWith('/canh-gioi/') ? 'location' : undefined}>Cảnh giới</a>
                     </nav>
 
                     <div class="site-search" data-search-root>
@@ -39,6 +57,7 @@ import '../styles/globals.css';
                             </span>
                             <label class="sr-only" for="site-search-input">Tìm kiếm</label>
                             <input
+                                role="combobox"
                                 id="site-search-input"
                                 class="site-search__input"
                                 type="search"
@@ -57,13 +76,13 @@ import '../styles/globals.css';
             </header>
 
             <!-- NỘI DUNG TRANG -->
-            <main class="site-main">
+            <div class="site-main">
                 <slot />
-            </main>
+            </div>
 
             <!-- FOOTER -->
             <footer class="site-footer">
-                <p>© 2025 Tiên Hiệp Wiki · Không vì lợi nhuận</p>
+                <p>Tiên Hiệp Wiki · Cẩm nang tra cứu không chính thức</p>
             </footer>
         </div>
 
@@ -75,8 +94,7 @@ import '../styles/globals.css';
                 const panel = searchRoot.querySelector('.site-search__panel');
                 const clearButton = searchRoot.querySelector('.site-search__clear');
                 const control = searchRoot.querySelector('.site-search__control');
-                let ignoreNextDocumentClick = false;
-                let closeTimer;
+                let lastRenderedQuery = null;
                 let debounceTimer;
                 let items = null;
                 let itemsPromise = null;
@@ -220,6 +238,8 @@ import '../styles/globals.css';
                     }
 
                     const normalizedQuery = normalize(query);
+                    if (lastRenderedQuery === normalizedQuery && searchRoot.dataset.open === 'true') return;
+                    lastRenderedQuery = normalizedQuery;
                     const matches = !normalizedQuery
                         ? items.slice(0, 6)
                         : items.filter((item) => {
@@ -249,21 +269,6 @@ import '../styles/globals.css';
                     searchRoot.setAttribute('data-open', 'true');
                     input?.setAttribute('aria-expanded', 'true');
                 };
-
-                const navigateFromSuggestion = (event) => {
-                    const link = event.target.closest('.site-search__item');
-
-                    if (!link) {
-                        return;
-                    }
-
-                    event.preventDefault();
-                    ignoreNextDocumentClick = true;
-                    closePanel();
-                    window.location.assign(link.href);
-                };
-
-                panel?.addEventListener('click', navigateFromSuggestion);
 
                 const closePanel = () => {
                     searchRoot.removeAttribute('data-open');
@@ -329,11 +334,6 @@ import '../styles/globals.css';
                 });
 
                 document.addEventListener('click', (event) => {
-                    if (ignoreNextDocumentClick) {
-                        ignoreNextDocumentClick = false;
-                        return;
-                    }
-
                     if (!searchRoot.contains(event.target)) {
                         closePanel();
                     }
@@ -376,9 +376,9 @@ import '../styles/globals.css';
         width: min(1120px, calc(100% - 1.5rem));
         margin: 1rem auto 0;
         padding: 0.9rem 1rem;
-        border-radius: 1.5rem;
+        border-radius: 0.85rem;
         border: 1px solid rgba(161, 110, 32, 0.14);
-        background: rgba(255, 252, 246, 0.94);
+        background: #fffaf1;
         box-shadow: 0 14px 34px rgba(101, 72, 28, 0.12);
         display: flex;
         align-items: center;
@@ -415,9 +415,9 @@ import '../styles/globals.css';
         align-items: center;
         justify-content: center;
         border-radius: 0.85rem;
-        background: linear-gradient(135deg, rgba(215, 180, 106, 0.34), rgba(233, 204, 140, 0.2));
+        background: #26382e;
         border: 1px solid rgba(161, 110, 32, 0.2);
-        color: #6e4512;
+        color: #f4d8a7;
         letter-spacing: 0.06em;
     }
 
@@ -442,6 +442,7 @@ import '../styles/globals.css';
         line-height: 1;
     }
 
+    .site-nav a[aria-current],
     .site-nav a:hover {
         color: #7c5318;
         border-color: rgba(161, 110, 32, 0.2);
@@ -496,9 +497,12 @@ import '../styles/globals.css';
         outline: none;
         background: transparent;
         color: #4c3826;
-        font-size: 0.94rem;
+        font-size: 1rem;
         line-height: 1;
     }
+
+    .site-search__control:focus-within { outline: 2px solid #56735c; outline-offset: 2px; }
+    :global(a:focus-visible) { outline: 2px solid #9b5c37; outline-offset: 3px; }
 
     .site-search__input::placeholder {
         color: #9c856e;
@@ -617,6 +621,7 @@ import '../styles/globals.css';
 
     @media (max-width: 720px) {
         .site-header {
+            position: relative;
             width: min(1120px, calc(100% - 1rem));
             margin-top: 0.5rem;
             padding: 0.85rem;
@@ -629,13 +634,15 @@ import '../styles/globals.css';
             width: 100%;
             flex-direction: column;
             align-items: stretch;
+            gap: 0.5rem;
         }
 
         .site-nav {
             width: 100%;
-            justify-content: flex-start;
-            overflow-x: auto;
-            padding-bottom: 0.15rem;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.1rem;
+            text-align: center;
             scrollbar-width: none;
         }
 
@@ -645,8 +652,8 @@ import '../styles/globals.css';
 
         .site-nav a {
             white-space: nowrap;
-            font-size: 0.88rem;
-            padding: 0.55rem 0.8rem;
+            font-size: clamp(0.72rem, 2.8vw, 0.88rem);
+            padding: 0.65rem 0.1rem;
         }
 
         .site-search {

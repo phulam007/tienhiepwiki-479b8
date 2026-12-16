@@ -74,7 +74,7 @@ export const siteSearchItems: SearchItem[] = [
         label: 'Luyện Khí',
         href: '/canh-gioi',
         category: 'Cảnh giới',
-        description: 'Mẫu cảnh giới nhập môn để test dạng lộ trình',
+        description: 'Một tên gọi thường gặp ở giai đoạn nhập môn',
         keywords: ['luyen khi', 'canh gioi', 'nhap mon']
     },
     {
@@ -140,21 +140,21 @@ export const sampleSections = {
             slug: 'luyen-khi',
             description: 'Giai đoạn nhập môn, tập trung rèn nền tảng cơ bản của người tu hành.',
             level: 'Sơ khởi',
-            note: 'Phù hợp để kiểm tra danh sách ngắn và thẻ mô tả.'
+            note: 'Người tu luyện học cách cảm nhận và vận dụng linh khí, tùy thiết lập của truyện.'
         },
         {
             title: 'Kim Đan',
             slug: 'kim-dan',
-            description: 'Mốc ngưng tụ đạo cơ, thường là bước ngoặt trong phần giữa của truyện.',
+            description: 'Tên gọi thường gắn với việc ngưng tụ một viên đan bên trong cơ thể.',
             level: 'Trung kỳ',
-            note: 'Dùng để test badge và trạng thái nổi bật.'
+            note: 'Một số truyện dùng Kết Đan để gọi quá trình kết thành Kim Đan.'
         },
         {
             title: 'Nguyên Anh',
             slug: 'nguyen-anh',
             description: 'Tầng cao của nhiều hệ thống tu luyện, thể hiện bước nhảy về thần thức và pháp lực.',
             level: 'Cao kỳ',
-            note: 'Mẫu rất hợp cho mô tả dài hơn trên mobile.'
+            note: 'Thường được mô tả bằng hình tượng một nguyên anh; cơ chế cụ thể tùy truyện.'
         }
     ],
     thuatNgu: [

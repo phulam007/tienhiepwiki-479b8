@@ -1,0 +1,27 @@
+import { getCollection } from 'astro:content';
+import type { APIRoute } from 'astro';
+import { siteSearchItems } from '../data/siteData';
+
+export const prerender = true;
+export const GET: APIRoute = async () => {
+    const profiles = await getCollection('nhanVat', ({ data }) => Boolean(data.anh));
+    const items = profiles.map(({ id, data }) => ({
+        label: data.ten,
+        href: '/nhan-vat/' + encodeURIComponent(id) + '/',
+        category: 'Nhân vật',
+        description: data.boTruyen,
+        keywords: [data.boTruyen, data.monPhai ?? '', ...(data.tags ?? [])]
+    }));
+    for (const s of siteSearchItems) {
+        if (s.category === 'Nhân vật') {
+            const match = items.find((entry) => entry.href.replace(/\/$/, '') === s.href.replace(/\/$/, ''));
+            if (match) {
+                match.description = s.description;
+                match.keywords = [...new Set([...match.keywords, ...s.keywords])];
+            }
+        } else {
+            items.push(s.label === 'Phàm Nhân Tu Tiên' ? { ...s, href: '/bo-truyen/pham-nhan-tu-tien/' } : s);
+        }
+    }
+    return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
+};

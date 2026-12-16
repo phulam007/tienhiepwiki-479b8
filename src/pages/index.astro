@@ -1,80 +1,69 @@
 ---
 import Layout from '../layouts/Layout.astro';
+const shelves = [
+    ['01', 'Nhân vật', '/nhan-vat/', 'Xuất thân, môn phái và vai trò của từng nhân vật.'],
+    ['02', 'Bộ truyện', '/bo-truyen/', 'Bắt đầu từ tác phẩm và lần theo các hồ sơ liên quan.'],
+    ['03', 'Cảnh giới', '/canh-gioi/', 'Các nấc tu luyện thường gặp và cách gọi trong truyện.'],
+    ['04', 'Thuật ngữ', '/thuat-ngu/', 'Tra nhanh linh căn, thần thức, bế quan và pháp bảo.'],
+];
 ---
-
-<Layout title="Trang chủ">
+<Layout title="Tra cứu truyện tiên hiệp" description="Tra cứu nhân vật, cảnh giới và thuật ngữ tiên hiệp bằng tiếng Việt. Khám phá Phàm Nhân Tu Tiên, hồ sơ Hàn Lập và các khái niệm tu luyện.">
     <main class="page-shell">
-        <section class="home-intro">
-            <span class="eyebrow">Tiên hiệp · huyền huyễn · tra cứu nhanh</span>
-            <h1 class="home-title">Chọn mục bạn cần để test nhanh giao diện và dữ liệu mẫu.</h1>
-            <p class="home-copy">
-                Trang này chỉ giữ phần điều hướng ngắn gọn, không còn khối hero lớn chiếm diện tích nữa.
-            </p>
+        <section class="opening" aria-labelledby="featured-title">
+            <div class="opening-copy">
+                <div class="edition"><span></span> Tàng thư tiên hiệp · Quyển 01</div>
+                <h1 id="featured-title">Phàm Nhân<br /> Tu Tiên</h1>
+                <p>Từ một làng nghèo đến Thất Huyền Môn. Khám phá hành trình của Hàn Lập, đọc hồ sơ nhân vật và tra cứu các khái niệm tu luyện trong truyện.</p>
+                <div class="entry-actions">
+                    <a class="read" href="/bo-truyen/pham-nhan-tu-tien/">Khám phá bộ truyện <span aria-hidden="true">→</span></a>
+                    <a class="plain" href="/nhan-vat/han-lap/">Hồ sơ Hàn Lập</a>
+                </div>
+            </div>
+            <figure class="hero-portrait">
+                <img src="/images/nhan-vat/han-lap.webp" alt="Tranh minh họa Hàn Lập trong áo vải trên đường núi" width="480" height="720" fetchpriority="high" />
+                <figcaption><strong>Hàn Lập</strong><small>Minh họa không chính thức</small></figcaption>
+            </figure>
         </section>
-
-        <section style="margin-top: 1.5rem;">
-            <h2 class="section-heading">Đi thẳng đến mục bạn cần</h2>
-
-            <div class="card-grid compact-grid">
-                <a href="/nhan-vat" class="soft-card">
-                    <div class="eyebrow" style="margin-bottom: 0.9rem;">⚔️ Nhân vật</div>
-                    <h2 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: #4c3826;">Hồ sơ nhân vật</h2>
-                    <p class="section-copy">Lọc nhanh theo bộ truyện, cảnh giới và các nhãn nổi bật.</p>
-                </a>
-
-                <a href="/bo-truyen" class="soft-card">
-                    <div class="eyebrow" style="margin-bottom: 0.9rem;">📖 Bộ truyện</div>
-                    <h2 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: #4c3826;">Danh mục tác phẩm</h2>
-                    <p class="section-copy">Tập trung vào những bộ truyện lớn, dễ xem trên màn hình nhỏ.</p>
-                </a>
-
-                <a href="/canh-gioi" class="soft-card">
-                    <div class="eyebrow" style="margin-bottom: 0.9rem;">🌀 Cảnh giới</div>
-                    <h2 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: #4c3826;">Hệ thống tu luyện</h2>
-                    <p class="section-copy">Diễn giải thứ bậc tu hành theo cách ngắn gọn, dễ hiểu.</p>
-                </a>
-
-                <a href="/thuat-ngu" class="soft-card">
-                    <div class="eyebrow" style="margin-bottom: 0.9rem;">📚 Thuật ngữ</div>
-                    <h2 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: #4c3826;">Từ điển tiên hiệp</h2>
-                    <p class="section-copy">Giải nghĩa nhanh các khái niệm như Kim Đan, Nguyên Anh, linh căn.</p>
-                </a>
+        <section class="shelves">
+            <div class="shelves-heading"><span>Tủ sách</span><h2>Mở một mục tra cứu</h2></div>
+            <div class="shelf-grid">
+                {shelves.map(([n, title, url, copy]) => (
+                    <a class="shelf" href={url}>
+                        <span class="shelf-no">{n} <span aria-hidden="true">→</span></span>
+                        <h3>{title}</h3>
+                        <p>{copy}</p>
+                    </a>
+                ))}
             </div>
         </section>
     </main>
 </Layout>
-
 <style>
-    .home-intro {
-        display: grid;
-        gap: 0.85rem;
-        margin-bottom: 1rem;
-        padding: 1.1rem 0.15rem 0.35rem;
-    }
-
-    .home-title {
-        font-size: clamp(1.45rem, 3vw, 2.2rem);
-        line-height: 1.15;
-        color: #4c3826;
-        margin: 0;
-    }
-
-    .home-copy {
-        color: #6a553d;
-        max-width: 46rem;
-    }
-
-    .card-grid a {
-        text-decoration: none;
-    }
-
-    .compact-grid {
-        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    }
-
-    @media (max-width: 720px) {
-        .compact-grid {
-            grid-template-columns: 1fr;
-        }
-    }
+    .opening { display:grid; grid-template-columns:minmax(0, 1fr) minmax(250px, 35%); min-height:420px; overflow:hidden; color:#f6eedb; border-radius:1.1rem; background:#202923; box-shadow:0 15px 36px #17261c24; }
+    .opening-copy { position:relative; isolation:isolate; align-self:stretch; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; padding:clamp(1.5rem,6vw,4.25rem); background:radial-gradient(ellipse at 12% 5%, #435849 0%, transparent 62%), repeating-linear-gradient(115deg,#ffffff00 0 24px,#ffffff0b 25px,#ffffff00 26px 50px); }
+    .edition { color:#edc184; display:flex; align-items:center; gap:.65rem; text-transform:uppercase; font-size:.72rem; font-weight:700; letter-spacing:.14em; margin-bottom:1rem; }
+    .edition span { background:#dba66c; width:7px; height:7px; transform:rotate(45deg); }
+    h1 { font-family:Georgia,'Times New Roman',serif; font-weight:600; font-size:clamp(2.55rem,7vw,5.3rem); line-height:1.07; letter-spacing:-.035em; margin-bottom:.85rem; }
+    .opening p { color:#e3dfcb; max-width:35rem; font-size:clamp(.98rem,2vw,1.12rem); line-height:1.65; }
+    .entry-actions { display:flex; flex-wrap:wrap; gap:.6rem 1rem; align-items:center; margin-top:1.3rem; }
+    .entry-actions a { display:inline-flex; align-items:center; min-height:44px; font-weight:680; font-size:.9rem; }
+    .read { color:#241b12; background:#e8be83; padding:.65rem .9rem; border-radius:.4rem; gap:.6rem; }
+    .read:hover { background:#f4d6a9; }
+    .plain { color:#f6eedb; text-decoration:underline; text-underline-offset:4px; }
+    .hero-portrait { position:relative; margin:0; min-height:0; }
+    .hero-portrait img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 34%; }
+    .hero-portrait figcaption { position:absolute; inset:auto 0 0; padding:1.75rem 1.25rem .95rem; background:linear-gradient(transparent,#1e241ded 75%); display:grid; gap:.15rem; }
+    .hero-portrait small { color:#eee3ca; }
+    .shelves { margin-top:2rem; }
+    .shelves-heading { display:grid; gap:.3rem; margin-bottom:.85rem; }
+    .shelves-heading span { text-transform:uppercase; color:#785029; letter-spacing:.15em; font-weight:700; font-size:.72rem; }
+    .shelves-heading h2 { font-family:Georgia,'Times New Roman',serif; font-size:clamp(1.55rem,3vw,2.2rem); }
+    .shelf-grid { display:grid; gap:.75rem; grid-template-columns:repeat(4,minmax(0,1fr)); }
+    .shelf { min-width:0; background:#fffaf1; border:1px solid #deceb4; border-radius:.7rem; padding:1rem; box-shadow:0 3px 6px #2d1e100a; }
+    .shelf:hover { border-color:#987043; background:#fff7e8; }
+    .shelf-no { display:flex; justify-content:space-between; color:#815031; font-size:.77rem; font-weight:750; letter-spacing:.15em; }
+    .shelf h3 { margin:.45rem 0 .25rem; font-size:1.16rem; color:#2f3021; }
+    .shelf p { color:#584b3c; font-size:.9rem; line-height:1.5; }
+    @media (max-width:780px) { .shelf-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .opening { min-height:355px; grid-template-columns:minmax(0,1fr) minmax(155px,36%); } }
+    @media (max-width:510px) { .opening { grid-template-columns:1fr; min-height:0; } .opening-copy { padding:1.3rem 1.05rem; } .opening h1 br { display:none; } .opening h1 { font-size:2.45rem; } .hero-portrait { height:175px; } .hero-portrait img { object-position:center 33%; } .shelf { padding:.8rem; } }
 </style>
