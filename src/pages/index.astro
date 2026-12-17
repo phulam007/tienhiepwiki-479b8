@@ -1,96 +1,77 @@
 ---
 import Layout from '../layouts/Layout.astro';
+const book = '/bo-truyen/pham-nhan-tu-tien/';
+const selected = [
+ ['han-lap','Hàn Lập','Người rời làng Thanh Ngưu'],
+ ['mac-dai-phu','Mặc đại phu','Người thầy ở Thần Thủ Cốc'],
+ ['nam-cung-uyen','Nam Cung Uyển','Tu sĩ Yểm Nguyệt Tông']
+];
 const shelves = [
-    ['01', 'Nhân vật', '/nhan-vat/', 'Xuất thân, môn phái và vai trò của từng nhân vật.'],
-    ['02', 'Bộ truyện', '/bo-truyen/', 'Bắt đầu từ tác phẩm và lần theo các hồ sơ liên quan.'],
-    ['03', 'Cảnh giới', '/canh-gioi/', 'Các nấc tu luyện thường gặp và cách gọi trong truyện.'],
-    ['04', 'Thuật ngữ', '/thuat-ngu/', 'Tra nhanh linh căn, thần thức, bế quan và pháp bảo.'],
+ ['Nhân vật','/nhan-vat/','Xuất thân, môn phái và các mối quan hệ.'],
+ ['Bộ truyện','/bo-truyen/','Hồ sơ và cẩm nang theo từng tác phẩm.'],
+ ['Cảnh giới','/canh-gioi/','Đối chiếu các nấc tu luyện.'],
+ ['Thuật ngữ','/thuat-ngu/','Tra nhanh linh căn, thần thức và pháp bảo.']
 ];
 ---
-<Layout title="Tra cứu truyện tiên hiệp" description="Tra cứu nhân vật, cảnh giới và thuật ngữ tiên hiệp bằng tiếng Việt. Khám phá Phàm Nhân Tu Tiên, hồ sơ Hàn Lập và các khái niệm tu luyện.">
-    <main class="page-shell">
-        <section class="opening" aria-labelledby="featured-title">
-            <div class="opening-copy">
-                <div class="edition"><span></span> Tàng thư tiên hiệp · Quyển 01</div>
-                <h1 id="featured-title">Phàm Nhân<br /> Tu Tiên</h1>
-                <p>Từ một làng nghèo đến Thất Huyền Môn. Khám phá hành trình của Hàn Lập, đọc hồ sơ nhân vật và tra cứu các khái niệm tu luyện trong truyện.</p>
-                <div class="entry-actions">
-                    <a class="read" href="/bo-truyen/pham-nhan-tu-tien/">Khám phá bộ truyện <span aria-hidden="true">→</span></a>
-                    <a class="plain" href="/nhan-vat/han-lap/">Hồ sơ Hàn Lập</a>
-                </div>
-            </div>
-            <figure class="hero-portrait">
-                <img src="/images/nhan-vat/han-lap.webp" alt="Tranh minh họa Hàn Lập trong áo vải trên đường núi" width="480" height="720" fetchpriority="high" />
-                <figcaption><strong>Hàn Lập</strong><small>Minh họa không chính thức</small></figcaption>
-            </figure>
-        </section>
-        <section class="shelves">
-            <div class="shelves-heading"><span>Tủ sách</span><h2>Mở một mục tra cứu</h2></div>
-            <div class="shelf-grid">
-                {shelves.map(([n, title, url, copy]) => (
-                    <a class="shelf" href={url}>
-                        <span class="shelf-no">{n} <span aria-hidden="true">→</span></span>
-                        <h3>{title}</h3>
-                        <p>{copy}</p>
-                    </a>
-                ))}
-            </div>
-        </section>
-    </main>
+<Layout title="Tra cứu truyện tiên hiệp" description="Tra cứu nhân vật, cảnh giới và thuật ngữ tiên hiệp bằng tiếng Việt. Khám phá Phàm Nhân Tu Tiên, hồ sơ Hàn Lập và các khái niệm tu luyện." image="/images/nhan-vat/han-lap-chan-dung.webp">
+ <main class="page-shell home">
+  <section class="cover">
+   <div class="lead">
+    <span class="seal">Tàng thư tiên hiệp</span>
+    <h1>Phàm Nhân<br/>Tu Tiên</h1>
+    <p>Từ Thất Huyền Môn đến Hoàng Phong Cốc. Lần theo nhân vật, môn phái và từng chương trong nguyên tác Vong Ngữ.</p>
+    <div class="actions"><a class="primary" href={book+'#nhan-vat'}>Xem dàn nhân vật</a><a class="secondary" href={book}>Cẩm nang bộ truyện</a></div>
+   </div>
+   <figure class="frame">
+    <img src="/images/nhan-vat/han-lap-chan-dung.webp" alt="Chân dung minh họa Hàn Lập trước rặng thông" width="303" height="508" fetchpriority="high"/>
+    <figcaption>Hàn Lập <small>Minh họa AI, không chính thức</small></figcaption>
+   </figure>
+  </section>
+  <section class="feature" aria-labelledby="cast-title">
+   <header><h2 id="cast-title">Ba nhân vật để bắt đầu</h2><a href={book+'#nhan-vat'}>Toàn bộ hồ sơ</a></header>
+   <div class="portraits">{selected.map(([slug,name,role])=>
+    <a href={'/nhan-vat/'+slug+'/'}><img src={'/images/nhan-vat/'+slug+'-chan-dung.webp'} alt={'Minh họa '+name} width="303" height="508" loading="lazy"/><div><h3>{name}</h3><p>{role}</p></div></a>)}</div>
+  </section>
+  <section class="shelves" aria-labelledby="shelf-title">
+   <h2 id="shelf-title">Tra cứu theo chủ đề</h2>
+   <ul>{shelves.map(([name,href,copy])=><li><a href={href}><strong>{name}</strong><span>{copy}</span></a></li>)}</ul>
+  </section>
+ </main>
 </Layout>
 <style>
-    .opening { display:grid; grid-template-columns:minmax(0, 1fr) minmax(250px, 35%); min-height:420px; overflow:hidden; color:#f6eedb; border-radius:1.1rem; background:#202923; box-shadow:0 15px 36px #17261c24; }
-    .opening-copy { position:relative; isolation:isolate; align-self:stretch; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; padding:clamp(1.5rem,6vw,4.25rem); background:radial-gradient(ellipse at 12% 5%, #435849 0%, transparent 62%), repeating-linear-gradient(115deg,#ffffff00 0 24px,#ffffff0b 25px,#ffffff00 26px 50px); }
-    .edition { color:#edc184; display:flex; align-items:center; gap:.65rem; text-transform:uppercase; font-size:.72rem; font-weight:700; letter-spacing:.14em; margin-bottom:1rem; }
-    .edition span { background:#dba66c; width:7px; height:7px; transform:rotate(45deg); }
-    h1 { font-family:Georgia,'Times New Roman',serif; font-weight:600; font-size:clamp(2.55rem,7vw,5.3rem); line-height:1.07; letter-spacing:-.035em; margin-bottom:.85rem; }
-    .opening p { color:#e3dfcb; max-width:35rem; font-size:clamp(.98rem,2vw,1.12rem); line-height:1.65; }
-    .entry-actions { display:flex; flex-wrap:wrap; gap:.6rem 1rem; align-items:center; margin-top:1.3rem; }
-    .entry-actions a { display:inline-flex; align-items:center; min-height:44px; font-weight:680; font-size:.9rem; }
-    .read { color:#241b12; background:#e8be83; padding:.65rem .9rem; border-radius:.4rem; gap:.6rem; }
-    .read:hover { background:#f4d6a9; }
-    .plain { color:#f6eedb; text-decoration:underline; text-underline-offset:4px; }
-    .hero-portrait { position:relative; margin:0; min-height:0; }
-    .hero-portrait img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 34%; }
-    .hero-portrait figcaption { position:absolute; inset:auto 0 0; padding:1.75rem 1.25rem .95rem; background:linear-gradient(transparent,#1e241ded 75%); display:grid; gap:.15rem; }
-    .hero-portrait small { color:#eee3ca; }
-    .shelves { margin-top:2rem; }
-    .shelves-heading { display:grid; gap:.3rem; margin-bottom:.85rem; }
-    .shelves-heading span { text-transform:uppercase; color:#785029; letter-spacing:.15em; font-weight:700; font-size:.72rem; }
-    .shelves-heading h2 { font-family:Georgia,'Times New Roman',serif; font-size:clamp(1.55rem,3vw,2.2rem); }
-    .shelf-grid { display:grid; gap:.75rem; grid-template-columns:repeat(4,minmax(0,1fr)); }
-    .shelf { min-width:0; background:#fffaf1; border:1px solid #deceb4; border-radius:.7rem; padding:1rem; box-shadow:0 3px 6px #2d1e100a; }
-    .shelf:hover { border-color:#987043; background:#fff7e8; }
-    .shelf-no { display:flex; justify-content:space-between; color:#815031; font-size:.77rem; font-weight:750; letter-spacing:.15em; }
-    .shelf h3 { margin:.45rem 0 .25rem; font-size:1.16rem; color:#2f3021; }
-    .shelf p { color:#584b3c; font-size:.9rem; line-height:1.5; }
-    @media (max-width:780px) { .shelf-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .opening { min-height:355px; grid-template-columns:minmax(0,1fr) minmax(155px,36%); } }
-    @media (max-width:510px) {
-        .page-shell { padding-top: .85rem; }
-        .opening {
-            grid-template-columns: minmax(0, 1fr) clamp(4.65rem, 26vw, 6.4rem);
-            grid-template-rows: auto auto auto auto;
-            align-items: start;
-            gap: .45rem .75rem;
-            min-height: 0;
-            padding: .9rem;
-            background: radial-gradient(ellipse at 12% 5%, #435849, #202923 78%);
-        }
-        .opening-copy { display: contents; }
-        .edition { grid-column: 1; grid-row: 1; align-self: end; margin: 0; font-size: .59rem; line-height: 1.35; letter-spacing: .1em; gap: .45rem; }
-        .edition span { flex-shrink: 0; width: 5px; height: 5px; }
-        .opening h1 { grid-column: 1; grid-row: 2; margin: 0; font-size: clamp(1.8rem, 7.5vw, 2.6rem); }
-        .opening p { grid-column: 1 / -1; grid-row: 3; font-size: .94rem; line-height: 1.55; margin-top: .15rem; }
-        .hero-portrait { grid-column: 2; grid-row: 1 / 3; height: clamp(6.25rem, 32vw, 7.5rem); width: 100%; border-radius: .5rem; overflow: hidden; }
-        .hero-portrait img { object-position: center 31%; }
-        .hero-portrait figcaption { padding: .75rem .25rem .25rem; text-align: center; line-height: 1.1; background: linear-gradient(transparent, #202923e8 55%); }
-        .hero-portrait strong { display: none; }
-        .hero-portrait small { font-size: .63rem; }
-        .entry-actions { grid-column: 1 / -1; grid-row: 4; margin-top: .25rem; gap: .15rem .7rem; }
-        .entry-actions a { font-size: .84rem; }
-        .shelves { margin-top: 1.25rem; }
-        .shelf-grid { gap: .55rem; }
-        .shelf { padding: .75rem; }
-        .shelf h3 { margin-top: .25rem; }
-    }
+.home{max-width:1056px}
+.cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.57fr);align-items:center;gap:clamp(1rem,5vw,4rem);background:var(--wiki-river) url('/images/ui/song-nui.svg') center bottom/cover no-repeat;color:#eff6f4;padding:clamp(1.15rem,5.2vw,4.2rem);border-radius:16px 16px 4px 4px;isolation:isolate}
+.seal{display:inline-block;border-left:3px solid #e6957b;padding-left:.6rem;color:#d5e3df;font-size:.84rem;font-weight:680;margin-bottom:.75rem}
+.lead h1{font:700 clamp(2.8rem,7.7vw,5.65rem)/.99 var(--wiki-display);letter-spacing:-.05em;margin:0 0 1rem}
+.lead p{max-width:34ch;color:#e1ebe7;line-height:1.65;font-size:clamp(.96rem,2vw,1.14rem)}
+.actions{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap;margin-top:1rem}
+.actions a{display:inline-flex;min-height:44px;align-items:center;font-weight:740;font-size:.94rem}
+.primary{color:var(--wiki-river);background:#e0ece5;padding:.52rem .85rem;border-radius:.36rem}
+.primary:hover{background:#fff}
+.secondary,.feature header a{text-decoration:underline;text-underline-offset:.22em}
+.frame{width:min(100%,250px);margin:0 auto;position:relative;border:1px solid #a0b8bd;padding:.3rem}
+.frame img{display:block;width:100%;height:auto;max-height:370px;object-fit:cover;object-position:center 29%}
+.frame figcaption{position:absolute;inset:auto .3rem .3rem;background:#12303bea;padding:.45rem .6rem;font-size:.92rem;display:grid;line-height:1.4}
+.frame small{font-size:.67rem;color:#d4e4de}
+.feature,.shelves{margin-top:clamp(1.65rem,5vw,3rem)}
+h2{font:700 clamp(1.55rem,3.4vw,2.35rem)/1.15 var(--wiki-display);margin-bottom:.72rem}
+.feature header{display:flex;gap:.1rem 1rem;flex-wrap:wrap;align-items:baseline;justify-content:space-between;margin-bottom:.5rem}
+.feature header a{color:var(--wiki-link);min-height:44px;display:inline-flex;align-items:center}
+.portraits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.45rem,2.3vw,1.45rem)}
+.portraits a{min-width:0;border-bottom:1px solid var(--wiki-rule);padding-bottom:.7rem}
+.portraits img{width:100%;height:auto;aspect-ratio:1.45;object-fit:cover;object-position:center 27%;border-radius:6px 6px 0 0}
+.portraits h3{font:700 clamp(.93rem,2.75vw,1.38rem)/1.2 var(--wiki-display);margin-top:.55rem;overflow-wrap:anywhere}
+.portraits p{font-size:.91rem;color:var(--wiki-muted);line-height:1.4;margin-top:.2rem}
+.portraits a:hover h3{color:var(--wiki-seal)}
+.shelves ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.4rem}
+.shelves a{display:grid;gap:.1rem;min-height:44px;padding:.6rem 0;border-top:1px solid var(--wiki-rule)}
+.shelves a strong{color:var(--wiki-link)}.shelves a span{color:var(--wiki-muted);font-size:.91rem}
+@media(max-width:600px){
+ .cover{grid-template-columns:minmax(0,1fr) clamp(4.35rem,25vw,8rem);gap:.6rem .75rem;padding:.95rem}
+ .lead{display:contents}.seal,.lead h1{grid-column:1}.seal{align-self:end;margin:0;font-size:.71rem}.lead h1{font-size:clamp(1.95rem,9vw,3rem);margin:0}
+ .frame{grid-column:2;grid-row:1/3;align-self:center;padding:.17rem}.frame figcaption{display:none}
+ .lead p,.actions{grid-column:1/-1}.lead p{max-width:44ch}.actions{margin:0}.actions a{font-size:.86rem}
+ .portraits img{aspect-ratio:.9;object-position:center 26%}.portraits p{display:none}.shelves a span{font-size:.82rem}
+ .feature header{gap:0 .7rem;margin-bottom:.35rem}.feature header h2{margin-bottom:0}
+}
 </style>

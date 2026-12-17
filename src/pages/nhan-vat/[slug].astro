@@ -1,252 +1,99 @@
 ---
-import { getCollection, render } from 'astro:content'; // Khác biệt ở đây: import 'render' tách biệt
-import LayoutComp from '../../layouts/Layout.astro';
-export const Layout = LayoutComp;
-// 1. Hàm getStaticPaths sinh đường dẫn tĩnh
+import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+
+const realm = '/bo-truyen/pham-nhan-tu-tien/';
 export async function getStaticPaths() {
-    const cacNhanVat = await getCollection('nhanVat');
-    return cacNhanVat.map((nhanVat) => ({
-        // Astro v6 sử dụng nhanVat.id làm định danh mặc định cho file (thay vì .slug)
-        params: { slug: nhanVat.id },
-        props: { nhanVat }
+    const cast = await getCollection('nhanVat');
+    return cast.map((member) => ({
+        params: { slug: member.id },
+        props: { member, related: cast.filter(p => p.id !== member.id && p.data.anh && p.data.boTruyen === member.data.boTruyen) }
     }));
 }
-
-// 2. Lấy dữ liệu ra
-const { nhanVat } = Astro.props;
-
-// Kiểm tra nhanh xem data có tồn tại không để tránh lỗi nát trang
-if (!nhanVat) {
-    return Astro.redirect('/404');
-}
-
-// Cách render nội dung Markdown mới của Astro v6
-const { Content } = await render(nhanVat);
+const { member, related } = Astro.props;
+const { data } = member;
+const { Content, headings } = await render(member);
+const chapters = headings.filter((h) => h.depth === 2);
+const isPhamNhan = data.boTruyen === 'Phàm Nhân Tu Tiên';
+const custom = data.anh?.endsWith('-chan-dung.webp');
+const connections: Record<string,string[]> = {
+ 'han-lap':['mac-dai-phu','truong-thiet','nam-cung-uyen'], 'mac-dai-phu':['han-lap','truong-thiet','vuong-ho-phap'],
+ 'truong-thiet':['han-lap','mac-dai-phu','le-phi-vu'], 'le-phi-vu':['han-lap','truong-thiet','vuong-ho-phap'],
+ 'vuong-ho-phap':['han-lap','truong-thiet','mac-dai-phu'], 'nam-cung-uyen':['han-lap','ly-hoa-nguyen','tran-xao-thien'],
+ 'tran-xao-thien':['han-lap','ly-hoa-nguyen','dong-huyen-nhi'], 'dong-huyen-nhi':['hong-phat','han-lap','tran-xao-thien'],
+ 'ly-hoa-nguyen':['han-lap','hong-phat','tran-xao-thien'], 'hong-phat':['dong-huyen-nhi','ly-hoa-nguyen','han-lap'],
+};
+const picks = connections[member.id]?.map((id) => related.find(p => p.id === id)).filter(Boolean) ?? related.slice(0,3);
 ---
-
-<Layout title={nhanVat.data.ten + " trong " + nhanVat.data.boTruyen} description={nhanVat.data.moTa ?? `Hồ sơ ${nhanVat.data.ten} trong ${nhanVat.data.boTruyen}: xuất thân, môn phái và vai trò, có minh họa và nguồn đối chiếu.`} image={nhanVat.data.anh} noindex={!nhanVat.data.anh}>
-    <main class="page-shell profile-page">
-        <!-- Breadcrumb -->
-        <nav class="breadcrumb surface" aria-label="Đường dẫn">
-            <a href="/">Trang chủ</a> ›
-            <a href="/nhan-vat/">Nhân vật</a> ›
-            <span>{nhanVat.data.ten}</span>
-        </nav>
-
-        <div class="layout">
-            <!-- Sidebar thông tin -->
-            <aside class="sidebar surface">
-                {nhanVat.data.anh ? (
-                    <figure class="portrait">
-                        <img src={nhanVat.data.anh} alt={nhanVat.data.anhAlt ?? nhanVat.data.ten} width={nhanVat.data.anh.endsWith("-chan-dung.webp") ? 303 : 480} height={nhanVat.data.anh.endsWith("-chan-dung.webp") ? 508 : 720} fetchpriority="high" />
-                        <figcaption>Minh họa AI, không phải tạo hình chính thức</figcaption>
-                    </figure>
-                ) : (
-                    <div class="avatar-lg">{nhanVat.data.ten.charAt(0)}</div>
-                )}
-                <div class="identity">
-                    <h1>{nhanVat.data.ten}</h1>
-                <p class="bo-truyen">{nhanVat.data.boTruyen === 'Phàm Nhân Tu Tiên' ? <a href="/bo-truyen/pham-nhan-tu-tien/#nhan-vat">{nhanVat.data.boTruyen}</a> : nhanVat.data.boTruyen}</p>
-
-                <div class="tags">
-                    {nhanVat.data.tags.map((tag) => <span class="tag">{tag}</span>)}
-                </div>
-
-                </div>
-
-                <table class="info-table">
-                    <tr>
-                        <th scope="row" class="label">Cảnh giới</th>
-                        <td>{nhanVat.data.canhGioi}</td>
-                    </tr>
-                    <tr>
-                        <th scope="row" class="label">Xuất thân</th>
-                        <td>{nhanVat.data.xuatThan}</td>
-                    </tr>
-                    {
-                        nhanVat.data.monPhai && (
-                            <tr>
-                                <th scope="row" class="label">Môn phái</th>
-                                <td>{nhanVat.data.monPhai}</td>
-                            </tr>
-                        )
-                    }
-                </table>
-            </aside>
-
-            <!-- Nội dung markdown -->
-            <article class="content surface markdown">
-                <Content />
-            </article>
-        </div>
-    </main>
+<Layout title={data.ten + ' trong ' + data.boTruyen} description={data.moTa ?? `Hồ sơ ${data.ten} trong ${data.boTruyen}: xuất thân, môn phái và vai trò, có minh họa và nguồn đối chiếu.`} image={data.anh} noindex={!data.anh}>
+ <main class="page-shell dossier">
+  <nav class="trail" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href={isPhamNhan ? realm+'#nhan-vat' : '/nhan-vat/'}>{isPhamNhan ? data.boTruyen : 'Nhân vật'}</a><span aria-hidden="true">/</span><span>{data.ten}</span></nav>
+  <header class="identity">
+   {data.anh && <figure class="art">
+    <img src={data.anh} alt={data.anhAlt ?? data.ten} width={custom ? 303 : 480} height={custom ? 508 : 720} fetchpriority="high"/>
+    <figcaption>Minh họa AI, không phải tạo hình chính thức</figcaption>
+   </figure>}
+   <div class="id-copy">
+    <p class="work">{data.boTruyen}</p><h1>{data.ten}</h1>
+    <p class="role">{data.tags[0]}</p>
+    <dl class="facts">
+     <div><dt>Cảnh giới</dt><dd>{data.canhGioi}</dd></div>
+     <div><dt>Xuất thân</dt><dd>{data.xuatThan}</dd></div>
+     {data.monPhai && <div><dt>Môn phái</dt><dd>{data.monPhai}</dd></div>}
+    </dl>
+   </div>
+  </header>
+  <div class="reading">
+   {chapters.length > 0 && <aside class="contents">
+    <details open>
+     <summary>Trong hồ sơ</summary>
+     <ol>{chapters.map(h=><li><a href={'#'+h.slug}>{h.text}</a></li>)}</ol>
+    </details>
+   </aside>}
+   <article class="prose"><Content/></article>
+  </div>
+  {picks.length > 0 && <section class="next" aria-labelledby="related-title">
+   <h2 id="related-title">Hồ sơ đọc tiếp</h2>
+   <div>{picks.map(p=>p && <a href={'/nhan-vat/'+p.id+'/'}>
+    <img src={p.data.anh} alt={p.data.anhAlt ?? p.data.ten} width="46" height="62" loading="lazy" decoding="async"/>
+    <span><strong>{p.data.ten}</strong><small>{p.data.tags[0]}</small></span>
+   </a>)}</div>
+  </section>}
+ </main>
 </Layout>
-
 <style>
-    .breadcrumb {
-        display: inline-flex;
-        flex-wrap: wrap;
-        gap: 0.35rem;
-        padding: 0.8rem 1rem;
-        border-radius: 999px;
-        font-size: 0.9rem;
-        color: rgba(98, 74, 48, 0.82);
-        margin-bottom: 1.25rem;
-    }
-
-    .breadcrumb a {
-        color: #8a5d14;
-    }
-    .breadcrumb span {
-        color: #4c3826;
-    }
-
-    .layout {
-        display: grid;
-        grid-template-columns: minmax(240px, 280px) minmax(0, 1fr);
-        gap: 1.25rem;
-        align-items: start;
-    }
-
-    /* Sidebar */
-    .sidebar {
-        padding: 1.25rem;
-        text-align: center;
-        position: sticky;
-        top: 6.25rem;
-    }
-
-    .portrait { margin: 0 auto 1rem; max-width: 230px; }
-    .portrait img { display: block; width: 100%; height: auto; border-radius: 14px; }
-    .portrait figcaption { margin-top: 0.4rem; font-size: 0.72rem; color: #77634f; }
-
-    .avatar-lg {
-        width: 80px;
-        height: 80px;
-        border-radius: 50%;
-        background: linear-gradient(135deg, rgba(215, 180, 106, 0.24), rgba(233, 204, 140, 0.18));
-        border: 1px solid rgba(161, 110, 32, 0.18);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 32px;
-        font-weight: 600;
-        color: #7f541a;
-        margin: 0 auto 16px;
-    }
-
-    .sidebar h1 {
-        font-size: 1.35rem;
-        color: #4c3826;
-        margin-bottom: 0.35rem;
-    }
-    .bo-truyen {
-        font-size: 0.84rem;
-        color: #77634f;
-        margin-bottom: 0.9rem;
-    }
-
-    .tags {
-        display: flex;
-        gap: 0.45rem;
-        flex-wrap: wrap;
-        justify-content: center;
-        margin-bottom: 1rem;
-    }
-    .tag {
-        font-size: 0.72rem;
-        padding: 0.25rem 0.6rem;
-        border-radius: 20px;
-        background: rgba(207, 162, 72, 0.12);
-        color: #8a5d14;
-        border: 1px solid rgba(161, 110, 32, 0.16);
-    }
-
-    .info-table {
-        width: 100%;
-        font-size: 0.93rem;
-        text-align: left;
-        border-collapse: collapse;
-    }
-    .info-table tr {
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-    .info-table tr:last-child {
-        border: none;
-    }
-    .info-table td,
-    .info-table th {
-        padding: 0.75rem 0.25rem;
-        color: #4f3b28;
-        vertical-align: top;
-    }
-    .info-table .label {
-        color: rgba(98, 74, 48, 0.72);
-        width: 5rem;
-        font-weight: 600;
-    }
-
-    /* Nội dung markdown */
-    .content {
-        padding: clamp(1.1rem, 2.5vw, 2rem);
-    }
-
-    .content :global(h2) {
-        font-size: 1.15rem;
-        color: #5b4025;
-        margin: 1.5rem 0 0.75rem;
-        padding-bottom: 8px;
-        border-bottom: 1px solid rgba(161, 110, 32, 0.12);
-    }
-    .content :global(p) {
-        color: #4f3b28;
-        line-height: 1.8;
-        margin-bottom: 0.9rem;
-    }
-    .content :global(ul) {
-        padding-left: 1.25rem;
-        color: #4f3b28;
-        line-height: 1.9;
-    }
-    .content :global(ul) { list-style: disc; }
-
-    .content :global(strong) {
-        color: #7c5318;
-    }
-    .content :global(a) {
-        color: #8a5d14;
-        text-decoration: underline;
-        text-underline-offset: 0.2em;
-    }
-
-    @media (max-width: 720px) {
-        .profile-page { padding-top: .75rem; }
-        .layout { grid-template-columns: 1fr; gap: .75rem; }
-        .sidebar {
-            position: static;
-            display: grid;
-            grid-template-columns: clamp(4.5rem, 26vw, 6.25rem) minmax(0, 1fr);
-            align-items: start;
-            gap: .35rem .85rem;
-            padding: .75rem;
-            border-radius: .85rem;
-            text-align: left;
-        }
-        .portrait { width: 100%; margin: 0; }
-        .portrait img { border-radius: .45rem; }
-        .portrait figcaption { font-size: .62rem; line-height: 1.3; margin-top: .2rem; }
-        .avatar-lg { max-width: 100%; margin: 0; }
-        .identity { overflow-wrap: anywhere; align-self: center; }
-        .sidebar h1 { font: 700 clamp(1.6rem, 7.3vw, 2.15rem)/1.1 Georgia, serif; }
-        .bo-truyen { margin-bottom: .55rem; }
-        .tags { justify-content: flex-start; gap: .25rem; margin-bottom: 0; }
-        .tag { padding: .19rem .42rem; font-size: .68rem; }
-        .info-table { grid-column: 1 / -1; font-size: .87rem; }
-        .info-table tr { border-bottom: 1px solid #a16e2020; }
-        .info-table td, .info-table th { padding: .32rem .2rem; }
-        .info-table .label { width: 4.8rem; }
-        .breadcrumb { width: 100%; padding: .55rem .75rem; margin-bottom: .55rem; border-radius: .65rem; font-size: .85rem; }
-        .content { border-radius: .85rem; padding: .95rem; overflow-wrap: anywhere; }
-        .content :global(p) { line-height: 1.65; }
-    }
+.dossier{max-width:1000px}
+.trail{display:flex;flex-wrap:wrap;gap:.24rem .49rem;margin-bottom:.75rem;color:var(--wiki-muted);font-size:.86rem}
+.trail a,.prose :global(a){color:var(--wiki-link);text-decoration:underline;text-underline-offset:.24em}
+.identity{display:grid;grid-template-columns:minmax(115px,195px) minmax(0,1fr);gap:clamp(1rem,4.5vw,3rem);background:#e8efec;border-top:4px solid var(--wiki-river);border-bottom:1px solid var(--wiki-rule);padding:clamp(.85rem,3.5vw,2.1rem);align-items:center}
+.identity:not(:has(.art)){grid-template-columns:1fr}
+.art{margin:0}
+.art img{display:block;width:100%;height:auto;max-height:230px;object-fit:cover;object-position:center 27%;border-radius:5px}
+.art figcaption{color:var(--wiki-muted);font-size:.72rem;line-height:1.3;margin-top:.35rem}
+.work{font-size:.85rem;color:var(--wiki-seal);font-weight:720}
+.identity h1{font:700 clamp(2.2rem,6vw,4.35rem)/1.05 var(--wiki-display);letter-spacing:-.036em;margin:.25rem 0;overflow-wrap:anywhere}
+.role{color:var(--wiki-muted);font-size:1.03rem}
+.facts{margin:1rem 0 0;display:grid;gap:.26rem}
+.facts div{display:grid;grid-template-columns:minmax(5rem,.28fr) minmax(0,1fr);gap:.55rem;padding-top:.26rem;border-top:1px solid var(--wiki-rule);max-width:37rem}
+.facts dt{font-weight:720;font-size:.86rem;color:var(--wiki-muted)}.facts dd{font-size:.92rem;overflow-wrap:anywhere}
+.reading{display:grid;grid-template-columns:minmax(8.5rem,.29fr) minmax(0,1fr);gap:clamp(1.15rem,4.3vw,3rem);margin:clamp(1.2rem,4vw,2.45rem) 0}
+.reading:not(:has(.contents)){grid-template-columns:minmax(0,1fr)}
+.contents{align-self:start;position:sticky;top:7rem;border-left:1px solid var(--wiki-rule);padding-left:.85rem}
+.contents summary{cursor:pointer;min-height:44px;padding:.6rem 0;font-weight:730}
+.contents ol{list-style:none}
+.contents a{display:block;min-height:44px;padding:.45rem .1rem;color:var(--wiki-link);line-height:1.4;font-size:.88rem}
+.contents a:hover{text-decoration:underline}
+.prose{max-width:69ch;min-width:0;overflow-wrap:anywhere}
+.prose :global(p),.prose :global(li){font-size:clamp(1rem,1.6vw,1.08rem);line-height:1.8;color:#273b40}
+.prose :global(p){margin-bottom:.95rem}.prose :global(ul){list-style:disc;padding-left:1.2rem}
+.prose :global(h2){font:700 clamp(1.32rem,3vw,1.78rem)/1.23 var(--wiki-display);margin:1.55rem 0 .55rem;padding-top:.45rem;border-top:1px solid var(--wiki-rule)}
+.next{border-top:1px solid var(--wiki-rule);padding-top:1rem}
+.next h2{font:700 clamp(1.35rem,3vw,1.8rem)/1.2 var(--wiki-display);margin-bottom:.6rem}
+.next>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem 1rem}
+.next a{display:flex;align-items:center;gap:.65rem;min-height:52px;padding:.38rem 0;border-bottom:1px solid var(--wiki-rule);min-width:0}
+.next img{flex:none;width:46px;height:62px;object-fit:cover;object-position:center 26%;border-radius:4px}
+.next small{display:block;color:var(--wiki-muted);font-size:.76rem;line-height:1.3}
+.next a:hover strong{color:var(--wiki-link)}
+@media(max-width:720px){.reading{grid-template-columns:1fr;gap:1rem}.contents{position:static;border-top:1px solid var(--wiki-rule);border-left:0;padding-left:0}.contents ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .7rem}.contents a{font-size:.84rem;border-bottom:1px solid var(--wiki-rule);overflow-wrap:anywhere}}
+@media(max-width:520px){.dossier{padding-top:.68rem}.identity{grid-template-columns:clamp(4.65rem,27vw,7.5rem) minmax(0,1fr);align-items:start;gap:.72rem;padding:.75rem}.identity h1{font-size:clamp(1.72rem,7.8vw,2.6rem)}.facts{margin-top:.58rem;gap:.16rem}.facts div{grid-template-columns:minmax(0,1fr);gap:0}.facts dt{font-size:.69rem}.facts dd{font-size:.82rem;line-height:1.35}.art img{max-height:none}.art figcaption{font-size:.62rem}.role{font-size:.85rem}.work{font-size:.72rem}.prose :global(p),.prose :global(li){line-height:1.69}.next>div{grid-template-columns:1fr}}
 </style>

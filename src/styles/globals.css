@@ -282,3 +282,22 @@
         }
     }
 }
+
+/* Shared editorial token set; see DESIGN.md. */
+:root {
+    --wiki-paper: #f7f8f5;
+    --wiki-ink: #192f34;
+    --wiki-muted: #475c61;
+    --wiki-rule: #cbd7d3;
+    --wiki-river: #12303b;
+    --wiki-link: #225a68;
+    --wiki-seal: #9a392e;
+    --wiki-display: Georgia, 'Times New Roman', 'Noto Serif', serif;
+}
+body { color: var(--wiki-ink); background:var(--wiki-paper); }
+body::before { display:none; }
+.site-header { background:#f8f9f6; border-color:var(--wiki-rule); }
+.site-footer { color:var(--wiki-muted); border-color:var(--wiki-rule); }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline:3px solid #347082; outline-offset:3px; }
+[id] { scroll-margin-top:8.5rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } * { transition-duration:0.01ms !important; } }

@@ -12,14 +12,14 @@ const other = profiles.filter(({ id }) => !profileGroups.some(({slugs}) => slugs
 const groups = [...profileGroups, ...(other.length ? [{label:'Nhân vật khác', slugs:other.map(({id})=>id)}] : [])];
 const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lập là ai, câu chuyện bắt đầu ở đâu và các hồ sơ nhân vật có nguồn đối chiếu.';
 ---
-<Layout title="Phàm Nhân Tu Tiên: nhân vật và cẩm nang tra cứu" description={description} image="/images/nhan-vat/han-lap.webp">
+<Layout title="Phàm Nhân Tu Tiên: nhân vật và cẩm nang tra cứu" description={description} image="/images/nhan-vat/han-lap-chan-dung.webp">
     <main class="page-shell book-page">
         <nav class="trail" aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/bo-truyen/">Bộ truyện</a> / <span>Phàm Nhân Tu Tiên</span></nav>
-        <header class="hero-panel book-header">
-            <span class="eyebrow">Cẩm nang nguyên tác · Không tiết lộ kết truyện</span>
+        <header class="book-header">
+            <span class="book-meta">Nguyên tác của Vong Ngữ</span>
             <h1 class="section-title">Phàm Nhân Tu Tiên</h1>
             <p class="section-copy"><strong>Phàm Nhân Tu Tiên</strong> là tiểu thuyết tiên hiệp của <strong>Vong Ngữ</strong>. Nhân vật chính Hàn Lập xuất thân từ một làng nghèo. Sau khi gia nhập Thất Huyền Môn, anh bắt đầu tiếp xúc với tu luyện dưới sự chỉ dẫn của Mặc đại phu.</p>
-            <a href="#nhan-vat" class="chip">Xem hồ sơ nhân vật ↓</a>
+            <nav class="book-nav" aria-label="Trong bộ truyện"><a href="#nhan-vat">Nhân vật</a><a href="#cam-nang">Cẩm nang theo chương</a><a href="#nguon">Nguồn</a></nav>
         </header>
 
         <section id="nhan-vat" class="chapter">
@@ -27,10 +27,10 @@ const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lậ
             <p class="cast-note">Hồ sơ theo nguyên tác, có tranh minh họa không chính thức và mốc chương để đối chiếu.</p>
             {groups.map(({label, slugs}) => <div class="cast-group">
                 <h3>{label}</h3>
-                <div class="card-grid compact-grid">
+                <div class="gallery">
                     {slugs.map(id => bySlug.get(id)).flatMap(profile => profile ? [profile] : []).map(({ id, data }) => (
-                        <a class="soft-card profile-row" href={'/nhan-vat/' + id + '/'}>
-                            <img src={data.anh} alt={data.anhAlt ?? 'Minh họa ' + data.ten} width="88" height="112" loading="lazy" />
+                        <a class="profile-tile" href={'/nhan-vat/' + id + '/'}>
+                            <img src={data.anh} alt={data.anhAlt ?? 'Minh họa ' + data.ten} width="303" height="508" loading="lazy" decoding="async" />
                             <div><h4>{data.ten}</h4><p>{data.tags[0]}</p></div>
                         </a>
                     ))}
@@ -38,8 +38,8 @@ const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lậ
             </div>)}
         </section>
 
-        <section class="chapter">
-            <h2>Đọc cẩm nang này từ đâu?</h2>
+        <section class="chapter shelf-links">
+            <h2>Đọc theo chủ đề</h2>
             <div class="card-grid compact-grid">
                 <article class="soft-card"><h3>Theo nhân vật</h3><p>Bắt đầu với <a href="/nhan-vat/han-lap/">Hàn Lập</a> để theo dõi xuất thân và những năm ở Thất Huyền Môn. Các hồ sơ ghi rõ phần truyện đang đề cập, thay vì lấy cảnh giới cuối truyện để mô tả giai đoạn đầu.</p></article>
                 <article class="soft-card"><h3>Theo khái niệm</h3><p>Dùng mục <a href="/canh-gioi/">Cảnh giới</a> và <a href="/thuat-ngu/">Thuật ngữ</a> khi gặp khái niệm mới. Một tên gọi có thể mang nghĩa khác trong bộ truyện khác.</p></article>
@@ -47,35 +47,36 @@ const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lậ
         </section>
         <section class="chapter" id="cam-nang"><h2>Cẩm nang tra cứu theo chương</h2><div class="card-grid compact-grid"><article class="soft-card"><h3><a href="/bo-truyen/pham-nhan-tu-tien/that-huyen-mon/">Thất Huyền Môn và những người Hàn Lập gặp đầu truyện</a></h3><p>Thất Huyền Môn tuyển đệ tử ra sao? Tra cứu Thần Thủ Cốc, Trương Thiết, Lệ Phi Vũ và điểm khác với Hoàng Phong Cốc trong nguyên tác.</p></article>
 <article class="soft-card"><h3><a href="/bo-truyen/pham-nhan-tu-tien/tu-luyen-va-vat-pham/">Luyện Khí, Trúc Cơ và chiếc bình nhỏ trong Phàm Nhân Tu Tiên</a></h3><p>Phân biệt Luyện Khí, Trúc Cơ và Trúc Cơ Đan; tra chương giới thiệu khẩu quyết vô danh và chiếc bình nhỏ của Hàn Lập.</p></article></div></section>
-        <section class="chapter references">
+        <section class="chapter references" id="nguon">
             <h2>Nguồn đối chiếu</h2>
             <p><a href="https://www.wuxiaworld.com/novel/rmji">Giới thiệu tác phẩm trên Wuxiaworld</a> và <a href="https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-7">chương 7, giai đoạn tại Thất Huyền Môn</a>. Wiki viết lại để tra cứu, không đăng bản chép truyện.</p>
         </section>
     </main>
 </Layout>
 <style>
-    .book-page { max-width:960px; }
-    .trail { color:#6a5037; font-size:.9rem; margin-bottom:.85rem; }
-    .book-header h1 { margin:.8rem 0; }
-    .book-header .section-copy { max-width:43rem; margin-bottom:.95rem; }
-    .chapter { margin-top:1.7rem; }
-    .chapter h2 { font:700 clamp(1.35rem,4vw,1.95rem)/1.25 Georgia,serif; margin-bottom:.7rem; }
-    .chapter h3 { font-size:1.08rem; color:#3a3428; margin-bottom:.35rem; }
-    .chapter p { color:#594c3d; line-height:1.6; }
-    .chapter a:not(.soft-card), .trail a { text-decoration:underline; text-underline-offset:3px; }
-    .cast-group { margin: 1.05rem 0 1.3rem; }
-    .cast-note { margin-bottom: .65rem; }
-    .profile-row h4 { margin: 0 0 .22rem; }
-    .profile-row { display:flex; align-items:center; gap:1rem; }
-    .profile-row img { width:4rem; height:5rem; object-fit:cover; border-radius:.35rem; }
-    @media (max-width:510px) {
-        .book-page { padding-top:.75rem; }
-        .trail { display:flex; flex-wrap:wrap; gap:.2rem .38rem; font-size:.82rem; margin-bottom:.55rem; }
-        .book-header { border-radius:.9rem; padding:1rem; }
-        .book-header .eyebrow { font-size:.65rem; letter-spacing:.055em; }
-        .book-header h1 { font-size:2rem; }
-        .book-header .section-copy { line-height:1.6; }
-        .book-header .chip { min-height:44px; }
-        .chapter { margin-top:1.25rem; }
-    }
+.book-page{max-width:1056px}
+.trail{display:flex;flex-wrap:wrap;gap:.25rem .5rem;margin-bottom:.8rem;font-size:.86rem;color:var(--wiki-muted)}
+.trail a,.chapter a:not(.profile-tile){color:var(--wiki-link);text-decoration:underline;text-underline-offset:.22em}
+.book-header{background:var(--wiki-river) url('/images/ui/song-nui.svg') center 65%/cover no-repeat;color:#edf6f4;border-radius:12px 12px 3px 3px;padding:clamp(1.05rem,5vw,3.25rem)}
+.book-meta{border-left:3px solid #e6957b;padding-left:.56rem;color:#e1ebe6;font-size:.84rem}
+.book-header h1{color:inherit;font:700 clamp(2.2rem,7vw,4.5rem)/1.05 var(--wiki-display);margin:.65rem 0 .7rem;letter-spacing:-.035em}
+.book-header .section-copy{color:#edf6f4;max-width:61ch;line-height:1.58}
+.book-nav{display:flex;flex-wrap:wrap;gap:.15rem .95rem;margin-top:.7rem}
+.book-nav a{color:#f0f6f3;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:.23em;font-size:.93rem}
+.chapter{margin-top:clamp(1.65rem,5vw,2.75rem)}
+.chapter h2{font:700 clamp(1.55rem,3.5vw,2.35rem)/1.15 var(--wiki-display);margin-bottom:.55rem}
+.chapter h3{font-size:1.05rem;color:var(--wiki-ink);margin-bottom:.5rem}
+.chapter p{color:var(--wiki-muted);line-height:1.62}
+.cast-group{margin:1.15rem 0 1.4rem}
+.cast-group h3{border-left:3px solid var(--wiki-seal);padding-left:.55rem}
+.gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(.65rem,2vw,1.2rem)}
+.profile-tile{min-width:0;border-bottom:1px solid var(--wiki-rule);padding-bottom:.55rem}
+.profile-tile img{width:100%;height:auto;display:block;aspect-ratio:.86;object-fit:cover;object-position:center 27%;border-radius:6px 6px 0 0;background:#e0e9e5}
+.profile-tile h4{font:700 clamp(1.05rem,2.05vw,1.35rem)/1.2 var(--wiki-display);margin:.44rem 0 .16rem}
+.profile-tile p{font-size:.84rem;line-height:1.36}
+.profile-tile:hover h4{color:var(--wiki-seal)}
+.references,.shelf-links,#cam-nang{border-top:1px solid var(--wiki-rule);padding-top:1rem}
+.chapter .soft-card{background:transparent;box-shadow:none;border:0;border-bottom:1px solid var(--wiki-rule);border-radius:0;padding:.45rem 0 .8rem}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:510px){.book-page{padding-top:.72rem}.trail{font-size:.78rem;margin-bottom:.55rem}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.book-nav{gap:0 .7rem}.book-nav a{font-size:.84rem}.profile-tile img{aspect-ratio:1.02}.chapter .compact-grid{grid-template-columns:1fr}}
 </style>
