@@ -283,6 +283,14 @@
     }
 }
 
+/* One self-hosted serif face for both Vietnamese letters and their marks. */
+@font-face {
+    font-family: "Wiki Noto Serif";
+    src: url("/fonts/noto-serif-viet-latin.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
 /* Shared editorial token set; see DESIGN.md. */
 :root {
     --wiki-paper: #f7f8f5;
@@ -292,7 +300,7 @@
     --wiki-river: #12303b;
     --wiki-link: #225a68;
     --wiki-seal: #9a392e;
-    --wiki-display: Georgia, 'Times New Roman', 'Noto Serif', serif;
+    --wiki-display: "Wiki Noto Serif", system-ui, sans-serif;
 }
 body { color: var(--wiki-ink); background:var(--wiki-paper); }
 body::before { display:none; }
