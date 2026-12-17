@@ -2,7 +2,14 @@
 import { getCollection } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 
+const profileGroups = [
+    { label: 'Thất Huyền Môn và Thần Thủ Cốc', slugs: ['han-lap', 'mac-dai-phu', 'truong-thiet', 'le-phi-vu', 'vuong-ho-phap'] },
+    { label: 'Hoàng Phong Cốc và Yểm Nguyệt Tông', slugs: ['nam-cung-uyen', 'tran-xao-thien', 'dong-huyen-nhi', 'ly-hoa-nguyen', 'hong-phat'] },
+];
 const profiles = await getCollection('nhanVat', ({ data }) => data.boTruyen === 'Phàm Nhân Tu Tiên' && Boolean(data.anh));
+const bySlug = new Map(profiles.map((entry) => [entry.id, entry]));
+const other = profiles.filter(({ id }) => !profileGroups.some(({slugs}) => slugs.includes(id)));
+const groups = [...profileGroups, ...(other.length ? [{label:'Nhân vật khác', slugs:other.map(({id})=>id)}] : [])];
 const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lập là ai, câu chuyện bắt đầu ở đâu và các hồ sơ nhân vật có nguồn đối chiếu.';
 ---
 <Layout title="Phàm Nhân Tu Tiên: nhân vật và cẩm nang tra cứu" description={description} image="/images/nhan-vat/han-lap.webp">
@@ -17,14 +24,18 @@ const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lậ
 
         <section id="nhan-vat" class="chapter">
             <h2>Nhân vật Phàm Nhân Tu Tiên</h2>
-            <div class="card-grid compact-grid">
-                {profiles.map(({ id, data }) => (
-                    <a class="soft-card profile-row" href={'/nhan-vat/' + id + '/'}>
-                        <img src={data.anh} alt={data.anhAlt ?? 'Minh họa ' + data.ten} width="88" height="112" loading="lazy" />
-                        <div><h3>{data.ten}</h3><p>{data.tags[0]} · {data.monPhai}</p></div>
-                    </a>
-                ))}
-            </div>
+            <p class="cast-note">Hồ sơ theo nguyên tác, có tranh minh họa không chính thức và mốc chương để đối chiếu.</p>
+            {groups.map(({label, slugs}) => <div class="cast-group">
+                <h3>{label}</h3>
+                <div class="card-grid compact-grid">
+                    {slugs.map(id => bySlug.get(id)).flatMap(profile => profile ? [profile] : []).map(({ id, data }) => (
+                        <a class="soft-card profile-row" href={'/nhan-vat/' + id + '/'}>
+                            <img src={data.anh} alt={data.anhAlt ?? 'Minh họa ' + data.ten} width="88" height="112" loading="lazy" />
+                            <div><h4>{data.ten}</h4><p>{data.tags[0]}</p></div>
+                        </a>
+                    ))}
+                </div>
+            </div>)}
         </section>
 
         <section class="chapter">
@@ -52,6 +63,9 @@ const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lậ
     .chapter h3 { font-size:1.08rem; color:#3a3428; margin-bottom:.35rem; }
     .chapter p { color:#594c3d; line-height:1.6; }
     .chapter a:not(.soft-card), .trail a { text-decoration:underline; text-underline-offset:3px; }
+    .cast-group { margin: 1.05rem 0 1.3rem; }
+    .cast-note { margin-bottom: .65rem; }
+    .profile-row h4 { margin: 0 0 .22rem; }
     .profile-row { display:flex; align-items:center; gap:1rem; }
     .profile-row img { width:4rem; height:5rem; object-fit:cover; border-radius:.35rem; }
     @media (max-width:510px) {

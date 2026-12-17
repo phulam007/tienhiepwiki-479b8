@@ -6,18 +6,19 @@ import { siteSearchItems } from '../data/siteData';
 export const prerender = true;
 export const GET: APIRoute = async () => {
     const profiles = await getCollection('nhanVat', ({ data }) => Boolean(data.anh));
+    const hasCustomDescription = new Set(profiles.filter(({data}) => data.moTa).map(({id}) => id));
     const items = profiles.map(({ id, data }) => ({
         label: data.ten,
         href: '/nhan-vat/' + encodeURIComponent(id) + '/',
         category: 'Nhân vật',
-        description: data.boTruyen,
+        description: data.moTa ?? data.boTruyen,
         keywords: [data.boTruyen, data.monPhai ?? '', ...(data.tags ?? [])]
     }));
     for (const s of siteSearchItems) {
         if (s.category === 'Nhân vật') {
             const match = items.find((entry) => entry.href.replace(/\/$/, '') === s.href.replace(/\/$/, ''));
             if (match) {
-                match.description = s.description;
+                if (!hasCustomDescription.has(decodeURIComponent(match.href.split('/')[2]))) match.description = s.description;
                 match.keywords = [...new Set([...match.keywords, ...s.keywords])];
             }
         } else {

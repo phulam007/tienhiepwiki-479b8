@@ -24,7 +24,7 @@ if (!nhanVat) {
 const { Content } = await render(nhanVat);
 ---
 
-<Layout title={nhanVat.data.ten + " trong " + nhanVat.data.boTruyen} description={`Hồ sơ ${nhanVat.data.ten} trong ${nhanVat.data.boTruyen}: xuất thân, môn phái và vai trò, có minh họa và nguồn đối chiếu.`} image={nhanVat.data.anh} noindex={!nhanVat.data.anh}>
+<Layout title={nhanVat.data.ten + " trong " + nhanVat.data.boTruyen} description={nhanVat.data.moTa ?? `Hồ sơ ${nhanVat.data.ten} trong ${nhanVat.data.boTruyen}: xuất thân, môn phái và vai trò, có minh họa và nguồn đối chiếu.`} image={nhanVat.data.anh} noindex={!nhanVat.data.anh}>
     <main class="page-shell profile-page">
         <!-- Breadcrumb -->
         <nav class="breadcrumb surface" aria-label="Đường dẫn">
@@ -38,7 +38,7 @@ const { Content } = await render(nhanVat);
             <aside class="sidebar surface">
                 {nhanVat.data.anh ? (
                     <figure class="portrait">
-                        <img src={nhanVat.data.anh} alt={nhanVat.data.anhAlt ?? nhanVat.data.ten} width="480" height="720" fetchpriority="high" />
+                        <img src={nhanVat.data.anh} alt={nhanVat.data.anhAlt ?? nhanVat.data.ten} width={nhanVat.data.anh.endsWith("-chan-dung.webp") ? 303 : 480} height={nhanVat.data.anh.endsWith("-chan-dung.webp") ? 508 : 720} fetchpriority="high" />
                         <figcaption>Minh họa AI, không phải tạo hình chính thức</figcaption>
                     </figure>
                 ) : (
@@ -46,7 +46,7 @@ const { Content } = await render(nhanVat);
                 )}
                 <div class="identity">
                     <h1>{nhanVat.data.ten}</h1>
-                <p class="bo-truyen">{nhanVat.data.boTruyen}</p>
+                <p class="bo-truyen">{nhanVat.data.boTruyen === 'Phàm Nhân Tu Tiên' ? <a href="/bo-truyen/pham-nhan-tu-tien/#nhan-vat">{nhanVat.data.boTruyen}</a> : nhanVat.data.boTruyen}</p>
 
                 <div class="tags">
                     {nhanVat.data.tags.map((tag) => <span class="tag">{tag}</span>)}

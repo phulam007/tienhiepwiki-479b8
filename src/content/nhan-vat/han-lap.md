@@ -1,33 +1,32 @@
 ---
 ten: "Hàn Lập"
 boTruyen: "Phàm Nhân Tu Tiên"
-canhGioi: "Luyện Khí (giai đoạn đầu)"
-xuatThan: "Gia đình nghèo ở một làng miền núi"
-monPhai: "Thất Huyền Môn (giai đoạn đầu)"
-tags: ["Nhân vật chính", "Tu tiên", "Không tiết lộ kết truyện"]
-anh: "/images/nhan-vat/han-lap.webp"
-anhAlt: "Minh họa Hàn Lập mặc áo vải sẫm trên đường núi"
+canhGioi: "Luyện Khí (phần đầu)"
+xuatThan: "Gia đình nghèo ở làng Thanh Ngưu"
+monPhai: "Thất Huyền Môn → Hoàng Phong Cốc"
+tags: ["Nhân vật chính", "Theo nguyên tác"]
+anh: "/images/nhan-vat/han-lap-chan-dung.webp"
+anhAlt: "Chân dung minh họa Hàn Lập mặc áo vải xanh xám trước rặng thông"
+moTa: "Hàn Lập từ làng Thanh Ngưu đến Thất Huyền Môn: lần dự tuyển, quá trình học khẩu quyết và bước sang Hoàng Phong Cốc, theo nguyên tác."
 ---
 
-**Hàn Lập** (韩立) là nhân vật chính của [*Phàm Nhân Tu Tiên*](/bo-truyen/pham-nhan-tu-tien/), tiểu thuyết của Vong Ngữ. Hành trình của anh bắt đầu không phải từ một gia tộc tu tiên, mà từ một làng nghèo. Khi vào Thất Huyền Môn, điều anh mong lúc đầu rất cụ thể: kiếm được bạc gửi về để cha mẹ và anh chị em sống đỡ vất vả.
+**Hàn Lập** là nhân vật chính của [*Phàm Nhân Tu Tiên*](/bo-truyen/pham-nhan-tu-tien/). Hồ sơ này theo nguyên tác Vong Ngữ, từ thời thơ ấu đến lúc bước vào Hoàng Phong Cốc. Có nhắc tình tiết ở các chương dẫn nguồn, không kể kết truyện.
 
-## Từ Thất Huyền Môn đến con đường tu luyện
+## Rời nhà để tìm kế sinh nhai
 
-Người dẫn Hàn Lập vào bước tu luyện đầu tiên là **Mặc đại phu**. Cùng với Trương Thiết, Hàn Lập trải qua những thử thách tại Thất Huyền Môn. Khi tập theo khẩu quyết được truyền, anh mất nhiều tháng mới cảm nhận được một luồng khí nhỏ. Chi tiết ấy cho thấy ngay từ đầu, công sức bỏ ra và tiến bộ đạt được không hề tương xứng.
+Chương 1 giới thiệu Hàn Lập lúc mười tuổi, trong một nhà đông người ở làng nghèo. Tam thúc, người làm việc ngoài môn cho Thất Huyền Môn, đem tới cơ hội dự tuyển. Với Hàn Lập, rời nhà nghĩa là có thể nhìn thấy cuộc sống bên ngoài và nếu nên việc thì kiếm được bạc đỡ đần gia đình. Ý định ấy có trước chuyện tu tiên và giúp giải thích vì sao cậu chấp nhận thử sức dù chưa có nền võ học.
 
-## Vì sao Hàn Lập đáng nhớ?
+## Trượt khảo hạch, được giữ lại ký danh
 
-Sức hút của Hàn Lập nằm ở cách anh sống sót khi chưa đủ mạnh. Trong những chương đầu, thiếu người chỉ dẫn, anh đối chiếu khẩu quyết với cách luyện nội công mà các đệ tử khác đang học rồi tự tìm cách tập. Sự kiên trì ở đây không phải lời tung hô: người đọc thấy anh luyện ngày này qua ngày khác mà kết quả vẫn chậm.
+Ở [Thất Huyền Môn](/bo-truyen/pham-nhan-tu-tien/that-huyen-mon/#de-tu-ky-danh), Hàn Lập và [Trương Thiết](/nhan-vat/truong-thiet/) đều không leo tới đỉnh vách đá đúng hạn. Họ được giữ ở diện ký danh chờ xét lại, rồi theo [Mặc đại phu](/nhan-vat/mac-dai-phu/) về Thần Thủ Cốc. Nói Hàn Lập “đỗ vào nội môn ngay” sẽ bỏ qua cả thời kỳ thử việc lẫn cơ duyên gặp người truyền khẩu quyết.
 
-## Ai xuất hiện cùng Hàn Lập ở phần đầu?
+## Tập khẩu quyết khi chưa biết mình đang học gì
 
-- **Mặc đại phu:** Người trực tiếp truyền khẩu quyết và kiểm tra kết quả tu luyện.
-- **Trương Thiết:** Người cùng trải qua thời kỳ học tập và thử thách dưới sự chỉ dẫn của Mặc đại phu.
-
-Hồ sơ này chỉ giới thiệu giai đoạn mở đầu và không tiết lộ kết truyện.
+Hàn Lập tập trong nhiều tháng mới cảm nhận được một luồng khí mát rất yếu. Chi tiết này đáng chú ý vì khí cảm ấy không giống nội lực mà cậu nghe các đệ tử khác nói tới. Sau nửa năm, người thầy kiểm tra kết quả của cả hai học trò; đường học của họ bắt đầu tách ra. Vào giai đoạn sau, chương 147 đã đặt Hàn Lập ở Hoàng Phong Cốc, một tông môn khác với nơi cậu dự tuyển lúc nhỏ.
 
 ## Nguồn đối chiếu
 
-- [Giới thiệu tác phẩm, bản phát hành có giấy phép trên Wuxiaworld](https://www.wuxiaworld.com/novel/rmji).
-- [Chương 1: Xuất thân của Hàn Lập](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-1).
-- [Chương 7: Việc học với Mặc đại phu và những tháng đầu tu luyện](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-7).
+- [Chương 1: gia đình và cơ hội rời làng](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-1).
+- [Chương 5: khảo hạch và Thần Thủ Cốc](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-5).
+- [Chương 7](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-7) và [chương 8](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-8): khí cảm và kỳ kiểm tra.
+- [Chương 147: chưởng môn Hoàng Phong Cốc](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-147).

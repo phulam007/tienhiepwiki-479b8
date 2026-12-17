@@ -5,6 +5,7 @@ const nhanVat = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/nhan-vat' }),
   schema: z.object({
     ten: z.string(),
+    moTa: z.string().optional(),
     boTruyen: z.string(),
     canhGioi: z.string(),
     xuatThan: z.string(),
