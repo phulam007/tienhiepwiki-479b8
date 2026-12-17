@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import guideSearchItems from '../data/phamNhanGuides.json';
 import type { APIRoute } from 'astro';
 
 export const prerender = true;
@@ -8,6 +9,7 @@ export const GET: APIRoute = async ({ site }) => {
     const paths = [
         '/', '/nhan-vat/', '/bo-truyen/', '/canh-gioi/', '/thuat-ngu/',
         '/bo-truyen/pham-nhan-tu-tien/',
+        ...guideSearchItems.map(({ href }) => href.split('#')[0]),
         ...characters.map(({ id }) => '/nhan-vat/' + encodeURIComponent(id) + '/')
     ];
     const entries = [...new Set(paths)].map((path) => '<url><loc>' + new URL(path, base).href + '</loc></url>').join('\n');

@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import type { APIRoute } from 'astro';
+import guideSearchItems from '../data/phamNhanGuides.json';
 import { siteSearchItems } from '../data/siteData';
 
 export const prerender = true;
@@ -23,5 +24,5 @@ export const GET: APIRoute = async () => {
             items.push(s.label === 'Phàm Nhân Tu Tiên' ? { ...s, href: '/bo-truyen/pham-nhan-tu-tien/' } : s);
         }
     }
-    return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
+    return new Response(JSON.stringify([...items, ...guideSearchItems]), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 };
