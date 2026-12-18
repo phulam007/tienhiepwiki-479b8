@@ -1,6 +1,7 @@
 import { getCollection } from 'astro:content';
 import type { APIRoute } from 'astro';
 import guideSearchItems from '../data/phamNhanGuides.json';
+import { earlyArcGuides } from '../data/phamNhanEarlyArc';
 import { siteSearchItems } from '../data/siteData';
 
 export const prerender = true;
@@ -25,5 +26,12 @@ export const GET: APIRoute = async () => {
             items.push(s.label === 'Phàm Nhân Tu Tiên' ? { ...s, href: '/bo-truyen/pham-nhan-tu-tien/' } : s);
         }
     }
-    return new Response(JSON.stringify([...items, ...guideSearchItems]), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
+    const earlyItems = earlyArcGuides.flatMap(guide => guide.sections.map(section => ({
+        label: section.title,
+        href: '/bo-truyen/pham-nhan-tu-tien/' + guide.slug + '/#' + section.id,
+        category: 'Cẩm nang',
+        description: section.body,
+        keywords: ['Phàm Nhân Tu Tiên', 'Hàn Lập', guide.title]
+    })));
+    return new Response(JSON.stringify([...items, ...guideSearchItems, ...earlyItems]), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 };

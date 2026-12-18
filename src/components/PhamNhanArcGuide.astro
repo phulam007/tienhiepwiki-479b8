@@ -1,0 +1,38 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { earlyArcGuides } from '../data/phamNhanEarlyArc';
+interface Props { guide: typeof earlyArcGuides[number] }
+const { guide } = Astro.props;
+const sourceBase = 'https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-';
+---
+<Layout title={guide.title} description={guide.description}>
+  <main class="page-shell guide">
+    <nav aria-label="Đường dẫn"><a href="/bo-truyen/pham-nhan-tu-tien/">Phàm Nhân Tu Tiên</a> / Cẩm nang</nav>
+    <header class="hero-panel"><span class="eyebrow">Vong Ngữ · Theo nguyên tác</span><h1>{guide.title}</h1><p>{guide.intro}</p></header>
+    <p class="scope">{guide.scope}</p>
+    <nav class="soft-card" aria-label="Mục lục">
+      <strong>Tra cứu theo mục</strong>
+      <ul>{guide.sections.map(item => <li><a href={'#' + item.id}>{item.title}</a></li>)}</ul>
+    </nav>
+    {guide.sections.map(item => (
+      <section id={item.id}>
+        <h2>{item.title}</h2><p>{item.body}</p>
+        <p class="source">Wuxiaworld: {item.chapters.map((ch, i) => <>{i > 0 ? ' · ' : ''}<a href={sourceBase + ch}>Chương {ch}</a></>)}</p>
+      </section>
+    ))}
+    <footer>Đọc tiếp: <a href={guide.next.href}>{guide.next.text}</a> · <a href="/nhan-vat/han-lap/">Hồ sơ Hàn Lập</a>.</footer>
+  </main>
+</Layout>
+<style>
+.guide { max-width: 820px; }
+.guide a { text-decoration: underline; text-underline-offset: .2em; }
+.guide header { margin-top: .75rem; }
+.guide h1 { font-size: clamp(1.85rem,5vw,3rem); line-height: 1.13; margin: .7rem 0; }
+.guide h2 { font-size: clamp(1.22rem,4vw,1.65rem); margin-bottom: .45rem; }
+.guide p { line-height: 1.7; }
+.guide ul { padding-left: 1.3rem; margin-bottom: 0; }
+.guide li { margin: .35rem 0; }
+.guide section { margin-top: 1.65rem; scroll-margin-top: 6rem; }
+.guide .source, .guide .scope { font-size: .9rem; color: #695440; }
+.guide .scope, .guide footer { margin: 1rem 0; }
+</style>

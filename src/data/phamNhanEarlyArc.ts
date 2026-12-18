@@ -1,0 +1,43 @@
+const book = '/bo-truyen/pham-nhan-tu-tien/';
+export const earlyArcGuides = [
+  {
+    slug: 'thai-nam-va-thang-tien-hoi',
+    title: 'Thái Nam tiểu hội, Thăng Tiên Hội và Thăng Tiên Lệnh',
+    description: 'Tra cứu giai đoạn Hàn Lập đến Thái Nam: nơi gặp tán tu, cách dùng linh thạch và sự khác nhau giữa Thăng Tiên Hội và Thăng Tiên Lệnh.',
+    intro: 'Ba cái tên dễ lẫn khi Hàn Lập bước vào giới tu tiên. Thái Nam tiểu hội là nơi gặp gỡ và trao đổi, Thăng Tiên Hội gắn với việc tranh cơ hội, còn Thăng Tiên Lệnh là tín vật mà Hàn Lập mang đến Hoàng Phong Cốc.',
+    scope: 'Có tiết lộ tình tiết chương 126–146 của nguyên tác Vong Ngữ. Không đối chiếu số tập hoạt hình.',
+    next: {href: book + 'hoang-phong-coc/', text: 'Những ngày đầu ở Hoàng Phong Cốc'},
+    sections: [
+      { id: 'thai-nam-son-va-tieu-hoi', title: 'Thái Nam Sơn và Thái Nam tiểu hội', chapters: [126, 142],
+        body: 'Thái Nam Sơn là địa danh gần thành Quảng Quý; Thái Nam tiểu hội là cuộc gặp của giới tu luyện ở khu vực ấy. Nếu đang dò chương, chương 126 mở bằng cảnh vùng núi, còn chương 142 cho thấy tiểu hội đã kết thúc và người dự bắt đầu rời cốc. Hai mốc giúp phân biệt tên nơi chốn với tên sự kiện.' },
+      { id: 'tan-tu-o-thai-nam', title: 'Tán tu ở Thái Nam', chapters: [130],
+        body: 'Ở chương 130, một nhóm người tu hành thấy Hàn Lập đứng một mình nên tới bắt chuyện. Họ tự giới thiệu là tán tu và đoán anh cũng đến hội một mình. “Tán tu” ở đoạn này nói về việc không có môn phái đứng sau, không phải tên một cảnh giới hay một bang hội.' },
+      { id: 'linh-thach', title: 'Linh thạch dùng để giao dịch', chapters: [131, 152],
+        body: 'Linh thạch vừa chứa linh khí để hỗ trợ tu luyện, vừa là vật trao đổi giữa các tu sĩ. Chương 131 giải thích vai trò này; đến chương 152, Hàn Lập nhận ra linh thạch trung phẩm nhờ dao động linh lực rõ hơn, chứ không chỉ nhờ màu. Đây là hai cách nhận diện hữu ích khi đọc các đoạn mua bán về sau.' },
+      { id: 'thang-tien-hoi', title: 'Thăng Tiên Hội và phần thưởng Trúc Cơ Đan', chapters: [134, 146],
+        body: 'Chương 134 gọi tên Thăng Tiên Hội như một sự kiện riêng được những người đang dự hội nhắc đến. Hàn Lập về sau nhớ đến cuộc tranh đấu ở Thiên Vụ Đài để giải thích vì sao Trúc Cơ Đan có giá trị lớn. Nói gọn: Thái Nam tiểu hội là nơi họ gặp và bàn chuyện, không phải chính cuộc tranh đấu ấy.' },
+      { id: 'thang-tien-lenh', title: 'Thăng Tiên Lệnh dẫn Hàn Lập đến Hoàng Phong Cốc', chapters: [142, 145],
+        body: 'Thăng Tiên Lệnh là một vật có thể cầm và trình, không phải tên khác của đại hội. Chương 142 cho thấy Hàn Lập giữ lệnh và tính đường tới Hoàng Phong Cốc. Ở chương 145, chưởng môn và các trưởng bối trong cốc đã bàn về người giữ lệnh; đó là mốc để đọc tiếp con đường nhập môn của anh.' },
+    ],
+  },
+  {
+    slug: 'hoang-phong-coc',
+    title: 'Hoàng Phong Cốc: Hàn Lập nhập môn và nhận việc ở Bách Dược Viên',
+    description: 'Tra các chương 145–153 về cuộc đổi Trúc Cơ Đan, nơi ở và chỗ học của tân đệ tử, việc trông Bách Dược Viên và kho của Hoàng Phong Cốc.',
+    intro: 'Trong những chương đầu ở Hoàng Phong Cốc, Hàn Lập đi qua nhiều nơi có chức năng khác nhau: nơi tiếp khách, khu nhà đệ tử, chỗ hướng dẫn tu luyện, vườn dược và kho của môn phái. Dùng các mốc dưới đây để tìm đúng đoạn.',
+    scope: 'Có tiết lộ tình tiết chương 145–153 của nguyên tác Vong Ngữ. Không kể những biến cố sau giai đoạn nhập môn.',
+    next: {href: book + 'thai-nam-va-thang-tien-hoi/', text: 'Thái Nam tiểu hội và Thăng Tiên Lệnh'},
+    sections: [
+      { id: 'doi-suat-truc-co-dan', title: 'Diệp sư thúc muốn đổi suất Trúc Cơ Đan', chapters: [145, 146, 147],
+        body: 'Diệp sư thúc muốn đưa vật bồi đổi để Hàn Lập tự nguyện nhường phần Trúc Cơ Đan gắn với Thăng Tiên Lệnh. Chưởng môn Chung Linh Đạo nhắc ông không được ép giao dịch. Sau khi hai người bàn xong, Hàn Lập được đưa vào chính điện gặp chưởng môn. Đây là vụ thương lượng về một suất đan, không phải cảnh thi đấu hay đột phá Trúc Cơ.' },
+      { id: 'nha-da-tan-de-tu', title: 'Khu nhà đá dành cho tân đệ tử', chapters: [148],
+        body: 'Vương sư thúc dẫn Hàn Lập tới một khu nhà bằng đá núi, lúc ấy còn vắng vì đợt tân đệ tử chưa vào. Ông giải thích đây là chỗ ở ban đầu; khi tu vi tiến triển, đệ tử sẽ chuyển đi tìm nơi ở khác. Những căn nhà này không phải Bách Dược Viên, nơi Hàn Lập đến vì nhận việc sau đó.' },
+      { id: 'noi-huong-dan-tu-luyen', title: 'Nơi hướng dẫn tu luyện dưới chân núi', chapters: [149],
+        body: 'Sau khi Hàn Lập nhận đồ, Vương sư thúc dẫn anh đến một tòa nhà đá dưới chân núi để gặp đệ tử phụ trách hướng dẫn tu luyện. Bản Anh gọi nơi này là Cultivation Guidance Pavilion. Chương này mô tả nơi đệ tử lui tới để tiếp nhận chỉ dẫn, khác với kho cất đơn phương và bí quyết được nhắc ở chương 153.' },
+      { id: 'bach-duoc-vien', title: 'Việc trông Bách Dược Viên có hạn nộp dược liệu', chapters: [150, 151],
+        body: 'Hàn Lập chọn việc trông Bách Dược Viên, với điều kiện mỗi năm giao đủ một lượng dược liệu quý. Người tiếp nhận nhiệm vụ cảnh báo những người từng thử đã thất bại và bị phạt linh thạch. Chương 150 là lúc anh chọn việc; chương 151 mới theo anh tới vườn. Điểm cần nhớ không chỉ là trồng thuốc, mà còn là trách nhiệm giao đủ sản lượng.' },
+      { id: 'kho-don-phuong-va-phap-khi', title: 'Kho đơn phương, pháp khí và bí quyết', chapters: [153],
+        body: 'Bản Anh gọi nơi này là Yue Lu Hall. Nằm ở lưng chừng núi và được bảo vệ bằng trận pháp, đây là kho chuyên cất pháp khí, công thức luyện đan và bí quyết. Nơi này còn hỗ trợ việc luyện chế và có một số nguyên liệu thông dụng, nên không nên hiểu nó chỉ là thư viện để đọc công pháp.' },
+    ],
+  },
+];
