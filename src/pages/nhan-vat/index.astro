@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 
-const danhSach = (await getCollection('nhanVat', ({ data }) => Boolean(data.anh))).sort((a, b) => Number(Boolean(b.data.anh)) - Number(Boolean(a.data.anh)));
+const danhSach = (await getCollection('nhanVat', ({ data }) => Boolean(data.anh || data.doiChieu))).sort((a, b) => Number(Boolean(b.data.anh)) - Number(Boolean(a.data.anh)));
 ---
 
 <Layout title="Nhân vật tiên hiệp" description="Hồ sơ nhân vật tiên hiệp có nguồn đối chiếu: xuất thân, môn phái và vai trò trong truyện. Mở đầu với Hàn Lập trong Phàm Nhân Tu Tiên.">
@@ -18,7 +18,7 @@ const danhSach = (await getCollection('nhanVat', ({ data }) => Boolean(data.anh)
         <div class="card-grid">
             {
                 danhSach.map((nv) => (
-                    <a href={`/nhan-vat/${nv.id}`} class="soft-card character-card">
+                    <a href={`/nhan-vat/${nv.id}/`} class="soft-card character-card">
                         {nv.data.anh ? (
                             <img class="avatar avatar-photo" src={nv.data.anh} alt={nv.data.anhAlt ?? nv.data.ten} width="52" height="52" loading="lazy" decoding="async" />
                         ) : (

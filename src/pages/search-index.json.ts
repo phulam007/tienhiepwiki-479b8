@@ -6,14 +6,14 @@ import { siteSearchItems } from '../data/siteData';
 
 export const prerender = true;
 export const GET: APIRoute = async () => {
-    const profiles = await getCollection('nhanVat', ({ data }) => Boolean(data.anh));
+    const profiles = await getCollection('nhanVat', ({ data }) => Boolean(data.anh || data.doiChieu));
     const hasCustomDescription = new Set(profiles.filter(({data}) => data.moTa).map(({id}) => id));
     const items = profiles.map(({ id, data }) => ({
         label: data.ten,
         href: '/nhan-vat/' + encodeURIComponent(id) + '/',
         category: 'Nhân vật',
         description: data.moTa ?? data.boTruyen,
-        keywords: [data.boTruyen, data.monPhai ?? '', ...(data.tags ?? [])]
+        keywords: [data.boTruyen, data.monPhai ?? '', ...(data.tags ?? []), ...(data.tenKhac ?? []), data.changTruyen ?? '']
     }));
     for (const s of siteSearchItems) {
         if (s.category === 'Nhân vật') {

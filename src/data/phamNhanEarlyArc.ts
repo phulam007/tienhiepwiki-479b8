@@ -5,7 +5,7 @@ export const earlyArcGuides = [
     title: 'Thái Nam tiểu hội, Thăng Tiên Hội và Thăng Tiên Lệnh',
     description: 'Tra cứu giai đoạn Hàn Lập đến Thái Nam: nơi gặp tán tu, cách dùng linh thạch và sự khác nhau giữa Thăng Tiên Hội và Thăng Tiên Lệnh.',
     intro: 'Ba cái tên dễ lẫn khi Hàn Lập bước vào giới tu tiên. Thái Nam tiểu hội là nơi gặp gỡ và trao đổi, Thăng Tiên Hội gắn với việc tranh cơ hội, còn Thăng Tiên Lệnh là tín vật mà Hàn Lập mang đến Hoàng Phong Cốc.',
-    scope: 'Có tiết lộ tình tiết chương 126–146 của nguyên tác Vong Ngữ. Không đối chiếu số tập hoạt hình.',
+    scope: 'Có tiết lộ tình tiết chương 126–146 của nguyên tác Vong Ngữ. Riêng mục linh thạch có đối chiếu thêm chương 152. Không đối chiếu số tập hoạt hình.',
     next: {href: book + 'hoang-phong-coc/', text: 'Những ngày đầu ở Hoàng Phong Cốc'},
     sections: [
       { id: 'thai-nam-son-va-tieu-hoi', title: 'Thái Nam Sơn và Thái Nam tiểu hội', chapters: [126, 142],

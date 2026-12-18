@@ -13,6 +13,9 @@ const nhanVat = defineCollection({
     tags: z.array(z.string()),
     anh: z.string().regex(/^\/images\/nhan-vat\/[a-z0-9-]+\.webp$/).optional(),
     anhAlt: z.string().optional(),
+    doiChieu: z.boolean().optional(),
+    changTruyen: z.string().optional(),
+    tenKhac: z.array(z.string()).optional(),
   }),
 });
 

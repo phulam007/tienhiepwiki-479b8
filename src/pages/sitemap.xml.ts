@@ -6,7 +6,7 @@ import type { APIRoute } from 'astro';
 export const prerender = true;
 export const GET: APIRoute = async ({ site }) => {
     const base = site ?? new URL('https://tienhiepwiki.netlify.app/');
-    const characters = await getCollection('nhanVat', ({ data }) => Boolean(data.anh));
+    const characters = await getCollection('nhanVat', ({ data }) => Boolean(data.anh || data.doiChieu));
     const paths = [
         '/', '/nhan-vat/', '/bo-truyen/', '/canh-gioi/', '/thuat-ngu/',
         '/bo-truyen/pham-nhan-tu-tien/',

@@ -7,7 +7,7 @@ export async function getStaticPaths() {
     const cast = await getCollection('nhanVat');
     return cast.map((member) => ({
         params: { slug: member.id },
-        props: { member, related: cast.filter(p => p.id !== member.id && p.data.anh && p.data.boTruyen === member.data.boTruyen) }
+        props: { member, related: cast.filter(p => p.id !== member.id && (p.data.anh || p.data.doiChieu) && p.data.boTruyen === member.data.boTruyen) }
     }));
 }
 const { member, related } = Astro.props;
@@ -23,9 +23,10 @@ const connections: Record<string,string[]> = {
  'tran-xao-thien':['han-lap','ly-hoa-nguyen','dong-huyen-nhi'], 'dong-huyen-nhi':['hong-phat','han-lap','tran-xao-thien'],
  'ly-hoa-nguyen':['han-lap','hong-phat','tran-xao-thien'], 'hong-phat':['dong-huyen-nhi','ly-hoa-nguyen','han-lap'],
 };
-const picks = connections[member.id]?.map((id) => related.find(p => p.id === id)).filter(Boolean) ?? related.slice(0,3);
+const sameArc = related.filter(p=>data.changTruyen && p.data.changTruyen===data.changTruyen);
+const picks = connections[member.id]?.map((id) => related.find(p => p.id === id)).filter(Boolean) ?? (sameArc.length ? sameArc : related).slice(0,3);
 ---
-<Layout title={data.ten + ' trong ' + data.boTruyen} description={data.moTa ?? `Hồ sơ ${data.ten} trong ${data.boTruyen}: xuất thân, môn phái và vai trò, có minh họa và nguồn đối chiếu.`} image={data.anh} noindex={!data.anh}>
+<Layout title={data.ten + ' trong ' + data.boTruyen} description={data.moTa ?? `Hồ sơ ${data.ten} trong ${data.boTruyen}: xuất thân, môn phái và vai trò, có nguồn đối chiếu.`} image={data.anh} noindex={!data.anh && !data.doiChieu}>
  <main class="page-shell dossier">
   <nav class="trail" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href={isPhamNhan ? realm+'#nhan-vat' : '/nhan-vat/'}>{isPhamNhan ? data.boTruyen : 'Nhân vật'}</a><span aria-hidden="true">/</span><span>{data.ten}</span></nav>
   <header class="identity">
@@ -37,6 +38,8 @@ const picks = connections[member.id]?.map((id) => related.find(p => p.id === id)
     <p class="work">{data.boTruyen}</p><h1>{data.ten}</h1>
     <p class="role">{data.tags[0]}</p>
     <dl class="facts">
+     {data.tenKhac?.length && <div><dt>Tên đối chiếu</dt><dd>{data.tenKhac.join(' · ')}</dd></div>}
+     {data.changTruyen && <div><dt>Chặng truyện</dt><dd>{data.changTruyen}</dd></div>}
      <div><dt>Cảnh giới</dt><dd>{data.canhGioi}</dd></div>
      <div><dt>Xuất thân</dt><dd>{data.xuatThan}</dd></div>
      {data.monPhai && <div><dt>Môn phái</dt><dd>{data.monPhai}</dd></div>}
@@ -55,7 +58,7 @@ const picks = connections[member.id]?.map((id) => related.find(p => p.id === id)
   {picks.length > 0 && <section class="next" aria-labelledby="related-title">
    <h2 id="related-title">Hồ sơ đọc tiếp</h2>
    <div>{picks.map(p=>p && <a href={'/nhan-vat/'+p.id+'/'}>
-    <img src={p.data.anh} alt={p.data.anhAlt ?? p.data.ten} width="46" height="62" loading="lazy" decoding="async"/>
+    {p.data.anh && <img src={p.data.anh} alt={p.data.anhAlt ?? p.data.ten} width="46" height="62" loading="lazy" decoding="async"/>}
     <span><strong>{p.data.ten}</strong><small>{p.data.tags[0]}</small></span>
    </a>)}</div>
   </section>}

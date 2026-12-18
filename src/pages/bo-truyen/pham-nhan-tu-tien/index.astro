@@ -7,10 +7,12 @@ const profileGroups = [
     { label: 'Thất Huyền Môn và Thần Thủ Cốc', slugs: ['han-lap', 'mac-dai-phu', 'truong-thiet', 'le-phi-vu', 'vuong-ho-phap'] },
     { label: 'Hoàng Phong Cốc và Yểm Nguyệt Tông', slugs: ['nam-cung-uyen', 'tran-xao-thien', 'dong-huyen-nhi', 'ly-hoa-nguyen', 'hong-phat'] },
 ];
-const profiles = await getCollection('nhanVat', ({ data }) => data.boTruyen === 'Phàm Nhân Tu Tiên' && Boolean(data.anh));
+const profiles = await getCollection('nhanVat', ({ data }) => data.boTruyen === 'Phàm Nhân Tu Tiên' && Boolean(data.anh || data.doiChieu));
 const bySlug = new Map(profiles.map((entry) => [entry.id, entry]));
-const other = profiles.filter(({ id }) => !profileGroups.some(({slugs}) => slugs.includes(id)));
-const groups = [...profileGroups, ...(other.length ? [{label:'Nhân vật khác', slugs:other.map(({id})=>id)}] : [])];
+const cast = profiles.filter(({ data }) => data.doiChieu && data.changTruyen);
+const arcOrder = ['Thất Huyền Môn và Mặc phủ','Việt Quốc và Thiên Nam','Loạn Tinh Hải','Thiên Nam, Đại Tấn và Nhân giới','Linh giới và Ma giới'];
+const arcGroups = arcOrder.map(label=>({label, slugs:cast.filter(({data})=>data.changTruyen===label).map(({id})=>id)})).filter(group=>group.slugs.length);
+const featured = profileGroups.map(group=>({...group, slugs:group.slugs.filter(id=>bySlug.has(id))}));
 const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lập là ai, câu chuyện bắt đầu ở đâu và các hồ sơ nhân vật có nguồn đối chiếu.';
 ---
 <Layout title="Phàm Nhân Tu Tiên: nhân vật và cẩm nang tra cứu" description={description} image="/images/nhan-vat/han-lap-chan-dung.webp">
@@ -25,8 +27,8 @@ const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lậ
 
         <section id="nhan-vat" class="chapter">
             <h2>Nhân vật Phàm Nhân Tu Tiên</h2>
-            <p class="cast-note">Hồ sơ theo nguyên tác, có tranh minh họa không chính thức và mốc chương để đối chiếu.</p>
-            {groups.map(({label, slugs}) => <div class="cast-group">
+            <p class="cast-note">{profiles.length} hồ sơ theo nguyên tác. Chân dung, nếu có, là minh họa không chính thức. Các chặng sau có tiết lộ tình tiết.</p>
+            {featured.map(({label, slugs}) => <div class="cast-group">
                 <h3>{label}</h3>
                 <div class="gallery">
                     {slugs.map(id => bySlug.get(id)).flatMap(profile => profile ? [profile] : []).map(({ id, data }) => (
@@ -37,6 +39,13 @@ const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lậ
                     ))}
                 </div>
             </div>)}
+            <div class="cast-directory">
+                <h3>Tra nhanh theo chặng truyện</h3>
+                {arcGroups.map(({ label, slugs }) => <details open>
+                    <summary>{label} <span>{slugs.length} hồ sơ</span></summary>
+                    <ul>{slugs.map(id=>bySlug.get(id)).flatMap(profile=>profile ? [profile] : []).map(({id,data})=><li><a href={'/nhan-vat/'+id+'/'}>{data.ten}</a><small>{data.tags[0]}</small></li>)}</ul>
+                </details>)}
+            </div>
         </section>
 
         <section class="chapter shelf-links">
@@ -71,6 +80,7 @@ const description = 'Cẩm nang Phàm Nhân Tu Tiên của Vong Ngữ: Hàn Lậ
 .chapter p{color:var(--wiki-muted);line-height:1.62}
 .cast-group{margin:1.15rem 0 1.4rem}
 .cast-group h3{border-left:3px solid var(--wiki-seal);padding-left:.55rem}
+.cast-directory{margin:1.5rem 0}.cast-directory details{border-top:1px solid var(--wiki-rule)}.cast-directory summary{padding:.7rem 0;min-height:44px;cursor:pointer;font-weight:700}.cast-directory summary span{font-weight:400;color:var(--wiki-muted);font-size:.85rem;margin-left:.35rem}.cast-directory ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.5rem 1.1rem;padding:0 0 .9rem;list-style:none}.cast-directory li{min-width:0;padding-bottom:.4rem;border-bottom:1px solid var(--wiki-rule)}.cast-directory li a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}.cast-directory li small{display:block;color:var(--wiki-muted)}
 .gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(.65rem,2vw,1.2rem)}
 .profile-tile{min-width:0;border-bottom:1px solid var(--wiki-rule);padding-bottom:.55rem}
 .profile-tile img{width:100%;height:auto;display:block;aspect-ratio:.86;object-fit:cover;object-position:center 27%;border-radius:6px 6px 0 0;background:#e0e9e5}

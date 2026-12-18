@@ -96,6 +96,7 @@ import '../styles/globals.css';
                 const control = searchRoot.querySelector('.site-search__control');
                 let lastRenderedQuery = null;
                 let debounceTimer;
+                let dismissRevision = 0;
                 let items = null;
                 let itemsPromise = null;
 
@@ -245,6 +246,14 @@ import '../styles/globals.css';
                         : items.filter((item) => {
                               const haystack = normalize([item.label, item.category, item.description, ...(item.keywords || [])].join(' '));
                               return haystack.includes(normalizedQuery);
+                          }).sort((a, b) => {
+                              const labelRank = (item) => {
+                                  const label = normalize(item.label);
+                                  return label === normalizedQuery ? 3
+                                      : label.startsWith(normalizedQuery) ? 2
+                                      : label.includes(normalizedQuery) ? 1 : 0;
+                              };
+                              return labelRank(b) - labelRank(a);
                           }).slice(0, 6);
 
                     if (!matches.length) {
@@ -271,6 +280,8 @@ import '../styles/globals.css';
                 };
 
                 const closePanel = () => {
+                    window.clearTimeout(debounceTimer);
+                    dismissRevision++;
                     searchRoot.removeAttribute('data-open');
                     input?.setAttribute('aria-expanded', 'false');
                 };
@@ -293,7 +304,12 @@ import '../styles/globals.css';
                         panel.innerHTML = '<div class="site-search__empty">Đang tải dữ liệu tìm kiếm...</div>';
                         searchRoot.setAttribute('data-open', 'true');
                         input?.setAttribute('aria-expanded', 'true');
-                        void loadItems().then(() => scheduleRender(input.value));
+                        const revision = dismissRevision;
+                        void loadItems().then(() => {
+                            if (revision === dismissRevision && input.matches(':focus') && input.value.trim()) {
+                                scheduleRender(input.value);
+                            }
+                        });
                         return;
                     }
 
@@ -302,18 +318,28 @@ import '../styles/globals.css';
 
                 input?.addEventListener('focus', () => {
                     updateClearState();
-                    void loadItems().then(() => renderItems(input.value));
+                    const revision = dismissRevision;
+                    void loadItems().then(() => {
+                        if (revision === dismissRevision && input.matches(':focus')) renderItems(input.value);
+                    });
                 });
 
                 input?.addEventListener('keydown', (event) => {
+                    if (event.isComposing) return;
+
                     if (event.key === 'Escape') {
                         input.value = '';
                         updateClearState();
                         closePanel();
+                        return;
                     }
 
                     if (event.key === 'Enter') {
                         event.preventDefault();
+                        window.clearTimeout(debounceTimer);
+                        const query = input.value;
+                        if (!items || !normalize(query)) return;
+                        renderItems(query);
                         const firstItem = panel.querySelector('.site-search__item');
                         if (firstItem) {
                             window.location.href = firstItem.href;
@@ -341,8 +367,9 @@ import '../styles/globals.css';
 
                 searchRoot.addEventListener('focusin', () => {
                     if (!items) {
+                        const revision = dismissRevision;
                         void loadItems().then(() => {
-                            if (input?.matches(':focus') && input.value.trim()) {
+                            if (revision === dismissRevision && input?.matches(':focus') && input.value.trim()) {
                                 renderItems(input.value);
                             }
                         });
