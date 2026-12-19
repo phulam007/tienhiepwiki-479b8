@@ -1,5 +1,7 @@
 ---
 ten: "Khí Linh Tử"
+anh: "/images/nhan-vat/khi-linh-tu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Khí Linh Tử"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

@@ -1,5 +1,7 @@
 ---
 ten: "Trương Tụ Nhi"
+anh: "/images/nhan-vat/truong-tu-nhi-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Trương Tụ Nhi"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

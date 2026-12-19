@@ -1,5 +1,7 @@
 ---
 ten: "Chu Quả Nhi"
+anh: "/images/nhan-vat/chu-qua-nhi-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Chu Quả Nhi"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

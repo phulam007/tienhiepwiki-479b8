@@ -1,5 +1,7 @@
 ---
 ten: "Thanh Nhan chân nhân"
+anh: "/images/nhan-vat/thanh-nhan-chan-nhan-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Thanh Nhan chân nhân"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Việt Quốc và Thiên Nam"

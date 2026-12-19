@@ -1,5 +1,7 @@
 ---
 ten: "Ngô Minh Thụy"
+anh: "/images/nhan-vat/ngo-minh-thuy-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Ngô Minh Thụy"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

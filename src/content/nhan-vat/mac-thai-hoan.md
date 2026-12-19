@@ -1,5 +1,7 @@
 ---
 ten: "Mặc Thải Hoàn"
+anh: "/images/nhan-vat/mac-thai-hoan-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Mặc Thải Hoàn"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

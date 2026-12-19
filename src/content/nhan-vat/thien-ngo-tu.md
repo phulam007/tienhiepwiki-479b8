@@ -1,5 +1,7 @@
 ---
 ten: "Thiên Ngộ Tử"
+anh: "/images/nhan-vat/thien-ngo-tu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Thiên Ngộ Tử"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

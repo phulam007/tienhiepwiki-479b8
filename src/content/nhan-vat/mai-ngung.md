@@ -1,5 +1,7 @@
 ---
 ten: "Mai Ngưng"
+anh: "/images/nhan-vat/mai-ngung-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Mai Ngưng"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"

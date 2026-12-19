@@ -1,5 +1,7 @@
 ---
 ten: "Mộ Phái Linh"
+anh: "/images/nhan-vat/mo-phai-linh-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Mộ Phái Linh"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"

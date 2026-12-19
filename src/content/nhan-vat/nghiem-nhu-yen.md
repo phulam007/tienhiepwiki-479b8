@@ -1,5 +1,7 @@
 ---
 ten: "Nghiêm Như Yên"
+anh: "/images/nhan-vat/nghiem-nhu-yen-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Nghiêm Như Yên"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Việt Quốc và Thiên Nam"

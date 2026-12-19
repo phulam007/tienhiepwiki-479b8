@@ -1,5 +1,7 @@
 ---
 ten: "Vạn Tam Cô"
+anh: "/images/nhan-vat/van-tam-co-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Vạn Tam Cô"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

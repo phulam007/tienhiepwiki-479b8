@@ -1,5 +1,7 @@
 ---
 ten: "Băng Phượng"
+anh: "/images/nhan-vat/bang-phuong-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Băng Phượng"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"

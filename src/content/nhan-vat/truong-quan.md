@@ -1,5 +1,7 @@
 ---
 ten: "Trương Quân"
+anh: "/images/nhan-vat/truong-quan-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Trương Quân"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

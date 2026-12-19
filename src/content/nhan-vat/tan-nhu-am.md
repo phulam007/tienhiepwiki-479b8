@@ -1,5 +1,7 @@
 ---
 ten: "Tân Như Âm"
+anh: "/images/nhan-vat/tan-nhu-am-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Tân Như Âm"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Việt Quốc và Thiên Nam"

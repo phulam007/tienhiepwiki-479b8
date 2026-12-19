@@ -1,5 +1,7 @@
 ---
 ten: "Lăng Ngọc Linh"
+anh: "/images/nhan-vat/lang-ngoc-linh-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Lăng Ngọc Linh"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

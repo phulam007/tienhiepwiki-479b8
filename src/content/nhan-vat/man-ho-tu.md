@@ -1,5 +1,7 @@
 ---
 ten: "Man Hồ Tử"
+anh: "/images/nhan-vat/man-ho-tu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Man Hồ Tử"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

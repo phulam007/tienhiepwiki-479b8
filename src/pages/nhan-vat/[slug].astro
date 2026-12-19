@@ -16,6 +16,7 @@ const { Content, headings } = await render(member);
 const chapters = headings.filter((h) => h.depth === 2);
 const isPhamNhan = data.boTruyen === 'Phàm Nhân Tu Tiên';
 const custom = data.anh?.endsWith('-chan-dung.webp');
+const square = data.anh?.endsWith('-minh-hoa.webp');
 const connections: Record<string,string[]> = {
  'han-lap':['mac-dai-phu','truong-thiet','nam-cung-uyen'], 'mac-dai-phu':['han-lap','truong-thiet','vuong-ho-phap'],
  'truong-thiet':['han-lap','mac-dai-phu','le-phi-vu'], 'le-phi-vu':['han-lap','truong-thiet','vuong-ho-phap'],
@@ -31,7 +32,7 @@ const picks = connections[member.id]?.map((id) => related.find(p => p.id === id)
   <nav class="trail" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href={isPhamNhan ? realm+'#nhan-vat' : '/nhan-vat/'}>{isPhamNhan ? data.boTruyen : 'Nhân vật'}</a><span aria-hidden="true">/</span><span>{data.ten}</span></nav>
   <header class="identity">
    {data.anh && <figure class="art">
-    <img src={data.anh} alt={data.anhAlt ?? data.ten} width={custom ? 303 : 480} height={custom ? 508 : 720} fetchpriority="high"/>
+    <img src={data.anh} alt={data.anhAlt ?? data.ten} width={square ? 256 : custom ? 303 : 480} height={square ? 256 : custom ? 508 : 720} fetchpriority="high"/>
     <figcaption>Minh họa AI, không phải tạo hình chính thức</figcaption>
    </figure>}
    <div class="id-copy">

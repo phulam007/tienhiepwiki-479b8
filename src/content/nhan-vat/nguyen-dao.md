@@ -1,5 +1,7 @@
 ---
 ten: "Nguyên Dao"
+anh: "/images/nhan-vat/nguyen-dao-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Nguyên Dao"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

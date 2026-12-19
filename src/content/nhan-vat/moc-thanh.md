@@ -1,5 +1,7 @@
 ---
 ten: "Mộc Thanh"
+anh: "/images/nhan-vat/moc-thanh-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Mộc Thanh"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

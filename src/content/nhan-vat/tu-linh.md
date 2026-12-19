@@ -1,5 +1,7 @@
 ---
 ten: "Tử Linh"
+anh: "/images/nhan-vat/tu-linh-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Tử Linh"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

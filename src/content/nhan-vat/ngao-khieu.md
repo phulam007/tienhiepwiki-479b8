@@ -1,5 +1,7 @@
 ---
 ten: "Ngao Khiếu lão tổ"
+anh: "/images/nhan-vat/ngao-khieu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Ngao Khiếu lão tổ"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

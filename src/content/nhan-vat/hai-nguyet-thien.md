@@ -1,5 +1,7 @@
 ---
 ten: "Hải Nguyệt Thiên"
+anh: "/images/nhan-vat/hai-nguyet-thien-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Hải Nguyệt Thiên"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

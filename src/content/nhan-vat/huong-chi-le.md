@@ -1,5 +1,7 @@
 ---
 ten: "Hướng Chi Lễ"
+anh: "/images/nhan-vat/huong-chi-le-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Hướng Chi Lễ"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"

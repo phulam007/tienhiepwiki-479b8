@@ -1,5 +1,7 @@
 ---
 ten: "Điền Cầm Nhi"
+anh: "/images/nhan-vat/dien-cam-nhi-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Điền Cầm Nhi"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"

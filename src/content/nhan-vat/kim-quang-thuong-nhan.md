@@ -1,5 +1,7 @@
 ---
 ten: "Kim Quang thượng nhân"
+anh: "/images/nhan-vat/kim-quang-thuong-nhan-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Kim Quang thượng nhân"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

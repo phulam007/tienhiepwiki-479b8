@@ -1,5 +1,7 @@
 ---
 ten: "Mặc Ngọc Châu"
+anh: "/images/nhan-vat/mac-ngoc-chau-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Mặc Ngọc Châu"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

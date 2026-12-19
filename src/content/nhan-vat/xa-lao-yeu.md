@@ -1,5 +1,7 @@
 ---
 ten: "Xa lão yêu"
+anh: "/images/nhan-vat/xa-lao-yeu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Xa lão yêu"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"

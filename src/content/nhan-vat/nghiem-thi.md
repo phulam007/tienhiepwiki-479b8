@@ -1,5 +1,7 @@
 ---
 ten: "Nghiêm thị"
+anh: "/images/nhan-vat/nghiem-thi-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Nghiêm thị"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

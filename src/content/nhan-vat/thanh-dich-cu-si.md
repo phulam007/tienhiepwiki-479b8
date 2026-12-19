@@ -1,5 +1,7 @@
 ---
 ten: "Thanh Dịch cư sĩ"
+anh: "/images/nhan-vat/thanh-dich-cu-si-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Thanh Dịch cư sĩ"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

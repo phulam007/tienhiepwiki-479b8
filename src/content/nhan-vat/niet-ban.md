@@ -1,5 +1,7 @@
 ---
 ten: "Niết Bàn"
+anh: "/images/nhan-vat/niet-ban-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Niết Bàn"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

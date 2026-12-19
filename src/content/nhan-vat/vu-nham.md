@@ -1,5 +1,7 @@
 ---
 ten: "Vũ Nham"
+anh: "/images/nhan-vat/vu-nham-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Vũ Nham"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

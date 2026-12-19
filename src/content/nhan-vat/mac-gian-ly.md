@@ -1,5 +1,7 @@
 ---
 ten: "Mạc Giản Ly"
+anh: "/images/nhan-vat/mac-gian-ly-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Mạc Giản Ly"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

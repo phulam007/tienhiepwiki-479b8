@@ -1,5 +1,7 @@
 ---
 ten: "Nghiên Lệ"
+anh: "/images/nhan-vat/nghien-le-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Nghiên Lệ"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

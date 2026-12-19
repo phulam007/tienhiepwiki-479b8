@@ -1,5 +1,7 @@
 ---
 ten: "Lục Đạo Cực Thánh"
+anh: "/images/nhan-vat/luc-dao-cuc-thanh-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Lục Đạo Cực Thánh"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

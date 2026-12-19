@@ -1,5 +1,7 @@
 ---
 ten: "Mặc Phượng Vũ"
+anh: "/images/nhan-vat/mac-phuong-vu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Mặc Phượng Vũ"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

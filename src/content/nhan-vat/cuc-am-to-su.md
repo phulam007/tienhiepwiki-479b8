@@ -1,5 +1,7 @@
 ---
 ten: "Cực Âm tổ sư"
+anh: "/images/nhan-vat/cuc-am-to-su-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Cực Âm tổ sư"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

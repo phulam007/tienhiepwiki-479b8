@@ -1,5 +1,7 @@
 ---
 ten: "Ngân Nguyệt"
+anh: "/images/nhan-vat/ngan-nguyet-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Ngân Nguyệt"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"

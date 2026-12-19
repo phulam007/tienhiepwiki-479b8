@@ -1,5 +1,7 @@
 ---
 ten: "Lý thị"
+anh: "/images/nhan-vat/ly-thi-mac-phu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Lý thị"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

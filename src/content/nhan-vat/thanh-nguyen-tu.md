@@ -1,5 +1,7 @@
 ---
 ten: "Thanh Nguyên Tử"
+anh: "/images/nhan-vat/thanh-nguyen-tu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Thanh Nguyên Tử"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

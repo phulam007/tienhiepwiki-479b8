@@ -1,5 +1,7 @@
 ---
 ten: "Hàn Ly thượng nhân"
+anh: "/images/nhan-vat/han-ly-thuong-nhan-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Hàn Ly thượng nhân"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"

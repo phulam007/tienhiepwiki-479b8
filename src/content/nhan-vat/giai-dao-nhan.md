@@ -1,5 +1,7 @@
 ---
 ten: "Giải đạo nhân"
+anh: "/images/nhan-vat/giai-dao-nhan-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Giải đạo nhân"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

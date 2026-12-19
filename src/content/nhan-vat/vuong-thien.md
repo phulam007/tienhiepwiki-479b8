@@ -1,5 +1,7 @@
 ---
 ten: "Vương Thiền"
+anh: "/images/nhan-vat/vuong-thien-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Vương Thiền"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Việt Quốc và Thiên Nam"

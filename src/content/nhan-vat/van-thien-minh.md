@@ -1,5 +1,7 @@
 ---
 ten: "Vạn Thiên Minh"
+anh: "/images/nhan-vat/van-thien-minh-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Vạn Thiên Minh"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

@@ -1,5 +1,7 @@
 ---
 ten: "Văn Tư Nguyệt"
+anh: "/images/nhan-vat/van-tu-nguyet-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Văn Tư Nguyệt"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

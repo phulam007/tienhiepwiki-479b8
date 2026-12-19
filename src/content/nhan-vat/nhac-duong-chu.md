@@ -1,5 +1,7 @@
 ---
 ten: "Nhạc đường chủ"
+anh: "/images/nhan-vat/nhac-duong-chu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Nhạc đường chủ"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

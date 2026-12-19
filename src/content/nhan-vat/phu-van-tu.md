@@ -1,5 +1,7 @@
 ---
 ten: "Phù Vân Tử"
+anh: "/images/nhan-vat/phu-van-tu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Phù Vân Tử"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Việt Quốc và Thiên Nam"

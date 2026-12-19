@@ -1,5 +1,7 @@
 ---
 ten: "Giả Thiên Long"
+anh: "/images/nhan-vat/gia-thien-long-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Giả Thiên Long"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thất Huyền Môn và Mặc phủ"

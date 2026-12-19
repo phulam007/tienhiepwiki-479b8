@@ -1,5 +1,7 @@
 ---
 ten: "Bảo Hoa"
+anh: "/images/nhan-vat/bao-hoa-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Bảo Hoa"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Linh giới và Ma giới"

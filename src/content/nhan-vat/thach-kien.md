@@ -1,5 +1,7 @@
 ---
 ten: "Thạch Kiên"
+anh: "/images/nhan-vat/thach-kien-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Thạch Kiên"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"

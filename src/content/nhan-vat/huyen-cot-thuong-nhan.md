@@ -1,5 +1,7 @@
 ---
 ten: "Huyền Cốt thượng nhân"
+anh: "/images/nhan-vat/huyen-cot-thuong-nhan-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Huyền Cốt thượng nhân"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Loạn Tinh Hải"

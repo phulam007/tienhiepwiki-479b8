@@ -1,5 +1,7 @@
 ---
 ten: "Tề Vân Tiêu"
+anh: "/images/nhan-vat/te-van-tieu-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Tề Vân Tiêu"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Việt Quốc và Thiên Nam"

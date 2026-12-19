@@ -1,5 +1,7 @@
 ---
 ten: "Đại Diễn thần quân"
+anh: "/images/nhan-vat/dai-dien-than-quan-minh-hoa.webp"
+anhAlt: "Chân dung minh họa Đại Diễn thần quân"
 boTruyen: "Phàm Nhân Tu Tiên"
 doiChieu: true
 changTruyen: "Thiên Nam, Đại Tấn và Nhân giới"
