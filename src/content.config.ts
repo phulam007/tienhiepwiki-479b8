@@ -16,6 +16,7 @@ const nhanVat = defineCollection({
     doiChieu: z.boolean().optional(),
     changTruyen: z.string().optional(),
     tenKhac: z.array(z.string()).optional(),
+    tenKhacTimKiem: z.array(z.string()).optional(),
   }),
 });
 

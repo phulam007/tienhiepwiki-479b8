@@ -1,5 +1,6 @@
 ---
 ten: "Mặc đại phu"
+tenKhacTimKiem: ["Mặc Cư Nhân", "Mo Juren"]
 boTruyen: "Phàm Nhân Tu Tiên"
 canhGioi: "Không nêu trong các chương đầu"
 xuatThan: "Thầy thuốc làm việc tại Thần Thủ Cốc"

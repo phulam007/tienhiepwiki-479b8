@@ -106,7 +106,7 @@ import '../styles/globals.css';
                         .normalize('NFD')
                         .replace(/\p{Diacritic}/gu, '')
                         .replace(/đ/g, 'd')
-                        .replace(/[^a-z0-9\s-]/g, ' ')
+                        .replace(/[^\p{L}\p{N}\s-]/gu, ' ')
                         .replace(/\s+/g, ' ')
                         .trim();
 
@@ -244,12 +244,13 @@ import '../styles/globals.css';
                     const matches = !normalizedQuery
                         ? items.slice(0, 6)
                         : items.filter((item) => {
-                              const haystack = normalize([item.label, item.category, item.description, ...(item.keywords || [])].join(' '));
+                              const haystack = normalize([item.label, item.category, item.description, ...(item.keywords || []), ...(item.aliases || [])].join(' '));
                               return haystack.includes(normalizedQuery);
                           }).sort((a, b) => {
                               const labelRank = (item) => {
                                   const label = normalize(item.label);
-                                  return label === normalizedQuery ? 3
+                                  return label === normalizedQuery ? 4
+                                      : (item.aliases || []).some(alias => normalize(alias) === normalizedQuery) ? 3
                                       : label.startsWith(normalizedQuery) ? 2
                                       : label.includes(normalizedQuery) ? 1 : 0;
                               };

@@ -13,6 +13,7 @@ export const GET: APIRoute = async () => {
         href: '/nhan-vat/' + encodeURIComponent(id) + '/',
         category: 'Nhân vật',
         description: data.moTa ?? data.boTruyen,
+        aliases: [...(data.tenKhac ?? []), ...(data.tenKhacTimKiem ?? [])],
         keywords: [data.boTruyen, data.monPhai ?? '', ...(data.tags ?? []), ...(data.tenKhac ?? []), data.changTruyen ?? '']
     }));
     for (const s of siteSearchItems) {
@@ -23,7 +24,7 @@ export const GET: APIRoute = async () => {
                 match.keywords = [...new Set([...match.keywords, ...s.keywords])];
             }
         } else {
-            items.push(s.label === 'Phàm Nhân Tu Tiên' ? { ...s, href: '/bo-truyen/pham-nhan-tu-tien/' } : s);
+            items.push({ ...s, aliases: [], href: s.label === 'Phàm Nhân Tu Tiên' ? '/bo-truyen/pham-nhan-tu-tien/' : s.href });
         }
     }
     const earlyItems = earlyArcGuides.flatMap(guide => guide.sections.map(section => ({
