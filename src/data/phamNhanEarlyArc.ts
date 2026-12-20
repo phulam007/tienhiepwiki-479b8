@@ -1,6 +1,53 @@
 const book = '/bo-truyen/pham-nhan-tu-tien/';
 export const earlyArcGuides = [
   {
+    "slug": "mac-phu-gia-nguyen-thanh",
+    "title": "Mặc phủ ở Gia Nguyên thành: các phu nhân và cuộc gặp Hàn Lập",
+    "description": "Tra cứu năm phu nhân Mặc phủ, Kinh Giao hội, cách các phu nhân xét vị khách họ Hàn và thỏa thuận ở chương 124.",
+    "intro": "Hàn Lập tới Gia Nguyên thành sau chặng Thất Huyền Môn. Cùng ở Mặc phủ nhưng mỗi người giữ một vai trò khác nhau: có người chỉ được nhắc qua gia thế, có người trực tiếp thử hoặc thương lượng với vị khách họ Hàn.",
+    "scope": "Có tiết lộ chương 104, 111, 112 và 124 của nguyên tác Vong Ngữ. Không dùng tình tiết riêng từ bản hoạt hình.",
+    "next": {
+      "href": "/nhan-vat/mac-dai-phu/",
+      "text": "Hồ sơ Mặc đại phu"
+    },
+    "sections": [
+      {
+        "id": "thu-tu-nam-phu-nhan",
+        "title": "Năm phu nhân Mặc phủ theo thứ tự cưới",
+        "chapters": [
+          104,
+          111
+        ],
+        "body": "Thứ tự tra tên là Kim thị, Lý thị, Lưu thị, Nghiêm thị và Vương thị. Các cách gọi Đại, Nhị, Tam, Tứ và Ngũ phu nhân dựa vào thứ tự cưới, không phải tuổi. Kim thị đã mất; khi Nghiêm thị chào ba người bước vào, bà lần lượt gọi Nhị tỷ, Tam tỷ và Ngũ muội. Vậy bốn người đang có mặt không phải là toàn bộ năm người được kể trong gia thế."
+      },
+      {
+        "id": "kinh-giao-hoi",
+        "title": "Kinh Giao hội khác gì Mặc phủ?",
+        "chapters": [
+          104
+        ],
+        "body": "Kinh Giao hội là bang hội do Mặc đại phu lập, đặt tổng đà tại Gia Nguyên thành. Mặc phủ trong các cảnh tiếp khách là nhà họ Mặc, nơi các phu nhân bàn việc của gia đình. Địa điểm cùng ở Gia Nguyên thành không biến hai tên gọi thành một: lời kể về hội viên và phân đà ở chương 104 nói về bang hội."
+      },
+      {
+        "id": "thu-phan-ung-han-lap",
+        "title": "Tam phu nhân thử người họ Hàn bằng cách nào?",
+        "chapters": [
+          111,
+          112
+        ],
+        "body": "Hàn Lập vận Trường Xuân Công để ổn định tâm trí trước khi nhìn lại. Khi bàn riêng, Tam phu nhân lấy khả năng tỉnh táo trở lại của anh để đối chiếu với người họ Ngô đến trước. Phép thử cho cả nhóm thêm lý do để đánh giá anh khác người trước, chứ không phải một giấy tờ hay tín vật xác nhận danh tính."
+      },
+      {
+        "id": "nghiem-thi-bao-chung",
+        "title": "Nghiêm thị đứng ra bảo chứng cho ai?",
+        "chapters": [
+          124
+        ],
+        "body": "Khi Lý thị định uống thuốc, Nghiêm thị ngăn lại và hỏi Hàn Lập liệu một mình bà chịu bảo chứng có đủ hay không. Anh chấp thuận để các phu nhân còn lại không phải uống. Sau cuộc trao đổi, anh hẹn ngày hôm sau quay lại lấy bức chân dung và những thứ cần thiết trước khi đến sơn trang."
+      }
+    ]
+  },
+  {
     slug: 'thai-nam-va-thang-tien-hoi',
     title: 'Thái Nam tiểu hội, Thăng Tiên Hội và Thăng Tiên Lệnh',
     description: 'Tra cứu giai đoạn Hàn Lập đến Thái Nam: nơi gặp tán tu, cách dùng linh thạch và sự khác nhau giữa Thăng Tiên Hội và Thăng Tiên Lệnh.',
