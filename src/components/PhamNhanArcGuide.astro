@@ -17,6 +17,7 @@ const sourceBase = 'https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-';
     {guide.sections.map(item => (
       <section id={item.id}>
         <h2>{item.title}</h2><p>{item.body}</p>
+        {item.related && <p><a href={item.related.href}>{item.related.text}</a></p>}
         <p class="source">Wuxiaworld: {item.chapters.map((ch, i) => <>{i > 0 ? ' · ' : ''}<a href={sourceBase + ch}>Chương {ch}</a></>)}</p>
       </section>
     ))}

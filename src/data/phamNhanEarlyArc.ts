@@ -1,5 +1,8 @@
 const book = '/bo-truyen/pham-nhan-tu-tien/';
-export const earlyArcGuides = [
+type GuideLink = { href: string; text: string };
+type GuideSection = { id: string; title: string; chapters: number[]; body: string; related?: GuideLink };
+type Guide = { slug: string; title: string; description: string; intro: string; scope: string; next: GuideLink; sections: GuideSection[] };
+export const earlyArcGuides: Guide[] = [
   {
     "slug": "mac-phu-gia-nguyen-thanh",
     "title": "Mặc phủ ở Gia Nguyên thành: các phu nhân và cuộc gặp Hàn Lập",
@@ -43,7 +46,8 @@ export const earlyArcGuides = [
         "chapters": [
           124
         ],
-        "body": "Khi Lý thị định uống thuốc, Nghiêm thị ngăn lại và hỏi Hàn Lập liệu một mình bà chịu bảo chứng có đủ hay không. Anh chấp thuận để các phu nhân còn lại không phải uống. Sau cuộc trao đổi, anh hẹn ngày hôm sau quay lại lấy bức chân dung và những thứ cần thiết trước khi đến sơn trang."
+        "body": "Nghiêm thị đã uống viên thuốc của mình. Bà ngăn Nhị phu nhân Lý thị uống và xin Hàn Lập để một mình bà đứng ra bảo chứng. Anh chấp thuận để các phu nhân còn lại không phải uống. Sau cuộc trao đổi, anh hẹn ngày hôm sau quay lại lấy bức chân dung và những thứ cần thiết trước khi đến sơn trang.",
+        "related": {"href": "/nhan-vat/nghiem-thi/", "text": "Hồ sơ Nghiêm thị"}
       }
     ]
   },
@@ -76,7 +80,8 @@ export const earlyArcGuides = [
     next: {href: book + 'thai-nam-va-thang-tien-hoi/', text: 'Thái Nam tiểu hội và Thăng Tiên Lệnh'},
     sections: [
       { id: 'doi-suat-truc-co-dan', title: 'Diệp sư thúc muốn đổi suất Trúc Cơ Đan', chapters: [145, 146, 147],
-        body: 'Diệp sư thúc muốn đưa vật bồi đổi để Hàn Lập tự nguyện nhường phần Trúc Cơ Đan gắn với Thăng Tiên Lệnh. Chưởng môn Chung Linh Đạo nhắc ông không được ép giao dịch. Sau khi hai người bàn xong, Hàn Lập được đưa vào chính điện gặp chưởng môn. Đây là vụ thương lượng về một suất đan, không phải cảnh thi đấu hay đột phá Trúc Cơ.' },
+        body: 'Diệp sư thúc muốn đưa vật bồi đổi để Hàn Lập tự nguyện nhường phần Trúc Cơ Đan gắn với Thăng Tiên Lệnh. Chưởng môn Chung Linh Đạo nhắc ông không được ép giao dịch. Sau khi hai người bàn xong, Hàn Lập được đưa vào chính điện gặp chưởng môn. Đây là vụ thương lượng về một suất đan, không phải cảnh thi đấu hay đột phá Trúc Cơ.',
+        related: { href: book + 'truc-co-dan-va-dia-hoa/', text: 'Đọc tiếp: từ đan phương đến việc tìm lửa luyện' } },
       { id: 'nha-da-tan-de-tu', title: 'Khu nhà đá dành cho tân đệ tử', chapters: [148],
         body: 'Vương sư thúc dẫn Hàn Lập tới một khu nhà bằng đá núi, lúc ấy còn vắng vì đợt tân đệ tử chưa vào. Ông giải thích đây là chỗ ở ban đầu; khi tu vi tiến triển, đệ tử sẽ chuyển đi tìm nơi ở khác. Những căn nhà này không phải Bách Dược Viên, nơi Hàn Lập đến vì nhận việc sau đó.' },
       { id: 'noi-huong-dan-tu-luyen', title: 'Nơi hướng dẫn tu luyện dưới chân núi', chapters: [149],
@@ -86,5 +91,121 @@ export const earlyArcGuides = [
       { id: 'kho-don-phuong-va-phap-khi', title: 'Kho đơn phương, pháp khí và bí quyết', chapters: [153],
         body: 'Bản Anh gọi nơi này là Yue Lu Hall. Nằm ở lưng chừng núi và được bảo vệ bằng trận pháp, đây là kho chuyên cất pháp khí, công thức luyện đan và bí quyết. Nơi này còn hỗ trợ việc luyện chế và có một số nguyên liệu thông dụng, nên không nên hiểu nó chỉ là thư viện để đọc công pháp.' },
     ],
+  },
+  {
+    "slug": "truc-co-dan-va-dia-hoa",
+    "title": "Trúc Cơ Đan và Địa Hỏa: Hàn Lập vướng gì khi luyện đan?",
+    "description": "Tra các chương 154–160: ngọc giản Trúc Cơ Đan, Tiên Thiên Chân Hỏa, Địa Phế Hỏa, Định Nhan Đan và nguồn linh dược.",
+    "intro": "Có được đan phương chưa đủ để Hàn Lập luyện Trúc Cơ Đan. Chặng này có hai vướng mắc khác nhau: lấy đâu ra lửa để luyện, và tìm nguyên liệu ở đâu. Định Nhan Đan là trường hợp đối chiếu để thấy vì sao không thể nhìn độ khó của một đan phương chỉ qua số bước.",
+    "scope": "Tiết lộ chương 154–160 của nguyên tác Vong Ngữ. Tên thuật ngữ có thể khác giữa các bản dịch; các chương dẫn tới bản Wuxiaworld.",
+    "next": {
+      "href": "/bo-truyen/pham-nhan-tu-tien/cam-dia-va-phuong-thi-hoang-phong-coc/",
+      "text": "Cấm địa và chuyến đi phường thị"
+    },
+    "sections": [
+      {
+        "id": "ngoc-gian-dan-phuong",
+        "title": "Hàn Lập tìm thấy đan phương Trúc Cơ Đan ở đâu?",
+        "chapters": [
+          154,
+          155
+        ],
+        "body": "Ở kho của Hoàng Phong Cốc, Hàn Lập chọn lối có chữ “Đan”. Sang chương 155, anh đọc một ngọc giản và nhận ra đó là đan phương đang tìm. Ngọc giản chứa cách luyện, từ gom nguyên liệu đến kết đan; đây chưa phải một viên Trúc Cơ Đan có sẵn để uống."
+      },
+      {
+        "id": "tien-thien-chan-hoa",
+        "title": "Tiên Thiên Chân Hỏa vướng ở cảnh giới nào?",
+        "chapters": [
+          155
+        ],
+        "body": "Đan phương nêu điều kiện dùng Tiên Thiên Chân Hỏa. Theo phần giải thích ở chương 155, tu sĩ có thể tự dùng loại lửa này sau khi đạt Trúc Cơ. Đó là chỗ mắc của Hàn Lập: anh đang tìm cách luyện viên đan để lên đúng cảnh giới mà điều kiện trong đan phương nhắc tới."
+      },
+      {
+        "id": "dia-phe-hoa",
+        "title": "Địa Phế Hỏa khác gì Tiên Thiên Chân Hỏa?",
+        "chapters": [
+          156
+        ],
+        "body": "Từ lời chào bán một lò chịu nhiệt, Hàn Lập nghe Từ trưởng lão nhắc đến Địa Phế Hỏa và hỏi có thể dùng nó thay Chân Hỏa không. Tên thứ nhất ở đây chỉ nguồn lửa bên ngoài được nhắc cùng lò luyện; tên thứ hai là loại lửa gắn với tu vi của người luyện. Mốc này mở ra một hướng tìm hiểu chứ chưa phải cảnh Hàn Lập luyện đan thành công.",
+        "related": {
+          "href": "/nhan-vat/tu-truong-lao/",
+          "text": "Hồ sơ Từ trưởng lão"
+        }
+      },
+      {
+        "id": "dinh-nhan-dan",
+        "title": "Định Nhan Đan cần dược liệu lâu năm",
+        "chapters": [
+          159
+        ],
+        "body": "Đan phương Định Nhan Đan không đòi Chân Hỏa, và các loại nguyên liệu không xa lạ với Hàn Lập. Cái khó nằm ở tuổi dược liệu: nhiều vị phải đạt ít nhất ngàn năm. Việc thúc dược liệu trưởng thành khiến hướng này khả thi với anh, nhưng nó không giải quyết bài toán nguyên liệu cho Trúc Cơ Đan."
+      },
+      {
+        "id": "duoc-lieu-ngoc-tuy-chi",
+        "title": "Ngọc Tủy Chi xuất hiện ở đoạn nào?",
+        "chapters": [
+          160
+        ],
+        "body": "Bản Wuxiaworld gọi vị này là Chalcedony Mushroom. Hàn Lập hỏi Ngô Phong về nguồn của nó cùng các linh dược phục vụ việc luyện Trúc Cơ Đan. Đây là mốc tra cứu về nơi kiếm nguyên liệu, không phải đoạn liệt kê đầy đủ mọi vị hay cảnh Hàn Lập đã hái được nấm."
+      }
+    ]
+  },
+  {
+    "slug": "cam-dia-va-phuong-thi-hoang-phong-coc",
+    "title": "Cấm địa Huyết Sắc và phường thị Hoàng Phong Cốc",
+    "description": "Tra các chương 160–164: điều kiện vào cấm địa, quyết định của Hàn Lập, phường thị, pháp khí và cuộc định tuổi linh dược.",
+    "intro": "Khi biết linh dược không dễ kiếm bên ngoài, Hàn Lập phải cân nhắc việc vào cấm địa. Những chương ở giữa cho thấy anh chuẩn bị ra sao: tìm hiểu cách vào, ra phường thị xem pháp khí và đem dược liệu đi định giá.",
+    "scope": "Có tiết lộ chương 160–164 của nguyên tác Vong Ngữ; chưa kể kết quả chuyến vào cấm địa.",
+    "next": {
+      "href": "/bo-truyen/pham-nhan-tu-tien/truc-co-dan-va-dia-hoa/",
+      "text": "Trúc Cơ Đan và hai nguồn lửa"
+    },
+    "sections": [
+      {
+        "id": "dieu-kien-vao-cam-dia",
+        "title": "Vào cấm địa cần những điều kiện nào?",
+        "chapters": [
+          160
+        ],
+        "body": "Ngô Phong cảnh báo Hàn Lập không thể tự tìm đến rồi bước vào bất kỳ lúc nào. Muốn vào phải chờ đúng thời điểm, đến đúng nơi và có các trưởng lão của môn phái giúp. Lời giải thích ở chương 160 phân biệt hai trở ngại: tiếp cận cấm địa và đối mặt với hiểm nguy khi đã ở bên trong.",
+        "related": {
+          "href": "/nhan-vat/ngo-phong/",
+          "text": "Hồ sơ Ngô Phong"
+        }
+      },
+      {
+        "id": "vi-sao-han-lap-tham-gia",
+        "title": "Vì sao Hàn Lập vẫn chọn thử sức?",
+        "chapters": [
+          160,
+          161
+        ],
+        "body": "Biết nơi có dược liệu chưa đủ để Hàn Lập quyết định. Sang chương 161, anh quay lại kho hỏi thêm, xác nhận vừa có nguy hiểm vừa khó tìm các vị cần thiết ở ngoài cấm địa. Khi đó anh mới chấp nhận đánh đổi an toàn trước mắt để giữ cơ hội Trúc Cơ. Hai chương phân biệt lời cảnh báo của Ngô Phong với lần Hàn Lập tự kiểm tra."
+      },
+      {
+        "id": "ai-trong-coi-phuong-thi",
+        "title": "Phường thị Hoàng Phong Cốc do ai buôn bán?",
+        "chapters": [
+          162
+        ],
+        "body": "Phường thị là một phố chạy theo hướng bắc–nam. Hoàng Phong Cốc có cơ sở ở đó, nhưng đệ tử của cốc không tự trông coi mọi cửa hàng: nhiều chỗ được cho các gia tộc tu luyện và tán tu thuê. Ngoài hàng bán phù, pháp khí và nguyên liệu còn có tiệm sách bán pháp thuật sơ cấp. Đây là nơi giao dịch, không phải kho nội môn mà Hàn Lập đến tra đan phương."
+      },
+      {
+        "id": "phap-khi-cong-va-thu",
+        "title": "Hai pháp khí công và thủ mà chủ tiệm giới thiệu",
+        "chapters": [
+          163
+        ],
+        "body": "Điền chưởng quầy giới thiệu hai món có vai trò khác nhau: bộ lưỡi đao ánh vàng dùng một đao mẹ điều khiển tám đao con, còn khiên sắt sẫm màu có trận pháp để xoay theo hướng cần che chắn. Chương 163 là cảnh mở hộp giới thiệu hàng; việc một món được trưng ra chưa đủ để nói Hàn Lập đã mua món đó."
+      },
+      {
+        "id": "dinh-tuoi-linh-duoc",
+        "title": "Ai kiểm tuổi linh dược đem ra mặc cả?",
+        "chapters": [
+          164
+        ],
+        "body": "Điền chưởng quầy nghi mẫu nấm mà Hàn Lập mang theo đã đủ ngàn năm nhưng vẫn nhờ Đinh trưởng lão xem lại. Người được mời đối chiếu dáng, màu, vân và mùi; Hàn Lập đã biết tuổi mẫu vì chính anh thúc nó trưởng thành. Bản Anh gọi mẫu này là Yellow Essence Mushroom, không phải Chalcedony Mushroom mà anh hỏi ở chương 160."
+      }
+    ]
   },
 ];

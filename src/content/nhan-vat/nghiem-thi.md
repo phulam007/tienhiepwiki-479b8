@@ -14,7 +14,11 @@ moTa: "Nghiêm thị là một trong những người trực tiếp đối đáp
 
 Nghiêm thị là một trong những người trực tiếp đối đáp với Hàn Lập tại Mặc phủ.
 
-Trong chương 124, bà ngăn người bên cạnh lên tiếng sau khi uống đan dược. Bà tham gia xử lý việc trong nhà chứ không chỉ được nhắc qua quan hệ với Mặc đại phu.
+
+**Tiết lộ chương 124:** Nghiêm thị đã uống viên thuốc của mình. Bà ngăn Nhị phu nhân Lý thị uống và xin một mình đứng ra bảo chứng. Hàn Lập đồng ý để những người còn lại khỏi uống.
+
+Đọc thêm: [Thỏa thuận ở Mặc phủ](/bo-truyen/pham-nhan-tu-tien/mac-phu-gia-nguyen-thanh/#nghiem-thi-bao-chung).
+
 
 ## Nguồn đối chiếu
 
