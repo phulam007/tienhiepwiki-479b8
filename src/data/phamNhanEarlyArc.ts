@@ -208,4 +208,103 @@ export const earlyArcGuides: Guide[] = [
       }
     ]
   },
+  {
+    "slug": "phu-bao-va-thanh-giao-ky",
+    "title": "Kim Quang Chuyên, kiếm phù xám và Thanh Giao Kỳ",
+    "description": "Phân biệt phù bảo Kim Quang Chuyên ở Vạn Bảo Lâu, kiếm phù xám của Hàn Lập và Thanh Giao Kỳ của Lục sư huynh.",
+    "intro": "Một món được đưa ra để đổi lấy linh dược, một món cháy thành tro sau trận đấu, còn món thứ ba là chiến lợi phẩm. Đọc theo từng vật để khỏi lẫn hai tấm phù bảo với lá cờ.",
+    "scope": "Có tiết lộ chương 164–170 của nguyên tác Vong Ngữ.",
+    "next": {
+      "href": "/bo-truyen/pham-nhan-tu-tien/truoc-huyet-sac-thi-luyen/",
+      "text": "Hàn Lập trước Huyết Sắc Thí Luyện"
+    },
+    "sections": [
+      {
+        "id": "kim-quang-chuyen",
+        "title": "Kim Quang Chuyên ở Vạn Bảo Lâu",
+        "chapters": [
+          164,
+          165
+        ],
+        "body": "Điền chưởng quầy giới thiệu Kim Quang Chuyên như một phù bảo còn mới để đổi lấy linh dược ngàn năm. Việc ông nói cửa hàng phải bỏ giá cao mua từ một tiểu gia tộc là lời của người bán trong lúc thương lượng. Đây không phải kiếm phù xám mà Hàn Lập mang sẵn.",
+        "related": {
+          "href": "/nhan-vat/dien-chuong-quay/",
+          "text": "Hồ sơ Điền chưởng quầy"
+        }
+      },
+      {
+        "id": "kiem-phu-xam",
+        "title": "Tấm kiếm phù xám của Hàn Lập",
+        "chapters": [
+          168,
+          170
+        ],
+        "body": "Ở chương 168, Hàn Lập lấy ra tấm phù bảo mang hình kiếm nhỏ màu xám. Khi trận đấu kết thúc, thanh kiếm lớn thu lại thành tấm phù trước khi hóa tro. Chi tiết đó cho thấy thanh kiếm xuất hiện trong trận là hình thái do phù bảo tạo ra, không phải một thanh kiếm riêng."
+      },
+      {
+        "id": "thanh-giao-ky",
+        "title": "Thanh Giao Kỳ thuộc về ai?",
+        "chapters": [
+          168,
+          169,
+          170
+        ],
+        "body": "Trong trận, người dùng Thanh Giao Kỳ là Lục sư huynh. Lá cờ phát ra phong nhận; về sau giao long xanh do nó hiện ra đối đầu với thanh kiếm lớn. Sau trận, chương 170 nhắc đến chính lá cờ như chiến lợi phẩm của Hàn Lập. Trước và sau trận, chủ sở hữu không phải cùng một người."
+      },
+      {
+        "id": "phu-bao-can-uy-nang",
+        "title": "Vì sao thắng trận mà vẫn mất kiếm phù?",
+        "chapters": [
+          169,
+          170
+        ],
+        "body": "Trận giằng co buộc cả hai rút linh thạch để bù pháp lực. Nhưng phần uy năng còn lại của tấm kiếm phù là chuyện khác: nó đã không còn nhiều từ đầu trận và bị dùng hết. Hàn Lập thắng nhưng không thể giữ tấm phù cho lần sau."
+      }
+    ]
+  },
+  {
+    "slug": "truoc-huyet-sac-thi-luyen",
+    "title": "Hàn Lập trước Huyết Sắc Thí Luyện: tập hợp và chuẩn bị",
+    "description": "Tra chương tập hợp ở biên giới, chuyện Long Lân Quả, linh thạch phát trước khi vào cấm địa và lời rủ của Hướng sư huynh.",
+    "intro": "Đoạn trước khi vào cấm địa có bốn mốc dễ tìm: nơi đệ tử tập hợp, cuộc hỏi chuyện của Vương sư thúc, lần nhận trang bị và lời rủ của đồng môn.",
+    "scope": "Có tiết lộ chương 172–175 của nguyên tác Vong Ngữ. Số chương theo bản dịch Wuxiaworld.",
+    "next": {
+      "href": "/bo-truyen/pham-nhan-tu-tien/cam-dia-va-phuong-thi-hoang-phong-coc/",
+      "text": "Cấm địa và phường thị Hoàng Phong Cốc"
+    },
+    "sections": [
+      {
+        "id": "noi-tap-trung",
+        "title": "Đoàn Hoàng Phong Cốc tập hợp ở đâu?",
+        "chapters": [
+          172
+        ],
+        "body": "Chương 172 mở ở một ngọn núi hoang phía bắc địa phận Kiến Châu, gần ranh giới Việt Quốc và Nguyên Vũ quốc. Đệ tử áo vàng đã đứng thành hàng; trong nhóm trưởng bối có Vương sư thúc, người từng đưa Hàn Lập nhập môn. Đây là cảnh tập hợp, chưa phải cảnh tiến vào cấm địa."
+      },
+      {
+        "id": "long-lan-qua",
+        "title": "Long Lân Quả trong lời Hàn Lập kể",
+        "chapters": [
+          173
+        ],
+        "body": "Khi được hỏi vì sao tiến cảnh nhanh, Hàn Lập kể chuyện hồi nhỏ từng ăn nhầm quả lạ và mượn truyền thuyết Long Lân Quả để giải thích. Chương này cho biết anh đã chuẩn bị câu chuyện từ trước. Không nên lấy lời anh nói với Vương sư thúc làm bằng chứng rằng anh đã ăn quả đó."
+      },
+      {
+        "id": "linh-thach-trung-pham",
+        "title": "Hàn Lập chọn linh thạch hệ gì?",
+        "chapters": [
+          174
+        ],
+        "body": "Sau lời động viên của chưởng môn Chung Linh Đạo, đệ tử được chọn linh thạch trung phẩm. Hàn Lập lấy viên màu xanh thuộc thủy hệ vì đã có loại thổ và hỏa. Chương này phân biệt lúc chọn linh thạch với lúc lấy pháp khí từ túi trữ vật."
+      },
+      {
+        "id": "huong-su-huynh-truoc-cam-dia",
+        "title": "Cuộc gặp Hướng sư huynh trước khi vào cấm địa",
+        "chapters": [
+          175
+        ],
+        "body": "Hai đồng môn đến tìm Hàn Lập, một người lớn tuổi, người kia trông còn non kinh nghiệm. Hàn Lập nhận thấy cả hai cùng ở tầng mười một như mình. Hướng sư huynh mở lời bằng cách hỏi anh đã tính gì cho chuyến vào cấm địa ngày hôm sau; cuộc gặp này xảy ra trước khi bắt đầu thí luyện."
+      }
+    ]
+  },
 ];
