@@ -1,5 +1,5 @@
 const book = '/bo-truyen/pham-nhan-tu-tien/';
-type GuideLink = { href: string; text: string };
+type GuideLink = { href: string; text: string; label?: "return" };
 type GuideSection = { id: string; title: string; chapters: number[]; body: string; related?: GuideLink };
 type Guide = { slug: string; title: string; description: string; intro: string; scope: string; next: GuideLink; sections: GuideSection[] };
 export const earlyArcGuides: Guide[] = [
@@ -77,7 +77,7 @@ export const earlyArcGuides: Guide[] = [
     description: 'Tra các chương 145–153 về cuộc đổi Trúc Cơ Đan, nơi ở và chỗ học của tân đệ tử, việc trông Bách Dược Viên và kho của Hoàng Phong Cốc.',
     intro: 'Trong những chương đầu ở Hoàng Phong Cốc, Hàn Lập đi qua nhiều nơi có chức năng khác nhau: nơi tiếp khách, khu nhà đệ tử, chỗ hướng dẫn tu luyện, vườn dược và kho của môn phái. Dùng các mốc dưới đây để tìm đúng đoạn.',
     scope: 'Có tiết lộ tình tiết chương 145–153 của nguyên tác Vong Ngữ. Không kể những biến cố sau giai đoạn nhập môn.',
-    next: {href: book + 'thai-nam-va-thang-tien-hoi/', text: 'Thái Nam tiểu hội và Thăng Tiên Lệnh'},
+    next: {href: book + 'truc-co-dan-va-dia-hoa/', text: 'Trúc Cơ Đan và Địa Phế Hỏa'},
     sections: [
       { id: 'doi-suat-truc-co-dan', title: 'Diệp sư thúc muốn đổi suất Trúc Cơ Đan', chapters: [145, 146, 147],
         body: 'Diệp sư thúc muốn đưa vật bồi đổi để Hàn Lập tự nguyện nhường phần Trúc Cơ Đan gắn với Thăng Tiên Lệnh. Chưởng môn Chung Linh Đạo nhắc ông không được ép giao dịch. Sau khi hai người bàn xong, Hàn Lập được đưa vào chính điện gặp chưởng môn. Đây là vụ thương lượng về một suất đan, không phải cảnh thi đấu hay đột phá Trúc Cơ.',
@@ -156,10 +156,7 @@ export const earlyArcGuides: Guide[] = [
     "description": "Tra các chương 160–164: điều kiện vào cấm địa, quyết định của Hàn Lập, phường thị, pháp khí và cuộc định tuổi linh dược.",
     "intro": "Khi biết linh dược không dễ kiếm bên ngoài, Hàn Lập phải cân nhắc việc vào cấm địa. Những chương ở giữa cho thấy anh chuẩn bị ra sao: tìm hiểu cách vào, ra phường thị xem pháp khí và đem dược liệu đi định giá.",
     "scope": "Có tiết lộ chương 160–164 của nguyên tác Vong Ngữ; chưa kể kết quả chuyến vào cấm địa.",
-    "next": {
-      "href": "/bo-truyen/pham-nhan-tu-tien/truc-co-dan-va-dia-hoa/",
-      "text": "Trúc Cơ Đan và hai nguồn lửa"
-    },
+    "next": {"href": "/bo-truyen/pham-nhan-tu-tien/phu-bao-va-thanh-giao-ky/", "text": "Phù bảo và Thanh Giao Kỳ"},
     "sections": [
       {
         "id": "dieu-kien-vao-cam-dia",
@@ -268,10 +265,7 @@ export const earlyArcGuides: Guide[] = [
     "description": "Tra chương tập hợp ở biên giới, chuyện Long Lân Quả, linh thạch phát trước khi vào cấm địa và lời rủ của Hướng sư huynh.",
     "intro": "Đoạn trước khi vào cấm địa có bốn mốc dễ tìm: nơi đệ tử tập hợp, cuộc hỏi chuyện của Vương sư thúc, lần nhận trang bị và lời rủ của đồng môn.",
     "scope": "Có tiết lộ chương 172–175 của nguyên tác Vong Ngữ. Số chương theo bản dịch Wuxiaworld.",
-    "next": {
-      "href": "/bo-truyen/pham-nhan-tu-tien/cam-dia-va-phuong-thi-hoang-phong-coc/",
-      "text": "Cấm địa và phường thị Hoàng Phong Cốc"
-    },
+    "next": {"href": "/bo-truyen/pham-nhan-tu-tien/vu-cuoc-huyet-sac-thi-luyen/", "text": "Vụ cược Huyết Sắc Thí Luyện"},
     "sections": [
       {
         "id": "noi-tap-trung",
@@ -304,6 +298,117 @@ export const earlyArcGuides: Guide[] = [
           175
         ],
         "body": "Hai đồng môn đến tìm Hàn Lập, một người lớn tuổi, người kia trông còn non kinh nghiệm. Hàn Lập nhận thấy cả hai cùng ở tầng mười một như mình. Hướng sư huynh mở lời bằng cách hỏi anh đã tính gì cho chuyến vào cấm địa ngày hôm sau; cuộc gặp này xảy ra trước khi bắt đầu thí luyện."
+      }
+    ]
+  },
+  {
+    "slug": "vu-cuoc-huyet-sac-thi-luyen",
+    "title": "Vụ cược Huyết Sắc Thí Luyện: huyết giao long và Vô Hình Châm",
+    "description": "Tra mốc Huyết Sắc Thí Luyện về huyết lấy từ nội đan giao long, phù bảo Vô Hình Châm, lời hứa thu đồ đệ và số linh dược lúc phân thắng thua.",
+    "intro": "Trước khi đệ tử vào cấm địa hái thuốc, các trưởng bối đã có một vụ cược riêng. Cần tách món họ đem cược, lời hứa với môn hạ và linh dược được mang ra lúc phân thắng thua.",
+    "scope": "Có tiết lộ các chương 176–178 và 211, theo số chương bản dịch Wuxiaworld của nguyên tác Vong Ngữ.",
+    "next": {
+      "href": "/bo-truyen/pham-nhan-tu-tien/vao-cam-dia-huyet-sac/",
+      "text": "Hàn Lập vừa vào cấm địa Huyết Sắc Thí Luyện"
+    },
+    "sections": [
+      {
+        "id": "huyet-noi-dan-giao-long",
+        "title": "Món cược khiến Lý Hóa Nguyên đổi ý",
+        "chapters": [
+          176
+        ],
+        "body": "Lý Hóa Nguyên không muốn cược lại với vị đạo sĩ. Ông đổi thái độ khi nghe nhắc đến máu lấy từ nội đan giao long. Món được đem ra để thuyết phục ông là máu từ nội đan, không phải một viên nội đan nguyên vẹn hay máu lấy tùy ý từ con giao long."
+      },
+      {
+        "id": "phu-bao-vo-hinh-cham",
+        "title": "Phù bảo Vô Hình Châm khó phòng ở điểm nào?",
+        "chapters": [
+          177
+        ],
+        "body": "Chương 177 phân biệt món bảo vật chế từ tinh hoa ngũ kim với phù bảo mang uy năng của nó. Thứ khiến những người cược chú ý là khả năng ra đòn khó nhận ra ngay cả khi chỉ là phù bảo. Đoạn này kể về lý do món cược có giá; không phải cảnh Hàn Lập nhận hoặc sử dụng Vô Hình Châm."
+      },
+      {
+        "id": "loi-hua-thu-do-de",
+        "title": "Cơ hội bái sư khiến Hàn Lập do dự",
+        "chapters": [
+          178
+        ],
+        "body": "Hàn Lập thấy có thầy chỉ dẫn sẽ đỡ lần mò trên đường tu luyện. Điều khiến anh chùn lại là phải ở gần một trưởng bối có thể nhận ra anh đang giấu chuyện. Sự do dự ở đây xuất phát từ cái giá của việc bị chú ý, không phải vì anh cho rằng bái sư chẳng có ích.",
+        "related": {
+          "href": "/nhan-vat/ly-hoa-nguyen/",
+          "text": "Hồ sơ Lý Hóa Nguyên"
+        }
+      },
+      {
+        "id": "linh-duoc-luc-phan-thang-thua",
+        "title": "Đống linh dược của Hàn Lập ở chương phân thắng thua",
+        "chapters": [
+          211
+        ],
+        "body": "Mốc để tìm đoạn này là lúc linh dược xuất hiện dưới chân Hàn Lập trước mặt những người còn lại. Phù Vân Tử đang cười thì sững lại, còn Lý Hóa Nguyên từ ngạc nhiên chuyển sang mừng rỡ. Đây là cảnh nhìn thấy phần linh dược mang ra, khác với cuộc thương lượng món cược ở chương 176."
+      }
+    ]
+  },
+  {
+    "slug": "vao-cam-dia-huyet-sac",
+    "title": "Hàn Lập vừa vào cấm địa Huyết Sắc Thí Luyện",
+    "description": "Tra các chương đầu trong cấm địa: cảnh các phái mở lối, Hắc Long Đàm, đệ tử Linh Thú Sơn, túi trữ vật biến mất và đường hẹp vào khu trung tâm.",
+    "intro": "Hàn Lập có thể nhìn quanh để đánh giá đối thủ trước khi qua cửa, nhưng khi vào trong anh phải tự xác định vị trí. Các mốc dưới đây giúp tìm lại những nơi và những dấu hiệu anh gặp ở đoạn đầu.",
+    "scope": "Có tiết lộ chương 179–183 và 185 nguyên tác Vong Ngữ. Không dùng tình tiết riêng của hoạt hình.",
+    "next": {
+      "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+      "text": "Về cẩm nang",
+      "label": "return"
+    },
+    "sections": [
+      {
+        "id": "cac-phai-mo-loi-cam-dia",
+        "title": "Ai bàn cách mở lối vào cấm địa?",
+        "chapters": [
+          179
+        ],
+        "body": "Việc mở lối được bàn giữa những người dẫn đoàn các phái. Đệ tử chờ ở ngoài, còn Hàn Lập tranh thủ để ý những người đã ở đỉnh tầng mười ba. Đây là hai việc diễn ra cùng lúc: trưởng bối lo cửa vào, người dự thi lo xem sẽ phải giáp mặt ai."
+      },
+      {
+        "id": "hac-long-dam",
+        "title": "Hắc Long Đàm: cảnh mở đầu sau khi vào trong",
+        "chapters": [
+          180
+        ],
+        "body": "Dấu hiệu nhận ra đoạn Hắc Long Đàm là đất xám mục, vũng bùn sủi và cỏ đỏ thấp dưới chân. Hàn Lập nhìn quanh tìm người trước khi quan sát kỹ địa hình. Anh không thấy ai gần đó, nhưng vẫn cầm một lá phù và bộ đao để đề phòng. Khoảng trống trước mắt chưa đủ để anh coi nơi này đã an toàn."
+      },
+      {
+        "id": "hai-de-tu-linh-thu-son",
+        "title": "Hai đệ tử Linh Thú Sơn gặp nhau bằng cách nào?",
+        "chapters": [
+          181
+        ],
+        "body": "Hai đồng môn tự nhận gặp may vì bị đưa tới cùng chỗ. Người lớn tuổi hơn muốn đi về khu trung tâm thay vì ở lại chờ người đi qua. Chi tiết này giúp phân biệt nhóm tình cờ ở cạnh nhau sau khi vào với một nhóm đã chủ động chọn điểm tập hợp."
+      },
+      {
+        "id": "tui-tru-vat-bien-mat",
+        "title": "Túi trữ vật biến mất báo hiệu còn người khác",
+        "chapters": [
+          182
+        ],
+        "body": "Hàn Lập lục hai thi thể đến lần thứ hai mà vẫn không thấy túi trữ vật. Anh suy ra từng có người khác đến trước. Việc kẻ ấy còn rình gần đó hay đã đi là hai khả năng anh cân nhắc, chưa phải kết luận của người kể."
+      },
+      {
+        "id": "loi-hep-vao-khu-trung-tam",
+        "title": "Lối hẹp giữa hai vách đá dẫn vào trung tâm",
+        "chapters": [
+          183
+        ],
+        "body": "Bản Anh gọi khu này là Skyline. Lối bộ về phía trung tâm bị kẹp giữa hai vách dốc. Hàn Lập không coi việc trèo vách hoặc bay qua bằng pháp khí là một đường tắt an toàn. Đây là đoạn về chướng ngại trên đường, không phải cửa các môn phái mở lúc đầu."
+      },
+      {
+        "id": "cao-thu-tranh-giao-dau-som",
+        "title": "Vì sao những người ngang sức chưa giao đấu?",
+        "chapters": [
+          185
+        ],
+        "body": "Chương 185 kể hai cảnh trái ngược: người mạnh xuống tay với kẻ yếu thường hơn khi đến gần trung tâm, nhưng những người ngang sức có lúc nhìn thấy nhau rồi bỏ qua. Họ chưa muốn trả giá cho một cuộc đấu cân sức vào thời điểm đó; việc tránh mặt nhau không có nghĩa là họ đã kết minh."
       }
     ]
   },

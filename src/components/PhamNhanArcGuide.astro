@@ -21,7 +21,7 @@ const sourceBase = 'https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-';
         <p class="source">Wuxiaworld: {item.chapters.map((ch, i) => <>{i > 0 ? ' · ' : ''}<a href={sourceBase + ch}>Chương {ch}</a></>)}</p>
       </section>
     ))}
-    <footer>Đọc tiếp: <a href={guide.next.href}>{guide.next.text}</a> · <a href="/nhan-vat/han-lap/">Hồ sơ Hàn Lập</a>.</footer>
+    <footer>{guide.next.label !== "return" && "Đọc tiếp: "}<a href={guide.next.href}>{guide.next.text}</a> · <a href="/nhan-vat/han-lap/">Hồ sơ Hàn Lập</a>.</footer>
   </main>
 </Layout>
 <style>
