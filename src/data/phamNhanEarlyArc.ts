@@ -1,6 +1,6 @@
 const book = '/bo-truyen/pham-nhan-tu-tien/';
 type GuideLink = { href: string; text: string; label?: "return" };
-type GuideSection = { id: string; title: string; chapters: number[]; body: string; related?: GuideLink };
+type GuideSection = { id: string; title: string; chapters: number[]; body: string; related?: GuideLink; originalSource?: GuideLink };
 type Guide = { slug: string; title: string; description: string; intro: string; scope: string; next: GuideLink; sections: GuideSection[] };
 export const earlyArcGuides: Guide[] = [
   {
@@ -303,8 +303,8 @@ export const earlyArcGuides: Guide[] = [
   },
   {
     "slug": "vu-cuoc-huyet-sac-thi-luyen",
-    "title": "Vụ cược Huyết Sắc Thí Luyện: huyết giao long và Vô Hình Châm",
-    "description": "Tra mốc Huyết Sắc Thí Luyện về huyết lấy từ nội đan giao long, phù bảo Vô Hình Châm, lời hứa thu đồ đệ và số linh dược lúc phân thắng thua.",
+    "title": "Vụ cược Huyết Sắc Thí Luyện: nội đan Huyết Tuyến Giao và Vô Hình Châm",
+    "description": "Tra mốc Huyết Sắc Thí Luyện về nội đan Huyết Tuyến Giao, phù bảo Vô Hình Châm, lời hứa thu đồ đệ và số linh dược lúc phân thắng thua.",
     "intro": "Trước khi đệ tử vào cấm địa hái thuốc, các trưởng bối đã có một vụ cược riêng. Cần tách món họ đem cược, lời hứa với môn hạ và linh dược được mang ra lúc phân thắng thua.",
     "scope": "Có tiết lộ các chương 176–178 và 211, theo số chương bản dịch Wuxiaworld của nguyên tác Vong Ngữ.",
     "next": {
@@ -313,12 +313,13 @@ export const earlyArcGuides: Guide[] = [
     },
     "sections": [
       {
-        "id": "huyet-noi-dan-giao-long",
+        "id": "noi-dan-huyet-tuyen-giao",
         "title": "Món cược khiến Lý Hóa Nguyên đổi ý",
         "chapters": [
           176
         ],
-        "body": "Lý Hóa Nguyên không muốn cược lại với vị đạo sĩ. Ông đổi thái độ khi nghe nhắc đến máu lấy từ nội đan giao long. Món được đem ra để thuyết phục ông là máu từ nội đan, không phải một viên nội đan nguyên vẹn hay máu lấy tùy ý từ con giao long."
+        "body": "Lý Hóa Nguyên ban đầu không muốn cược lại với Phù Vân Tử. Ông đổi ý khi vị đạo sĩ đưa ra nội đan của Huyết Tuyến Giao (血线蛟). Nguyên văn tả viên nội đan màu trắng có vân máu. Bản Anh dễ khiến người đọc hiểu thành máu lấy từ nội đan; ở đây Huyết Tuyến Giao là tên loài. Phù Vân Tử dùng triển vọng tăng tu vi cho Ngân Giáp Giác Mãng để thuyết phục đối phương, chứ cảnh này chưa cho thấy con mãng đã dùng nội đan.",
+        "originalSource": {"href": "https://www.webnovel.com/book/22305390000123802/95801088080771204", "text": "Nguyên văn chương 176"}
       },
       {
         "id": "phu-bao-vo-hinh-cham",
