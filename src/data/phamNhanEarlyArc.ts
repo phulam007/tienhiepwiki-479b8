@@ -308,8 +308,8 @@ export const earlyArcGuides: Guide[] = [
     "intro": "Trước khi đệ tử vào cấm địa hái thuốc, các trưởng bối đã có một vụ cược riêng. Cần tách món họ đem cược, lời hứa với môn hạ và linh dược được mang ra lúc phân thắng thua.",
     "scope": "Có tiết lộ các chương 176–178 và 211, theo số chương bản dịch Wuxiaworld của nguyên tác Vong Ngữ.",
     "next": {
-      "href": "/bo-truyen/pham-nhan-tu-tien/vao-cam-dia-huyet-sac/",
-      "text": "Hàn Lập vừa vào cấm địa Huyết Sắc Thí Luyện"
+      "href": "/bo-truyen/pham-nhan-tu-tien/the-le-vu-cuoc-va-than-chu/",
+      "text": "Thể lệ vụ cược và Thiên Nguyệt Thần Chu"
     },
     "sections": [
       {
@@ -358,9 +358,8 @@ export const earlyArcGuides: Guide[] = [
     "intro": "Hàn Lập có thể nhìn quanh để đánh giá đối thủ trước khi qua cửa, nhưng khi vào trong anh phải tự xác định vị trí. Các mốc dưới đây giúp tìm lại những nơi và những dấu hiệu anh gặp ở đoạn đầu.",
     "scope": "Có tiết lộ chương 179–183 và 185 nguyên tác Vong Ngữ. Không dùng tình tiết riêng của hoạt hình.",
     "next": {
-      "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-      "text": "Về cẩm nang",
-      "label": "return"
+      "href": "/bo-truyen/pham-nhan-tu-tien/phap-khi-va-duong-vao-trung-tam/",
+      "text": "Pháp khí và đường vào khu trung tâm"
     },
     "sections": [
       {
@@ -413,4 +412,119 @@ export const earlyArcGuides: Guide[] = [
       }
     ]
   },
+  {
+  "slug": "the-le-vu-cuoc-va-than-chu",
+  "title": "Huyết Sắc Thí Luyện: thể lệ vụ cược và Thiên Nguyệt Thần Chu",
+  "description": "Thể lệ so linh dược, hai khối thiết tinh trong vụ cược và chiếc Thiên Nguyệt Thần Chu của Yểm Nguyệt Tông ở chương 176–178.",
+  "intro": "Vụ cược giữa các trưởng bối không đồng nhất với luật vào cấm địa. Các chương 176 và 178 còn cho biết món đặt cược đối ứng và cách Yểm Nguyệt Tông xuất hiện.",
+  "scope": "Có tiết lộ chương 176 và 178 của nguyên tác Vong Ngữ.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/vao-cam-dia-huyet-sac/",
+    "text": "Hàn Lập vừa vào cấm địa"
+  },
+  "sections": [
+    {
+      "id": "hai-khoi-thiet-tinh",
+      "title": "Hai khối thiết tinh là món cược đối ứng nào?",
+      "chapters": [
+        176
+      ],
+      "body": "Phù Vân Tử không đòi giao một pháp bảo có sẵn. Nếu thắng, ông muốn Lý Hóa Nguyên tinh luyện thêm hai khối thiết tinh cùng kích cỡ trong vòng hai mươi năm. Chân Hỏa của Lý Hóa Nguyên nổi tiếng tinh thuần, nên đối phương nhắm vào khả năng luyện vật liệu của ông. Món cược này khác nội đan Huyết Tuyến Giao ở phía đạo sĩ.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801088080771204",
+        "text": "Nguyên văn chương 176"
+      },
+      "related": {
+        "href": "/nhan-vat/phu-van-tu/",
+        "text": "Hồ sơ Phù Vân Tử"
+      }
+    },
+    {
+      "id": "the-le-so-thanh-tich",
+      "title": "Thể lệ so thành tích hái thuốc trong vụ cược",
+      "chapters": [
+        176
+      ],
+      "body": "Hai người thống nhất xét số linh dược trước, sau đó chất lượng và số người còn sống rời khỏi cấm địa. Khi Khung lão quái tham gia, ông đặt điều kiện: tổng thành tích của hai môn phái kia vượt Yểm Nguyệt Tông thì ông thua, sau đó hai bên tự phân thắng bại. Đây là thể lệ vụ cược cụ thể giữa trưởng bối, không phải quy định chung cho mọi lần Huyết Sắc Thí Luyện.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801088080771204",
+        "text": "Nguyên văn chương 176"
+      }
+    },
+    {
+      "id": "thien-nguyet-than-chu",
+      "title": "Thiên Nguyệt Thần Chu là gì?",
+      "chapters": [
+        178
+      ],
+      "body": "Thiên Nguyệt Thần Chu là chiếc thuyền bằng ngọc xanh đưa đoàn Yểm Nguyệt Tông tới nơi tập hợp. Chương 178 tả thân thuyền trang trí rồng phượng bằng vàng, bên ngoài có một lớp quang tráo màu trắng. Khi hạ xuống, quang tráo được thu lại. Đây là phương tiện đi lại trong cảnh này, không phải tên pháp khí công kích của đệ tử trong cấm địa.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801088080902276",
+        "text": "Nguyên văn chương 178"
+      },
+      "related": {
+        "href": "/nhan-vat/nghe-thuong-tien-tu/",
+        "text": "Hồ sơ Nghê Thường tiên tử"
+      }
+    }
+  ]
+},
+  {
+  "slug": "phap-khi-va-duong-vao-trung-tam",
+  "title": "Pháp khí ở Huyết Sắc Thí Luyện và đường vào khu trung tâm",
+  "description": "Tra thủy tinh cầu, Phi Thiên Thuẫn so với Hoàng La Tán, cách dùng Đạp Vân Ngoa và lý do đệ tử yếu ẩn nấp trong cấm địa.",
+  "intro": "Từ cuộc chạm trán gần cây lớn đến lúc Hàn Lập tìm khu trung tâm, có những pháp khí với chức năng rất khác nhau. Việc nhìn đúng công dụng giúp phân biệt tên đồ và tình thế của người dùng.",
+  "scope": "Có tiết lộ chương 187, 189–190 và 192 của nguyên tác Vong Ngữ.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "thuy-tinh-cau",
+      "title": "Thủy tinh cầu màu hồng làm hỏng pháp khí",
+      "chapters": [
+        187
+      ],
+      "body": "Trong cuộc đấu với nữ tu áo trắng, người nữ áo vàng cảnh báo Hàn Lập rằng thủy tinh cầu hồng có khả năng ăn mòn pháp khí đối thủ; các đồ của cô đã bị phá bằng cách ấy. Đây là lời cảnh báo trong trận, không đồng nghĩa mọi pháp bảo đều bị phá vô điều kiện."
+    },
+    {
+      "id": "phi-thien-thuan-hoang-la-tan",
+      "title": "Phi Thiên Thuẫn và Hoàng La Tán khác nhau ra sao?",
+      "chapters": [
+        189
+      ],
+      "body": "Hoàng La Tán tạo hộ quang bao quanh Phong Nhạc và hất văng các kim nhận. Phi Thiên Thuẫn của Hàn Lập kém hơn về sức che chắn và phạm vi, nhưng di chuyển linh hoạt để cản tiểu đao theo nhiều hướng. Sự khác nhau nằm ở khả năng bảo vệ toàn thân so với việc đưa khiên tới chỗ cần chắn, chứ không chỉ giá trị của món đồ.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801092376508547",
+        "text": "Nguyên văn chương 189"
+      },
+      "related": {
+        "href": "/nhan-vat/phong-nhac/",
+        "text": "Hồ sơ Phong Nhạc"
+      }
+    },
+    {
+      "id": "dap-van-ngoa-va-than-phap",
+      "title": "Đạp Vân Ngoa có phải pháp khí tàng hình?",
+      "chapters": [
+        190
+      ],
+      "body": "Không. Mang đôi ủng đen vào giúp Hàn Lập đi nhanh hơn. Phối hợp với La Yên Bộ và Ngự Phong Quyết, anh có thể tăng tốc tới mức mắt thường nhất thời không theo kịp. Sức chịu đựng của thân thể chỉ cho phép duy trì trạng thái ấy trong thời gian rất ngắn; hiệu ứng giống biến mất xuất phát từ tốc độ.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801092376639619",
+        "text": "Nguyên văn chương 190"
+      }
+    },
+    {
+      "id": "an-nap-hay-tien-vao-trung-tam",
+      "title": "Vì sao một số đệ tử ẩn nấp thay vì vào trung tâm?",
+      "chapters": [
+        192
+      ],
+      "body": "Các tu sĩ yếu còn sống hiểu rằng tranh đoạt thêm sẽ rất nguy hiểm, nên một số chọn che giấu dấu vết và đợi thời hạn thí luyện. Hàn Lập không thể chọn cách đó: anh cần ba loại dược liệu chính để luyện Trúc Cơ Đan. Mục tiêu hái thuốc giải thích vì sao anh vẫn đi tới vách đá quanh khu trung tâm."
+    }
+  ]
+},
 ];
