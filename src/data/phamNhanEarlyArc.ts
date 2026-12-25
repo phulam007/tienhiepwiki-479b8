@@ -476,9 +476,7 @@ export const earlyArcGuides: Guide[] = [
   "intro": "Từ cuộc chạm trán gần cây lớn đến lúc Hàn Lập tìm khu trung tâm, có những pháp khí với chức năng rất khác nhau. Việc nhìn đúng công dụng giúp phân biệt tên đồ và tình thế của người dùng.",
   "scope": "Có tiết lộ chương 187, 189–190 và 192 của nguyên tác Vong Ngữ.",
   "next": {
-    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-    "text": "Về cẩm nang",
-    "label": "return"
+    "href": "/bo-truyen/pham-nhan-tu-tien/dia-hinh-va-linh-duoc-cam-dia/", "text": "Địa hình khu trung tâm và linh dược"
   },
   "sections": [
     {
@@ -524,6 +522,165 @@ export const earlyArcGuides: Guide[] = [
         192
       ],
       "body": "Các tu sĩ yếu còn sống hiểu rằng tranh đoạt thêm sẽ rất nguy hiểm, nên một số chọn che giấu dấu vết và đợi thời hạn thí luyện. Hàn Lập không thể chọn cách đó: anh cần ba loại dược liệu chính để luyện Trúc Cơ Đan. Mục tiêu hái thuốc giải thích vì sao anh vẫn đi tới vách đá quanh khu trung tâm."
+    }
+  ]
+},
+  {
+  "slug": "dia-hinh-va-linh-duoc-cam-dia",
+  "title": "Địa hình khu trung tâm Huyết Sắc Thí Luyện và cách tìm linh dược",
+  "description": "Tra cứu cấu trúc khu trung tâm cấm địa, núi vòng sương mù, bản đồ linh dược, phẩm cấp pháp khí và Nguyệt Quang Thạch.",
+  "intro": "Khi vượt qua tường đá, Hàn Lập không còn tìm linh dược theo cách đi ngẫu nhiên. Tư liệu của người đi trước giúp anh chọn nơi cần tới, còn pháp khí và vật dụng chi phối khả năng thám hiểm.",
+  "scope": "Có tiết lộ chương 194–197. Căn cứ các đoạn nguyên tác đã đối chiếu; không suy đoán những vùng chưa được mô tả.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/tu-hau-hoa-va-yeu-thu-cam-dia/",
+    "text": "Tử Hầu Hoa và yêu thú trong cấm địa"
+  },
+  "sections": [
+    {
+      "id": "tuong-da-va-ba-lop",
+      "title": "Cấu trúc khu trung tâm cấm địa",
+      "chapters": [
+        194
+      ],
+      "body": "Theo tư liệu Hàn Lập đọc được, khu trung tâm chiếm khoảng một phần ba cấm địa, có tường đá bao quanh và bốn cửa đồng. Từ ngoài vào, người đi trước phân biệt ba lớp. Đây là mô tả địa hình, không phải bản đồ chính xác theo tỷ lệ hoặc sơ đồ của bản hoạt hình.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672229507",
+        "text": "Nguyên văn chương 194"
+      }
+    },
+    {
+      "id": "vuon-ngoai-va-nui-vong",
+      "title": "Linh dược quý mọc ở lớp nào?",
+      "chapters": [
+        194
+      ],
+      "body": "Lớp ngoài có nhiều cây hoa hiếm nhưng phần lớn chỉ thích hợp thưởng ngoạn. Lớp thứ hai là dãy núi hình vòng, thường xuyên có sương mù; linh dược có thể xuất hiện trong hang, khe núi hoặc công trình đá. Ba vị thuốc chính của Trúc Cơ Đan nằm ở lớp này.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672229507",
+        "text": "Nguyên văn chương 194"
+      }
+    },
+    {
+      "id": "ban-do-linh-duoc",
+      "title": "Vì sao đệ tử trao đổi bản đồ linh dược?",
+      "chapters": [
+        194
+      ],
+      "body": "Vị trí linh dược được ghi lại qua những lần thí luyện trước. Một bản đồ riêng lẻ có thể không bao quát khu vực người mang nó đi tới. Vì vậy, thêm tư liệu địa điểm có giá trị hơn chỉ biết tên cây thuốc.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672229507",
+        "text": "Nguyên văn chương 194"
+      },
+      "related": {
+        "href": "/nhan-vat/chung-ngo/",
+        "text": "Hồ sơ Chung Ngô"
+      }
+    },
+    {
+      "id": "pham-cap-phap-khi",
+      "title": "Pháp khí thượng phẩm và đỉnh cấp trong cấm địa",
+      "chapters": [
+        195
+      ],
+      "body": "Khi kiểm tra chiến lợi phẩm, Hàn Lập đếm được 23 pháp khí từ năm túi trữ vật: năm hạ phẩm, bảy trung phẩm, mười một thượng phẩm và không có món đỉnh cấp. Chương này còn giải thích rằng ngay cả đệ tử tinh nhuệ cũng không dễ sở hữu nhiều pháp khí đỉnh cấp. Không nên lấy trang bị của Phong Nhạc làm chuẩn chung.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672278658",
+        "text": "Nguyên văn chương 195"
+      },
+      "related": {
+        "href": "/nhan-vat/phong-nhac/",
+        "text": "Hồ sơ Phong Nhạc"
+      }
+    },
+    {
+      "id": "nguyet-quang-thach",
+      "title": "Nguyệt Quang Thạch dùng để làm gì?",
+      "chapters": [
+        197
+      ],
+      "body": "Trong hang tối, Hàn Lập lấy Nguyệt Quang Thạch lớn cỡ quả trứng để chiếu sáng. Ánh sáng giúp nhìn đường nhưng cũng làm lộ vị trí của người cầm. Đây là vật phát sáng hỗ trợ thám hiểm, khác với việc tạo hộ tráo bảo vệ thân thể.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672622722",
+        "text": "Nguyên văn chương 197"
+      }
+    }
+  ]
+},
+  {
+  "slug": "tu-hau-hoa-va-yeu-thu-cam-dia",
+  "title": "Tử Hầu Hoa, yêu thú và pháp khí trong khu trung tâm cấm địa",
+  "description": "Tra cứu Tử Hầu Hoa, Thanh Linh Tán, Lạc Trần Châu, Bích Thủy Ngạc và Âm Dương Khiên Dẫn Thuật theo nguyên tác.",
+  "intro": "Tài nguyên trong khu trung tâm thường đi cùng yêu thú hoặc đối thủ tranh đoạt. Các khái niệm dưới đây giải thích tên thuốc, pháp khí và bí thuật xuất hiện ở những cảnh riêng biệt.",
+  "scope": "Có tiết lộ chương 198–200 nguyên tác Vong Ngữ, chỉ ghi công dụng và sự kiện đã xác minh.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "tu-hau-hoa",
+      "title": "Tử Hầu Hoa được Hàn Lập thu ở đâu?",
+      "chapters": [
+        198
+      ],
+      "body": "Sau cuộc chạm trán cự ngô công, Hàn Lập trở lại gian đá lấy những cây Tử Hầu Hoa. Anh giữ cả phần đá tím dưới rễ rồi cất chúng trong hộp ngọc. Chi tiết này xác định nơi tìm thấy và cách bảo quản trong chuyến đi; không phải hướng dẫn trồng dược liệu ngoài đời.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672753793",
+        "text": "Nguyên văn chương 198"
+      }
+    },
+    {
+      "id": "thanh-linh-tan",
+      "title": "Thanh Linh Tán có tác dụng gì trong hang?",
+      "chapters": [
+        198
+      ],
+      "body": "Khi trở ra, mùi từ máu độc của yêu thú khiến Hàn Lập thấy choáng. Anh dùng một ít Thanh Linh Tán và cảm giác khó chịu giảm đi. Chỉ từ tình tiết này không thể kết luận thuốc giải được mọi loại độc trong truyện.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672753793",
+        "text": "Nguyên văn chương 198"
+      }
+    },
+    {
+      "id": "lac-tran-chau",
+      "title": "Lạc Trần Châu gắn với Mã Vân Long ra sao?",
+      "chapters": [
+        199
+      ],
+      "body": "Một đạo sĩ nhận ra Lạc Trần Châu là pháp khí từng làm nên danh tiếng của Mã Vân Long ở Thiên Khuyết Bảo. Vì thế ông suy đoán người trẻ đang cầm châu có quan hệ với Mã Vân Long và khuyên đồng bạn tránh gây chuyện. Truyện ở đoạn này không xác định chính xác quan hệ giữa hai người.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672835713",
+        "text": "Nguyên văn chương 199"
+      },
+      "related": {
+        "href": "/nhan-vat/ma-van-long/",
+        "text": "Hồ sơ Mã Vân Long"
+      }
+    },
+    {
+      "id": "bich-thuy-ngac",
+      "title": "Bích Thủy Ngạc trú ở đâu?",
+      "chapters": [
+        200
+      ],
+      "body": "Trong lời báo của đệ tử Yểm Nguyệt Tông, Bích Thủy Ngạc là yêu thú đỉnh cấp sống trong đầm nước xanh. Trên các tảng đá giữa đầm có những cây giống linh chi. Một lần hái thuốc trước đã có đệ tử môn phái này mất mạng tại đây.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672901249",
+        "text": "Nguyên văn chương 200"
+      }
+    },
+    {
+      "id": "am-duong-khien-dan-thuat",
+      "title": "Âm Dương Khiên Dẫn Thuật của Yểm Nguyệt Tông",
+      "chapters": [
+        200
+      ],
+      "body": "Đoàn đệ tử được lệnh phối hợp theo từng cặp bằng bí thuật hợp kích Âm Dương Khiên Dẫn. Người chỉ huy đánh giá uy lực hợp kích có thể ngang một đòn toàn lực của tu sĩ Trúc Cơ. Đây là đánh giá trong cảnh chuẩn bị đối phó Bích Thủy Ngạc, không phải xác nhận mỗi đệ tử đã Trúc Cơ.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096672901249",
+        "text": "Nguyên văn chương 200"
+      }
     }
   ]
 },
