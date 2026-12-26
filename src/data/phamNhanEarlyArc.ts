@@ -613,9 +613,8 @@ export const earlyArcGuides: Guide[] = [
   "intro": "Tài nguyên trong khu trung tâm thường đi cùng yêu thú hoặc đối thủ tranh đoạt. Các khái niệm dưới đây giải thích tên thuốc, pháp khí và bí thuật xuất hiện ở những cảnh riêng biệt.",
   "scope": "Có tiết lộ chương 198–200 nguyên tác Vong Ngữ, chỉ ghi công dụng và sự kiện đã xác minh.",
   "next": {
-    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-    "text": "Về cẩm nang",
-    "label": "return"
+    "href": "/bo-truyen/pham-nhan-tu-tien/ngan-kiem-va-thach-dien-cam-dia/",
+    "text": "Ngân kiếm và thạch điện cấm địa"
   },
   "sections": [
     {
@@ -680,6 +679,182 @@ export const earlyArcGuides: Guide[] = [
       "originalSource": {
         "href": "https://www.webnovel.com/book/22305390000123802/95801096672901249",
         "text": "Nguyên văn chương 200"
+      }
+    }
+  ]
+},
+  {
+  "slug": "ngan-kiem-va-thach-dien-cam-dia",
+  "title": "Ngân kiếm Cự Kiếm Môn, Thanh Ngưng Kính và thạch điện",
+  "description": "Tra cứu ngân kiếm, Kim Phù Tử Mẫu Nhận, Thanh Ngưng Kính, Thanh Thạch Điện và Chu Tước Hoàn trong Huyết Sắc Thí Luyện.",
+  "intro": "Không phải pháp khí cùng phẩm cấp đều có sức mạnh ngang nhau. Những cảnh từ cuộc chạm trán với đệ tử Cự Kiếm Môn đến thạch điện cho thấy hạn chế của trang bị và sự khác biệt giữa pháp khí với pháp bảo.",
+  "scope": "Tiết lộ tình tiết chương 202–205 nguyên tác Vong Ngữ, đối chiếu thêm chương 186. Không dựa trên bản hoạt hình.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/mac-giao-va-ket-thuc-thi-luyen/",
+    "text": "Mặc Giao và kết thúc thí luyện"
+  },
+  "sections": [
+    {
+      "id": "ngan-kiem-cu-kiem-mon",
+      "title": "Ngân kiếm của đệ tử Cự Kiếm Môn",
+      "chapters": [
+        202
+      ],
+      "body": "Thanh cự kiếm có khả năng xoay thành một vòng bạc và thu hút các pháp khí xung quanh. Hàn Lập phát hiện hai pháp khí thượng phẩm của mình bị kéo vào và phá hủy. Tên riêng của thanh kiếm chưa được xác định ở đoạn đối chiếu.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096673065089",
+        "text": "Nguyên văn chương 202"
+      }
+    },
+    {
+      "id": "kim-phu-tu-mau-nhan",
+      "title": "Giới hạn của Kim Phù Tử Mẫu Nhận",
+      "chapters": [
+        202
+      ],
+      "body": "Bảy lưỡi tử nhận được điều khiển để phòng thủ, nhưng không giữ nổi ưu thế trước cự kiếm. Trong suy nghĩ của Hàn Lập, bộ nhận thuộc loại đỉnh cấp thông thường; các pháp khí cùng cấp vẫn có thể chênh lệch đáng kể về uy lực.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801096673065089",
+        "text": "Nguyên văn chương 202"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hồ sơ Hàn Lập"
+      }
+    },
+    {
+      "id": "thanh-ngung-kinh",
+      "title": "Thanh Ngưng Kính (青凝镜) giữ pháp khí ra sao?",
+      "chapters": [
+        186,
+        203
+      ],
+      "body": "Sau trận giao chiến, Hàn Lập thu hồi ánh sáng xanh của gương và giải thoát cự kiếm cùng các kim nhận. Trước đó, ở chương 186, một đồng môn đã mô tả phạm vi tác động và thời hạn sử dụng của loại gương này; không nên hiểu khả năng giữ vật là vĩnh viễn.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801100968114305",
+        "text": "Nguyên văn chương 203"
+      }
+    },
+    {
+      "id": "thach-dien-thanh-thach",
+      "title": "Thạch điện đá xanh ở núi vòng",
+      "chapters": [
+        204
+      ],
+      "body": "Điện nằm trong một vùng trũng bị bao bọc bởi đá lớn, có cổng nhỏ so với quy mô công trình. Khi thử công kích một phiến đá, Hàn Lập thấy pháp khí bị bật ra. Anh nghi cơ chế bảo hộ đặc biệt và định rời đi; đoạn này chưa xác nhận nguồn gốc công trình.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801100968147073",
+        "text": "Nguyên văn chương 204"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/dia-hinh-va-linh-duoc-cam-dia/",
+        "text": "Địa hình và linh dược cấm địa"
+      }
+    },
+    {
+      "id": "chu-tuoc-hoan",
+      "title": "Chu Tước Hoàn (朱雀环) là pháp bảo hay pháp khí?",
+      "chapters": [
+        205
+      ],
+      "body": "Sư tổ Yểm Nguyệt Tông sử dụng vòng lớn phát hỏa quang và ngưng tụ nhiều quả cầu nhiệt. Hàn Lập căn cứ uy lực và khả năng điều khiển nó để nhận ra đây là pháp bảo, dù pháp lực người sử dụng tại thời điểm ấy chỉ thể hiện gần đỉnh Luyện Khí.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801100968343681",
+        "text": "Nguyên văn chương 205"
+      },
+      "related": {
+        "href": "/nhan-vat/nam-cung-uyen/",
+        "text": "Hồ sơ Nam Cung Uyển"
+      }
+    }
+  ]
+},
+  {
+  "slug": "mac-giao-va-ket-thuc-thi-luyen",
+  "title": "Mặc Giao, pháp lực tạm thời và thời điểm kết thúc Huyết Sắc Thí Luyện",
+  "description": "Tra cứu cấp bậc Mặc Giao, sự hao tổn linh lực của phù bảo, pháp lực tạm thời, thời hạn rời cấm địa và Bích Quang Đao.",
+  "intro": "Đoạn cuối thí luyện không chỉ liên quan tới số linh dược thu được. Yêu thú biến đổi cấp bậc, việc thoát khỏi cấm địa và lễ bái sư cũng giúp phân biệt những trạng thái tu luyện dễ bị nhầm.",
+  "scope": "Tiết lộ chương 206, 207, 209, 210 và 212 nguyên tác Vong Ngữ; không suy diễn phần chưa có nguồn đọc.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "mac-giao-tien-hoa",
+      "title": "Mặc Giao tiến hóa tới cấp nào?",
+      "chapters": [
+        206
+      ],
+      "body": "Mặc Giao trong lòng đất chuyển sang dạng giao, xuất hiện sừng và móng. Sư tổ Yểm Nguyệt Tông nhận định nó đã tiến đến yêu thú cấp hai, sức mạnh tương đương tu sĩ Trúc Cơ trung kỳ. Đây là đánh giá cụ thể cho yêu thú ở cảnh này, không phải bảng quy đổi mọi chủng loại.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801100968409217",
+        "text": "Nguyên văn chương 206"
+      }
+    },
+    {
+      "id": "hao-linh-luc-phu-bao",
+      "title": "Kim Quang Chuyên tiêu hao linh lực thế nào?",
+      "chapters": [
+        207
+      ],
+      "body": "Khi Hàn Lập thực sự khởi động Kim Quang Chuyên, khoảng một phần ba pháp lực trong thân thể bị rút vào phù bảo trong thời gian ngắn. Con số thuộc lần sử dụng này, không đủ căn cứ để định ra một mức tiêu hao cố định cho mọi tu sĩ hoặc mọi lần vận dụng.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801100968458369",
+        "text": "Nguyên văn chương 207"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/phu-bao-va-thanh-giao-ky/",
+        "text": "Nguồn gốc Kim Quang Chuyên"
+      }
+    },
+    {
+      "id": "phap-luc-truyen-tam-thoi",
+      "title": "Vì sao Hàn Lập có pháp lực tầng mười ba lúc rời hang?",
+      "chapters": [
+        209
+      ],
+      "body": "Nguyên tác cho biết một nữ tu đã dùng bí pháp truyền tạm phần pháp lực bị hạn chế cho anh. Nhờ vậy Hàn Lập từ tầng mười một có sức mạnh tầng mười ba, nhưng lượng tăng thêm sẽ tiêu tán sau vài canh giờ. Không nên tính tình trạng này như một lần đột phá vĩnh viễn.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801100968900736",
+        "text": "Nguyên văn chương 209"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hồ sơ Hàn Lập"
+      }
+    },
+    {
+      "id": "thoi-han-roi-cam-dia",
+      "title": "Điều gì xảy ra khi thông đạo cấm địa đóng?",
+      "chapters": [
+        210
+      ],
+      "body": "Hướng Chi Lễ ra ngoài ngay sát thời điểm thông đạo vỡ và biến mất. Theo lời kể tại chương này, trước đó không có trường hợp đệ tử bị kẹt xuất hiện trở lại trong lần mở kế tiếp; nguyên nhân mất tích chưa rõ. Cần phân biệt lời kể đó với việc khẳng định đã tận mắt xác nhận từng trường hợp.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801100968982656",
+        "text": "Nguyên văn chương 210"
+      },
+      "related": {
+        "href": "/nhan-vat/huong-chi-le/",
+        "text": "Hồ sơ Hướng Chi Lễ"
+      }
+    },
+    {
+      "id": "bich-quang-dao",
+      "title": "Bích Quang Đao (碧光刀) đến tay Hàn Lập từ đâu?",
+      "chapters": [
+        212
+      ],
+      "body": "Sau khi Hàn Lập hành lễ bái sư, Lý Hóa Nguyên tặng anh một thanh trường đao màu xanh làm quà gặp mặt. Hàn Lập nhận định món này thuộc loại pháp khí đỉnh cấp. Nó khác với những chiến lợi phẩm nhặt được trong các trận đánh ở cấm địa.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801105264146561",
+        "text": "Nguyên văn chương 212"
+      },
+      "related": {
+        "href": "/nhan-vat/ly-hoa-nguyen/",
+        "text": "Hồ sơ Lý Hóa Nguyên"
       }
     }
   ]

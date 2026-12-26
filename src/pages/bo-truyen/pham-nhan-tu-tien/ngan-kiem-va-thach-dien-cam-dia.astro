@@ -1,0 +1,6 @@
+---
+import Guide from '../../../components/PhamNhanArcGuide.astro';
+import { earlyArcGuides } from '../../../data/phamNhanEarlyArc';
+const guide = earlyArcGuides.find(entry => entry.slug === 'ngan-kiem-va-thach-dien-cam-dia')!;
+---
+<Guide guide={guide} />
