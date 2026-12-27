@@ -776,9 +776,8 @@ export const earlyArcGuides: Guide[] = [
   "intro": "Đoạn cuối thí luyện không chỉ liên quan tới số linh dược thu được. Yêu thú biến đổi cấp bậc, việc thoát khỏi cấm địa và lễ bái sư cũng giúp phân biệt những trạng thái tu luyện dễ bị nhầm.",
   "scope": "Tiết lộ chương 206, 207, 209, 210 và 212 nguyên tác Vong Ngữ; không suy diễn phần chưa có nguồn đọc.",
   "next": {
-    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-    "text": "Về cẩm nang",
-    "label": "return"
+    "href": "/bo-truyen/pham-nhan-tu-tien/truc-co-va-thanh-nguyen-kiem-quyet/",
+    "text": "Trúc Cơ và Thanh Nguyên Kiếm Quyết"
   },
   "sections": [
     {
@@ -855,6 +854,174 @@ export const earlyArcGuides: Guide[] = [
       "related": {
         "href": "/nhan-vat/ly-hoa-nguyen/",
         "text": "Hồ sơ Lý Hóa Nguyên"
+      }
+    }
+  ]
+},
+{
+  "slug": "truc-co-va-thanh-nguyen-kiem-quyet",
+  "title": "Hàn Lập sau Huyết Sắc Thí Luyện: Trúc Cơ và Thanh Nguyên Kiếm Quyết",
+  "description": "Đối chiếu con rối cung thủ, địa hỏa đá chịu nhiệt, thất bại luyện đan, Kiếm Ảnh Phân Quang và nhược điểm của Thanh Nguyên Kiếm Quyết.",
+  "intro": "Sau khi thu được linh dược trong cấm địa, Hàn Lập phải chuẩn bị cho Trúc Cơ. Đoạn truyện này giải thích vì sao có đan dược và pháp khí trong tay vẫn chưa đủ để lập tức tiến cảnh.",
+  "scope": "Tiết lộ các mốc chương 213–218 nguyên tác Vong Ngữ; chỉ đối chiếu những đoạn đọc được.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/dong-phu-va-dien-dao-ngu-hanh-tran/",
+    "text": "Động phủ và Điên Đảo Ngũ Hành Trận"
+  },
+  "sections": [
+    {
+      "id": "khoi-loi-cung-thu",
+      "title": "Khôi lỗi cung thủ (傀儡弓手) cần điều kiện gì?",
+      "chapters": [
+        213
+      ],
+      "body": "Con rối gỗ có cung, vật liệu giáp và mũ, thuộc pháp khí thượng phẩm. Hàn Lập chưa đem nó ra dùng vì phải biết phân thần và đưa một tia thần thức vào để điều khiển. Nguyên tác phân biệt việc quan sát bằng thần thức với bí thuật phân thần thực sự.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801105264261248",
+        "text": "Nguyên văn chương 213"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hồ sơ Hàn Lập"
+      }
+    },
+    {
+      "id": "oc-thach-dia-hoa",
+      "title": "Đá chịu nhiệt (坞石) trong phòng địa hỏa",
+      "chapters": [
+        214
+      ],
+      "body": "Đường hầm và phòng luyện chế được xây từ loại đá chịu nhiệt này để không bị địa hỏa nung chảy. Người dẫn đường nói nguyên liệu phải đưa từ các nước phía tây xa Việt Quốc; đại sảnh có hơn ba mươi cửa đá dẫn vào các phòng. Không nên nhầm vật liệu xây phòng với nguồn địa hỏa.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801105264375936",
+        "text": "Nguyên văn chương 214"
+      }
+    },
+    {
+      "id": "phe-dan-truc-co",
+      "title": "Phế đan khi luyện Trúc Cơ Đan",
+      "chapters": [
+        215,
+        216
+      ],
+      "body": "Hàn Lập thất bại ở bước ngưng đan nhiều lần. Mẻ đầu tiên tạo thành những mảnh chất rắn nhạt màu; anh cất chúng lại vì vẫn chứa bột linh dược. Đọc cùng chương 216 để phân biệt thất bại luyện đan với trải nghiệm uống đan và tiến cảnh.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801105264474240",
+        "text": "Nguyên văn chương 215"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/truc-co-dan-va-dia-hoa/",
+        "text": "Trúc Cơ Đan và địa hỏa"
+      }
+    },
+    {
+      "id": "kiem-anh-phan-quang",
+      "title": "Kiếm Ảnh Phân Quang Thuật (剑影分光术)",
+      "chapters": [
+        217
+      ],
+      "body": "Tầng cao của Thanh Nguyên Kiếm Quyết cho phép tạo kiếm ảnh từ ánh kiếm; cần có pháp bảo dạng phi kiếm hoặc phi đao trước. Theo giải thích tại đây, kiếm ảnh ban đầu chỉ đạt một phần mười uy lực bản thể, ở tầng chín đạt một phần ba. Điều kiện về pháp bảo khiến thuật này khác kỹ năng kiếm mang ở tầng thấp.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801105264720000",
+        "text": "Nguyên văn chương 217"
+      }
+    },
+    {
+      "id": "nhuoc-diem-thanh-nguyen-kiem-quyet",
+      "title": "Vì sao đệ tử ít tu Thanh Nguyên Kiếm Quyết quá tầng ba?",
+      "chapters": [
+        218
+      ],
+      "body": "Mã sư huynh giải thích rằng từ tầng bốn, một phần pháp lực mới luyện sẽ tự tản đi sau vài ngày: khoảng một phần mười ở tầng bốn, hai phần mười ở tầng năm và ba phần mười ở tầng sáu. Nhiều đệ tử chỉ dùng ba tầng đầu như pháp môn phụ để giữ lợi ích kiếm mang. Đây là lời giải thích tại thời điểm Hàn Lập vừa Trúc Cơ, không phải đánh giá cuối cùng về công pháp.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801105264851071",
+        "text": "Nguyên văn chương 218"
+      },
+      "related": {
+        "href": "/nhan-vat/ma-su-huynh-hoang-phong-coc/",
+        "text": "Mã sư huynh"
+      }
+    }
+  ]
+},
+{
+  "slug": "dong-phu-va-dien-dao-ngu-hanh-tran",
+  "title": "Động phủ Hàn Lập, Linh Nhãn Chi Tuyền và Điên Đảo Ngũ Hành Trận",
+  "description": "Tra cứu quyền mở động phủ, Song Đồng Thử, Linh Nhãn Chi Tuyền, trận pháp Thiên Tinh Tông và Điên Đảo Ngũ Hành Trận.",
+  "intro": "Khi đã Trúc Cơ, Hàn Lập có thể tìm nơi ở riêng. Từ việc thuê linh thú đến tìm mua trận kỳ, các lựa chọn cho thấy sự khác biệt giữa một động phủ bình thường và nơi tu luyện được bảo vệ.",
+  "scope": "Tiết lộ các mốc chương 219–226 nguyên tác Vong Ngữ, không dựa trên hoạt hình.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "quyen-mo-dong-phu",
+      "title": "Trúc Cơ và quyền khai mở động phủ",
+      "chapters": [
+        219
+      ],
+      "body": "Hàn Lập đến gặp Chung Linh Đạo để báo đã Trúc Cơ và xin quyền khai mở động phủ. Chưởng môn nhận ra người từng dùng Thăng Tiên Lệnh và bất ngờ vì Hàn Lập có ngụy linh căn bốn thuộc tính. Cách xưng hô chuyển sang sư huynh, sư đệ cho thấy vị trí của Hàn Lập trong môn đã thay đổi.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801105264916607",
+        "text": "Nguyên văn chương 219"
+      },
+      "related": {
+        "href": "/nhan-vat/chung-linh-dao/",
+        "text": "Hồ sơ Chung Linh Đạo"
+      }
+    },
+    {
+      "id": "song-dong-thu",
+      "title": "Song Đồng Thử (双瞳鼠) ở Kỳ Lân Các",
+      "chapters": [
+        220
+      ],
+      "body": "Hàn Lập thuê một linh thú nhỏ để tìm địa điểm tu luyện. Nó có lông vàng, đôi mắt lớn ánh ngũ sắc; chi phí tại Kỳ Lân Các ở lần thuê này là mỗi ngày một linh thạch thấp cấp. Sau thời hạn sử dụng, người thuê chỉ cần thả để linh thú tự quay về.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801105264998527",
+        "text": "Nguyên văn chương 220"
+      }
+    },
+    {
+      "id": "linh-nhan-chi-tuyen",
+      "title": "Linh Nhãn Chi Tuyền có gì đặc biệt?",
+      "chapters": [
+        221
+      ],
+      "body": "Hoàng Phong Cốc có một số linh nhãn vật, phần lớn đã thuộc các tu sĩ cấp cao. Hàn Lập bất ngờ tìm được một suối linh nhãn nhỏ. Vì chưa có khả năng di chuyển nó như tu sĩ Kết Đan, anh chọn xây động phủ quanh suối và giấu hang làm nơi luyện công.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801109560031359",
+        "text": "Nguyên văn chương 221"
+      }
+    },
+    {
+      "id": "thien-tinh-tong-va-tinh-tran-cac",
+      "title": "Thiên Tinh Tông có bán mọi trận kỳ và trận bàn không?",
+      "chapters": [
+        223
+      ],
+      "body": "Theo lời nho sinh tại phường thị, Tinh Trần Các bán nhiều bộ khí cụ bày trận thông thường, nhưng Thiên Tinh Tông không dễ đưa bộ tốt nhất ra ngoài vì việc này có thể khiến người khác phát hiện điểm yếu của trận pháp. Đây là lời giải thích về hàng hóa tại thời điểm Hàn Lập tìm đồ bảo vệ động phủ.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801109560195199",
+        "text": "Nguyên văn chương 223"
+      }
+    },
+    {
+      "id": "dien-dao-ngu-hanh-tran",
+      "title": "Điên Đảo Ngũ Hành Trận (颠倒五行阵) có công dụng gì?",
+      "chapters": [
+        226
+      ],
+      "body": "Trận nổi tiếng nhờ khả năng che giấu và mê hoặc, vây đối thủ; phạm vi tương đối nhỏ và không chủ động sát thương. Tại buổi đấu giá, thanh niên đưa ra bộ khí cụ thử nghiệm mới đạt khoảng một phần mười uy lực, cam kết cải tiến trong vài năm. Đây chưa phải bộ hoàn thiện; cần phân biệt lời hứa với kết quả thực tế.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801109560572031",
+        "text": "Nguyên văn chương 226"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/dong-phu-va-dien-dao-ngu-hanh-tran/#thien-tinh-tong-va-tinh-tran-cac",
+        "text": "Khí cụ trận pháp của Thiên Tinh Tông"
       }
     }
   ]
