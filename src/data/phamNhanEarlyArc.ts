@@ -951,9 +951,8 @@ export const earlyArcGuides: Guide[] = [
   "intro": "Khi đã Trúc Cơ, Hàn Lập có thể tìm nơi ở riêng. Từ việc thuê linh thú đến tìm mua trận kỳ, các lựa chọn cho thấy sự khác biệt giữa một động phủ bình thường và nơi tu luyện được bảo vệ.",
   "scope": "Tiết lộ các mốc chương 219–226 nguyên tác Vong Ngữ, không dựa trên hoạt hình.",
   "next": {
-    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-    "text": "Về cẩm nang",
-    "label": "return"
+    "href": "/bo-truyen/pham-nhan-tu-tien/dai-dien-quyet-va-khoi-loi/",
+    "text": "Đại Diễn Quyết và khôi lỗi"
   },
   "sections": [
     {
@@ -1022,6 +1021,182 @@ export const earlyArcGuides: Guide[] = [
       "related": {
         "href": "/bo-truyen/pham-nhan-tu-tien/dong-phu-va-dien-dao-ngu-hanh-tran/#thien-tinh-tong-va-tinh-tran-cac",
         "text": "Khí cụ trận pháp của Thiên Tinh Tông"
+      }
+    }
+  ]
+},
+
+{
+  "slug": "dai-dien-quyet-va-khoi-loi",
+  "title": "Đại Diễn Quyết, khôi lỗi Thiên Trúc Giáo và pháp khí của Hàn Lập",
+  "description": "Tra cứu Thanh Hỏa Chướng, cách hộ phủ vận hành, Đại Diễn Quyết và giới hạn khôi lỗi ở Thiên Nam.",
+  "intro": "Một cuộc chạm trán gần động phủ khiến Hàn Lập chú ý đến phương pháp điều khiển khôi lỗi. Các mốc này giải thích quan hệ giữa pháp khí, thần thức và nguồn lực tu luyện.",
+  "scope": "Tiết lộ các mốc chương 228–232, 264–265 nguyên tác Vong Ngữ; không dựa trên hoạt hình.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/yen-linh-bao-va-doat-bao-dai-hoi/",
+    "text": "Yến Linh Bảo và Đoạt Bảo Đại Hội"
+  },
+  "sections": [
+    {
+      "id": "vat-lieu-mac-giao",
+      "title": "Nhận biết vật liệu Mặc Giao",
+      "chapters": [
+        228
+      ],
+      "body": "Hàn Lập đưa da, sừng, răng và mắt giao long cho một thợ luyện khí. Anh lấy khả năng nhận ra vật liệu làm căn cứ đánh giá tay nghề, vì không muốn giao đồ hiếm cho người không đủ năng lực. Chủ tiệm họ Từ nhận biết chúng và nói từng cùng cha luyện loại vật liệu này.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801109560785023",
+        "text": "Nguyên văn chương 228"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/mac-giao-va-ket-thuc-thi-luyen/#mac-giao-tien-hoa",
+        "text": "Cẩm nang về Mặc Giao"
+      }
+    },
+    {
+      "id": "thanh-hoa-chuong",
+      "title": "Thanh Hỏa Chướng (青火瘴)",
+      "chapters": [
+        229
+      ],
+      "body": "Pháp khí được luyện từ hai mắt giao, tạo màn sương xanh đỏ để che vị trí người sử dụng. Theo nguyên tác, sương còn chứa một phần dịch nội đan Mặc Giao khiến người tiếp xúc có thể bị ảnh hưởng. Hàn Lập dùng màn sương để quan sát trận đấu mà không lộ vị trí. Đây là vật phẩm hư cấu.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801109560899711",
+        "text": "Nguyên văn chương 229"
+      }
+    },
+    {
+      "id": "linh-thach-ho-phu",
+      "title": "Linh thạch cung cấp năng lượng cho trận hộ phủ",
+      "chapters": [
+        231
+      ],
+      "body": "Hàn Lập dùng trận kỳ, trận bàn và linh thạch ở trận nhãn theo ngọc giản Tề Vân Tiêu giao. Anh dành khoảng một nửa số linh thạch đang có để tránh làm giảm hiệu quả. Lần thử đầu xác nhận trận che giấu động phủ, chưa chứng minh khả năng chống mọi cuộc tấn công.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801109561030783",
+        "text": "Nguyên văn chương 231"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/dong-phu-va-dien-dao-ngu-hanh-tran/#dien-dao-ngu-hanh-tran",
+        "text": "Điên Đảo Ngũ Hành Trận"
+      }
+    },
+    {
+      "id": "dai-dien-quyet",
+      "title": "Đại Diễn Quyết (大衍决) và thần thức",
+      "chapters": [
+        232
+      ],
+      "body": "Lâm sư huynh giải thích đây là bí thuật khai phái của Thiên Trúc Giáo, dùng để tăng cường thần thức và luyện khả năng chia thần niệm. Đó là điều kiện để một người điều khiển nhiều khôi lỗi; chế tạo được nhiều con không đồng nghĩa điều khiển được tất cả.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801113856096383",
+        "text": "Nguyên văn chương 232"
+      },
+      "related": {
+        "href": "/nhan-vat/lam-su-huynh-thien-truc-giao/",
+        "text": "Lâm sư huynh"
+      }
+    },
+    {
+      "id": "gioi-han-khoi-loi",
+      "title": "Giới hạn của số lượng khôi lỗi",
+      "chapters": [
+        265
+      ],
+      "body": "Hàn Lập đọc rằng tầng một Đại Diễn Quyết cho phép phân ra hơn mười thần niệm, tầng hai trên một trăm, tầng ba có thể tới vài trăm. Anh nhận xét rằng khôi lỗi cấp thấp dù đông vẫn khó đối đầu tu sĩ Kết Đan; để chế tạo hàng trăm khôi lỗi cấp cao sẽ cần nguồn vật liệu và hồn phách rất lớn. Đây là đánh giá của Hàn Lập ở thời điểm này, không phải giới hạn toàn bộ hệ thống tu luyện.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126744651902",
+        "text": "Nguyên văn chương 265"
+      },
+      "related": {
+        "href": "/nhan-vat/hoang-long-thien-truc-giao/",
+        "text": "Hoàng Long Thiên Trúc Giáo"
+      }
+    }
+  ]
+},
+{
+  "slug": "yen-linh-bao-va-doat-bao-dai-hoi",
+  "title": "Yến Linh Bảo: đón khách, Diễn Võ Đường và Đoạt Bảo Đại Hội",
+  "description": "Tra cứu linh thú hai đầu, Yến gia, Diễn Võ Đường, hộ bảo cấm chế và lệnh trưng điều của thất phái.",
+  "intro": "Hàn Lập cùng Đổng Huyên Nhi tới Yến Linh Bảo giữa lúc gia tộc đón nhiều tu sĩ. Những dấu hiệu bất thường trước đại hội báo trước biến động lớn ở Việt Quốc.",
+  "scope": "Tiết lộ các mốc chương 247–248, 259, 263 nguyên tác Vong Ngữ; không dựa trên hoạt hình.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "song-thu-vu",
+      "title": "Linh thú hai đầu dùng đón khách",
+      "chapters": [
+        247
+      ],
+      "body": "Yến Vũ và Yến Linh đến đón hai tu sĩ bằng đôi linh thú lớn có hai đầu, bản chữ Hán gọi là 双首鹜. Hàn Lập đã thấy loài tương tự ở Thái Nam Hội. Chức năng được thấy trong cảnh là di chuyển và chở người; không nên suy diễn đó là pháp bảo hoặc thú riêng của Hàn Lập.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801118152865918",
+        "text": "Nguyên văn chương 247"
+      },
+      "related": {
+        "href": "/nhan-vat/yen-vu/",
+        "text": "Yến Vũ"
+      }
+    },
+    {
+      "id": "dien-vo-duong",
+      "title": "Diễn Võ Đường của Yến gia",
+      "chapters": [
+        248
+      ],
+      "body": "Yến Linh nhắc đến các đệ tử tinh nhuệ được luyện bí pháp, trong đó có anh trai mình. Khi có người ngoài khiêu chiến, trưởng bối gọi những đệ tử này đến. Yến Vũ tiết lộ một người anh em họ đang tỷ thí có thực lực thuộc nhóm đầu Diễn Võ Đường, nhưng đoạn đối chiếu chưa nêu tên.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801118153046142",
+        "text": "Nguyên văn chương 248"
+      },
+      "related": {
+        "href": "/nhan-vat/yen-linh/",
+        "text": "Yến Linh"
+      }
+    },
+    {
+      "id": "ho-bao-cam-che",
+      "title": "Vì sao một số nơi không truyền âm được?",
+      "chapters": [
+        248
+      ],
+      "body": "Yến Vũ giải thích gia tộc mở một phần cấm chế hộ bảo vì khách tới đông và thành phần phức tạp. Một số khu vực vì thế không dùng được phép truyền tin từ xa, nên Yến Linh phải trực tiếp chuyển lời. Đây là trạng thái cấm chế vào dịp đại hội, không phải điều kiện mọi lúc.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801118153046142",
+        "text": "Nguyên văn chương 248"
+      }
+    },
+    {
+      "id": "phan-nhom-doat-bao",
+      "title": "Cách chia nhóm Đoạt Bảo Đại Hội",
+      "chapters": [
+        259
+      ],
+      "body": "Thông báo tại khách điếm chia cuộc tranh bảo thành hai nhóm: tu sĩ Việt Quốc tới ngọn núi phía tây, tu sĩ nước khác tới phía đông vào sáng hôm sau. Ai đến quá giờ được coi như bỏ cuộc. Quy định này mô tả đại hội tại Yến Linh Bảo, không phải thể thức chung của mọi đại hội.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801122449127550",
+        "text": "Nguyên văn chương 259"
+      }
+    },
+    {
+      "id": "lenh-trung-dieu-that-phai",
+      "title": "Lệnh trưng điều đệ tử của thất phái",
+      "chapters": [
+        263
+      ],
+      "body": "Sau khi rời Yến Linh Bảo, Hàn Lập gặp một đội tu sĩ và được đưa lệnh có chữ ký các chưởng môn cho phép trưng điều đệ tử đang du hành. Anh nhận ra dấu hiệu môn phái trên lệnh là căn cứ xác thực trong thế giới truyện. Đoạn này giải thích vì sao đệ tử khó đứng ngoài biến động dù muốn quay về bế quan.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126744455294",
+        "text": "Nguyên văn chương 263"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hàn Lập"
       }
     }
   ]
