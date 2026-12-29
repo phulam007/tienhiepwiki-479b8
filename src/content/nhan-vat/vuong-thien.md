@@ -9,10 +9,10 @@ tenKhac: ["Wang Chan"]
 canhGioi: "Tu sĩ Quỷ Linh Môn"
 xuatThan: "Quỷ Linh Môn"
 tags: ["Thiếu chủ Quỷ Linh Môn", "Theo nguyên tác"]
-moTa: "Vương Thiền là thiếu chủ Quỷ Linh Môn, có mặt trong cuộc bàn bạc với Nghiêm gia cùng Nghiêm Như Yên."
+moTa: "Vương Thiền là thiếu chủ Quỷ Linh Môn, có mặt trong cuộc bàn bạc với Yến gia cùng Yến Như Yên."
 ---
 
-Vương Thiền là thiếu chủ Quỷ Linh Môn, có mặt trong cuộc bàn bạc với Nghiêm gia cùng Nghiêm Như Yên.
+Vương Thiền là thiếu chủ Quỷ Linh Môn, có mặt trong cuộc bàn bạc với Yến gia cùng Yến Như Yên.
 
 Ở chương 257, hắn chủ động đề nghị trưởng bối họ Nghiêm gọi tên thay vì xưng thiếu chủ. Hai người còn xuất hiện cùng phe tại trận truyền tống ở chương 807.
 

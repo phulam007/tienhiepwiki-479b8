@@ -1122,9 +1122,8 @@ export const earlyArcGuides: Guide[] = [
   "intro": "Hàn Lập cùng Đổng Huyên Nhi tới Yến Linh Bảo giữa lúc gia tộc đón nhiều tu sĩ. Những dấu hiệu bất thường trước đại hội báo trước biến động lớn ở Việt Quốc.",
   "scope": "Tiết lộ các mốc chương 247–248, 259, 263 nguyên tác Vong Ngữ; không dựa trên hoạt hình.",
   "next": {
-    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-    "text": "Về cẩm nang",
-    "label": "return"
+    "href": "/bo-truyen/pham-nhan-tu-tien/yen-gia-va-quy-linh-mon/",
+    "text": "Yến gia và Quỷ Linh Môn"
   },
   "sections": [
     {
@@ -1193,6 +1192,178 @@ export const earlyArcGuides: Guide[] = [
       "originalSource": {
         "href": "https://www.webnovel.com/book/22305390000123802/95801126744455294",
         "text": "Nguyên văn chương 263"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hàn Lập"
+      }
+    }
+  ]
+},
+
+{
+  "slug": "yen-gia-va-quy-linh-mon",
+  "title": "Yến gia và Quỷ Linh Môn: thỏa thuận, Huyết Linh Đại Pháp và biến động Việt Quốc",
+  "description": "Giải đáp Huyết Linh Đại Pháp, nguồn liên hệ giữa Yến gia và Quỷ Linh Môn, lời thề của Vương Thiền và Yến Như Yên.",
+  "intro": "Cuộc đàm phán ở Yến Linh Bảo làm thay đổi vị thế của gia tộc. Các mốc dưới đây giúp tách lời kể về công pháp và tình hình các nước khỏi những cam kết thực sự xuất hiện tại nghị sự đường.",
+  "scope": "Tiết lộ ở các đoạn công khai chương 256–257 nguyên tác Vong Ngữ; không suy diễn phần khóa.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/linh-khoang-va-co-truyen-tong-tran/",
+    "text": "Linh khoáng và cổ truyền tống trận"
+  },
+  "sections": [
+    {
+      "id": "huyet-linh-dai-phap",
+      "title": "Huyết Linh Đại Pháp (血灵大法) xuất hiện trong lời bàn nào?",
+      "chapters": [
+        256
+      ],
+      "body": "Yến gia lão tổ dẫn ghi chép của tổ tiên về một công pháp bí truyền thuộc Vạn Linh Chân Kinh. Ông cho rằng người có tư chất thấp chỉ có thể đạt một vài tầng, còn Vương Thiền và Yến Như Yên có triển vọng cao nếu cùng tu luyện. Đó là nhận định của người trong truyện, chưa phải bằng chứng rằng công pháp thực sự đứng đầu toàn bộ giới tu tiên.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801122448898174",
+        "text": "Nguyên văn chương 256"
+      },
+      "related": {
+        "href": "/nhan-vat/yen-gia-lao-to/",
+        "text": "Yến gia lão tổ"
+      }
+    },
+    {
+      "id": "lien-he-tu-to-tien",
+      "title": "Vì sao Quỷ Linh Môn biết nguồn gốc Yến gia?",
+      "chapters": [
+        256
+      ],
+      "body": "Theo lời lão tổ, trước lúc qua đời tổ tiên Yến gia từng sai người liên hệ với Quỷ Linh Môn. Ông suy đoán chính liên hệ cũ khiến môn phái này để ý đến gia tộc và lựa chọn thời điểm hiện tại để thương lượng. Cần phân biệt sự liên hệ được kể lại với giả thuyết của lão tổ về kế hoạch của đối phương.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801122448898174",
+        "text": "Nguyên văn chương 256"
+      }
+    },
+    {
+      "id": "sinh-tu-chu",
+      "title": "Sinh tử chú và lời hẹn hôn của Vương Thiền",
+      "chapters": [
+        257
+      ],
+      "body": "Vương Thiền nói rằng việc hai người cùng lập sinh tử chú có thể xem là đã định hôn ước với Yến Như Yên. Lão tổ vẫn không gọi hắn một cách suồng sã vì chưa cử hành hôn lễ và gia tộc sắp quy thuộc Quỷ Linh Môn. Đoạn chưa giải thích mọi cơ chế của sinh tử chú.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801122448980094",
+        "text": "Nguyên văn chương 257"
+      },
+      "related": {
+        "href": "/nhan-vat/vuong-thien/",
+        "text": "Vương Thiền"
+      }
+    }
+  ]
+},
+{
+  "slug": "linh-khoang-va-co-truyen-tong-tran",
+  "title": "Linh khoáng Việt Quốc: Tứ Sát Trận, Thanh Dương ma hỏa và cổ truyền tống trận",
+  "description": "Tra cứu Tứ Sát Trận, Thanh Dương ma hỏa, Thổ Độn Thuật, Hám Địa Phù, Nhật Nguyệt Đại, Đại Na Di Lệnh và cổ truyền tống trận.",
+  "intro": "Trong biến động Thiên Nam, Hàn Lập bị cuốn vào việc giữ linh khoáng rồi gặp một hang sâu. Những vật phẩm và thuật pháp ở chặng này có vai trò riêng, từ hộ trận cho tới dấu tích thượng cổ.",
+  "scope": "Tiết lộ các đoạn công khai chương 266–271 nguyên tác Vong Ngữ; không dựa trên hoạt hình.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "tu-sat-tran",
+      "title": "Tứ Sát Trận (四煞阵) bảo vệ linh khoáng",
+      "chapters": [
+        266
+      ],
+      "body": "Tứ Sát Trận là trận phòng thủ mà đội thất phái dựa vào khi đối phương tới linh khoáng. Khi pháp khí bên ngoài chạm vào cấm chế, truyện mô tả ánh sáng bốn màu. Trận cho nhóm phòng thủ một điểm tựa dù nhân lực yếu hơn; không có dữ kiện cho rằng nó bất khả phá.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126744733822",
+        "text": "Nguyên văn chương 266"
+      },
+      "related": {
+        "href": "/nhan-vat/tuyen-nhac/",
+        "text": "Tuyên Nhạc"
+      }
+    },
+    {
+      "id": "thanh-duong-ma-hoa",
+      "title": "Thanh Dương ma hỏa (青阳魔火)",
+      "chapters": [
+        267
+      ],
+      "body": "Một nhóm người dùng cờ tập hợp lửa xanh. Các pháp khí và phép chống trả trong cảnh không ngăn được ma hỏa, vì vậy Lữ Thiên Mông thúc giục đồng đội về trận. Mốc này cho thấy uy lực của thuật trong một trận cụ thể chứ không định hạng tuyệt đối so với các loại linh hỏa khác.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126744832126",
+        "text": "Nguyên văn chương 267"
+      },
+      "related": {
+        "href": "/nhan-vat/lu-thien-mong/",
+        "text": "Lữ Thiên Mông"
+      }
+    },
+    {
+      "id": "tho-don-thuat",
+      "title": "Thổ Độn Thuật và lý do Hàn Lập tiếc vì chưa học",
+      "chapters": [
+        268
+      ],
+      "body": "Khi bị vùi dưới đất, Hàn Lập nghĩ nếu đã biết phép độn thổ thì việc di chuyển sẽ dễ dàng hơn. Anh đang thiếu khả năng này, nên phải dựa vào các khôi lỗi dạng thằn lằn để tìm đường. Đừng nhầm năng lực của khôi lỗi với việc chính Hàn Lập đã tu thành Thổ Độn Thuật.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126745012350",
+        "text": "Nguyên văn chương 268"
+      }
+    },
+    {
+      "id": "ham-dia-phu",
+      "title": "Hám Địa Phù (撼地符) là vật gì?",
+      "chapters": [
+        268
+      ],
+      "body": "Lời đối thoại giữa hai tu sĩ phía Ma đạo cho biết Liên Phi Hoa đã dùng một Hám Địa Phù, được người đi cùng gọi là phù lục trung cấp rất hiếm. Cảnh nối việc sử dụng phù này với biến cố đất đá dưới linh khoáng; đây là vật phẩm hư cấu, không phải hiện tượng địa chất có thực.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126745012350",
+        "text": "Nguyên văn chương 268"
+      }
+    },
+    {
+      "id": "nhat-nguyet-dai",
+      "title": "Nhật Nguyệt Đại (日月袋) của Lữ Thiên Mông",
+      "chapters": [
+        269
+      ],
+      "body": "Nhật Nguyệt Đại là chiếc túi mà Lữ Thiên Mông đã dùng để thu yêu thú. Trong hang, nó tạm thời hút nhện vào bên trong nhưng sau đó không nghe sự điều khiển thu về của chủ nhân như dự tính. Vì vậy, thu được vật bằng túi chưa đồng nghĩa đã khống chế hoàn toàn yêu thú.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126745094270",
+        "text": "Nguyên văn chương 269"
+      },
+      "related": {
+        "href": "/nhan-vat/lu-thien-mong/",
+        "text": "Hồ sơ Lữ Thiên Mông"
+      }
+    },
+    {
+      "id": "dai-na-di-lenh",
+      "title": "Đại Na Di Lệnh (大挪移令) được nhận ra thế nào?",
+      "chapters": [
+        271
+      ],
+      "body": "Hàn Lập tìm thấy lệnh bài xanh phát ánh sáng nhạt cạnh bộ hài cốt có năm màu. Anh chưa biết công dụng thật sự; thử truyền linh lực vào lệnh khiến linh lực bị hút nhanh nên lập tức dừng. Đây là mốc phát hiện và thử vật, không phải lúc đã dùng lệnh thành công.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126745258110",
+        "text": "Nguyên văn chương 271"
+      }
+    },
+    {
+      "id": "co-truyen-tong-tran",
+      "title": "Vì sao cổ truyền tống trận chưa thể sử dụng?",
+      "chapters": [
+        271
+      ],
+      "body": "Một góc trận được phát hiện trong hang đã hư hỏng. Hàn Lập không thử kích hoạt nó mà ghi lại hoa văn và bố cục vào ngọc giản để tìm người xem có thể sửa hay không. Đoạn chưa xác định đích đến; đừng nhầm phát hiện trận pháp với chuyến truyền tống về sau.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126745258110",
+        "text": "Nguyên văn chương 271"
       },
       "related": {
         "href": "/nhan-vat/han-lap/",
