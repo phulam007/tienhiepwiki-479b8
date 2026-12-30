@@ -13,7 +13,7 @@ tags: ["Theo nguyên tác"]
 moTa: "Nho sinh được Vương Thiền nhận ra bằng danh hiệu Bách Mật Vô Lậu trong cuộc bàn việc Yến gia."
 ---
 
-**Tiết lộ chương 257–257.** Tại nghị sự đường, Huyền Dạ đứng cùng Yến gia lão tổ. Ông là người nói thay gia tộc về khó khăn khi di dời toàn bộ tộc nhân. Vương Thiền gọi đúng danh hiệu khiến ông bất ngờ dù vẫn giữ thái độ bình tĩnh. Đoạn được kiểm chưa xác định tên thật ngoài danh hiệu hoặc cảnh giới.
+**Tiết lộ chương 257.** Tại nghị sự đường, Huyền Dạ đứng cùng Yến gia lão tổ. Ông là người nói thay gia tộc về khó khăn khi di dời toàn bộ tộc nhân. Vương Thiền gọi đúng danh hiệu khiến ông bất ngờ dù vẫn giữ thái độ bình tĩnh. Đoạn được kiểm chưa xác định tên thật ngoài danh hiệu hoặc cảnh giới.
 
 Đọc thêm: [Cẩm nang liên quan](/bo-truyen/pham-nhan-tu-tien/yen-gia-va-quy-linh-mon/).
 

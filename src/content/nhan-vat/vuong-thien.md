@@ -14,10 +14,10 @@ moTa: "Vương Thiền là thiếu chủ Quỷ Linh Môn, có mặt trong cuộc
 
 Vương Thiền là thiếu chủ Quỷ Linh Môn, có mặt trong cuộc bàn bạc với Yến gia cùng Yến Như Yên.
 
-Ở chương 257, hắn chủ động đề nghị trưởng bối họ Nghiêm gọi tên thay vì xưng thiếu chủ. Hai người còn xuất hiện cùng phe tại trận truyền tống ở chương 807.
+Ở chương 257, hắn đề nghị vị tiền bối Yến gia gọi thẳng tên Vương Thiền thay vì xưng thiếu chủ. Hai người còn xuất hiện cùng phe tại trận truyền tống ở chương 807.
 
 ## Nguồn đối chiếu
 
-- [Chương 257](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-257)
+- [Nguyên văn chương 257](https://www.webnovel.com/book/22305390000123802/95801122448980094)
 - [Chương 262](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-262)
 - [Chương 807](https://lite.wuxiaworld.com/novel/rmji/rmji-chapter-807)

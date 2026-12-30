@@ -1265,9 +1265,8 @@ export const earlyArcGuides: Guide[] = [
   "intro": "Trong biến động Thiên Nam, Hàn Lập bị cuốn vào việc giữ linh khoáng rồi gặp một hang sâu. Những vật phẩm và thuật pháp ở chặng này có vai trò riêng, từ hộ trận cho tới dấu tích thượng cổ.",
   "scope": "Tiết lộ các đoạn công khai chương 266–271 nguyên tác Vong Ngữ; không dựa trên hoạt hình.",
   "next": {
-    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-    "text": "Về cẩm nang",
-    "label": "return"
+    "href": "/bo-truyen/pham-nhan-tu-tien/kim-co-nguyen-va-chien-su/",
+    "text": "Kim Cổ Nguyên và chiến sự"
   },
   "sections": [
     {
@@ -1368,6 +1367,150 @@ export const earlyArcGuides: Guide[] = [
       "related": {
         "href": "/nhan-vat/han-lap/",
         "text": "Hàn Lập"
+      }
+    }
+  ]
+},
+
+{
+  "slug": "kim-co-nguyen-va-chien-su",
+  "title": "Kim Cổ Nguyên: chiến sự Ma đạo và linh thú của Hàn Lập",
+  "description": "Tra cứu Kim Cổ Nguyên, khống thần pháp trận, việc tích nguyên liệu và sức mạnh Trúc Cơ của Hàn Lập trong chiến sự.",
+  "intro": "Sau biến cố linh khoáng, Hàn Lập vừa tìm cơ hội nuôi linh thú, vừa phải thực hiện nhiệm vụ ở tiền tuyến. Các mục dưới đây phân biệt những cơ chế tu luyện và hoàn cảnh được xác nhận ở thời điểm này.",
+  "scope": "Tiết lộ nội dung phần công khai chương 272–274 nguyên tác Vong Ngữ, không dùng dị bản hoạt hình.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/te-van-tieu-va-sua-truyen-tong-tran/",
+    "text": "Tề Vân Tiêu và việc sửa cổ truyền tống trận"
+  },
+  "sections": [
+    {
+      "id": "kim-co-nguyen",
+      "title": "Kim Cổ Nguyên (金鼓原) nằm ở đâu?",
+      "chapters": [
+        272
+      ],
+      "body": "Địa danh này nằm ở vùng giáp Việt Quốc và Xa Kỵ Quốc, được xác định là chiến trường chính giữa thất phái và lục tông. Hàn Lập bị lưu lại đây sau nhiệm vụ hộ tống linh thạch. Không nên đồng nhất địa danh ấy với khu linh khoáng đã gặp biến cố trước đó.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126745323646",
+        "text": "Nguyên văn chương 272"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hàn Lập"
+      }
+    },
+    {
+      "id": "khong-than-phap-tran",
+      "title": "Khống thần pháp trận (控神法阵) dùng cho trứng yêu thú",
+      "chapters": [
+        272
+      ],
+      "body": "Trước khi ra chiến trường, Hàn Lập áp dụng một trận pháp để thiết lập liên hệ với hai trứng nhện. Đoạn này cho thấy linh tuyền có tác dụng hỗ trợ quá trình ấp, còn trận pháp hướng đến việc khống chế linh thú. Đây là hai chức năng khác nhau; trứng chưa nở trong cảnh này.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126745323646",
+        "text": "Nguyên văn chương 272"
+      }
+    },
+    {
+      "id": "linh-thach-va-dan-phuong",
+      "title": "Nguồn linh thạch để gom nguyên liệu cổ phương",
+      "chapters": [
+        273
+      ],
+      "body": "Nguyên liệu đan phương khiến Hàn Lập phải sử dụng phần lớn linh thạch đang có. Anh bổ sung tài lực bằng dược thảo, phần thưởng nhiệm vụ và chiến lợi phẩm đổi tại sở giao dịch. Các sở giao dịch trong trại của những môn phái khác cũng là đầu mối anh nhờ dò tìm đan phương.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126745913470",
+        "text": "Nguyên văn chương 273"
+      }
+    },
+    {
+      "id": "truc-co-trung-ky",
+      "title": "Hàn Lập ở tiểu cảnh giới nào sau một năm?",
+      "chapters": [
+        273
+      ],
+      "body": "Nguyên tác xác nhận anh ở Trúc Cơ trung kỳ và đã có chút danh tiếng trong nhóm tu sĩ cùng cảnh giới. Phù bảo và Đại Diễn Quyết giúp anh có cơ hội rút lui trước đối thủ Trúc Cơ hậu kỳ; điều này không đồng nghĩa anh đã đột phá Kết Đan hay thắng được mọi đối thủ.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801126745913470",
+        "text": "Nguyên văn chương 273"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hồ sơ Hàn Lập"
+      }
+    }
+  ]
+},
+{
+  "slug": "te-van-tieu-va-sua-truyen-tong-tran",
+  "title": "Tề Vân Tiêu, Tân Như Âm và việc sửa cổ truyền tống trận",
+  "description": "Tra cứu cuộc hẹn ở quán trà, ngọc bội xanh, linh thảo của Tân Như Âm và bản vẽ trận pháp.",
+  "intro": "Tìm được trận pháp cổ chưa giúp Hàn Lập rời Thiên Nam ngay. Tề Vân Tiêu và người bạn tinh thông trận pháp là đầu mối để anh giải quyết phần hư hỏng.",
+  "scope": "Tiết lộ các đoạn công khai chương 275–278 nguyên tác Vong Ngữ; chưa xác nhận trận đã sửa xong ở thời điểm này.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "tra-quan-va-linh-khi",
+      "title": "Quán trà có linh khí ở chương 275",
+      "chapters": [
+        275
+      ],
+      "body": "Hàn Lập nhận thấy hương trà tỏa linh khí nhẹ. Quán nhỏ nhưng đông khách, có quy định giới hạn lượng trà mỗi người được dùng một ngày. Chưởng quầy cũng là tu sĩ Luyện Khí khoảng tầng bốn; quán vì vậy không chỉ là bối cảnh sinh hoạt của người phàm.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801131041110142",
+        "text": "Nguyên văn chương 275"
+      }
+    },
+    {
+      "id": "ngoc-boi-tin-vat",
+      "title": "Ngọc bội xanh để tìm Tề Vân Tiêu",
+      "chapters": [
+        275
+      ],
+      "body": "Tín vật của khách họ Hàn giúp chưởng quầy nhận ra người mà Tề Vân Tiêu đã dặn đón tiếp. Ông dẫn đường tới gặp Tề. Ngọc bội trong cảnh này đóng vai trò nhận diện, không được mô tả là pháp bảo tấn công hay chìa khóa vận hành truyền tống trận.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801131041110142",
+        "text": "Nguyên văn chương 275"
+      },
+      "related": {
+        "href": "/nhan-vat/te-van-tieu/",
+        "text": "Tề Vân Tiêu"
+      }
+    },
+    {
+      "id": "linh-thao-tan-nhu-am",
+      "title": "Vì sao Tề Vân Tiêu vẫn cần linh thảo?",
+      "chapters": [
+        276
+      ],
+      "body": "Theo lời Tề Vân Tiêu, dược thảo nghìn năm Hàn Lập cung cấp trước đó đã giúp người bạn giữ được tính mạng, nhưng bệnh vẫn chưa khỏi. Tề muốn tìm thêm dược liệu nhiều năm tuổi và đề nghị đổi bằng trận khí. Hàn Lập đang cần sự hỗ trợ sửa trận nên không chỉ quan tâm đến giá trị các trận khí.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801131041159294",
+        "text": "Nguyên văn chương 276"
+      },
+      "related": {
+        "href": "/nhan-vat/tan-nhu-am/",
+        "text": "Tân Như Âm"
+      }
+    },
+    {
+      "id": "ban-ve-co-truyen-tong-tran",
+      "title": "Tân Như Âm nhận ra cổ truyền tống trận từ đâu?",
+      "chapters": [
+        278
+      ],
+      "body": "Hàn Lập không thể di chuyển nguyên vật nên đem bản sao hình dạng trận trong ngọc giản. Tân Như Âm xem và nhận ra đó là trận truyền tống cổ. Việc nhận dạng là bước đầu để đánh giá khả năng phục hồi, chưa chứng minh trận đã hoạt động trở lại.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801131041437821",
+        "text": "Nguyên văn chương 278"
+      },
+      "related": {
+        "href": "/nhan-vat/tan-nhu-am/",
+        "text": "Hồ sơ Tân Như Âm"
       }
     }
   ]
