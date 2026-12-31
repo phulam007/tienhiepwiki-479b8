@@ -1448,9 +1448,8 @@ export const earlyArcGuides: Guide[] = [
   "intro": "Tìm được trận pháp cổ chưa giúp Hàn Lập rời Thiên Nam ngay. Tề Vân Tiêu và người bạn tinh thông trận pháp là đầu mối để anh giải quyết phần hư hỏng.",
   "scope": "Tiết lộ các đoạn công khai chương 275–278 nguyên tác Vong Ngữ; chưa xác nhận trận đã sửa xong ở thời điểm này.",
   "next": {
-    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-    "text": "Về cẩm nang",
-    "label": "return"
+    "href": "/bo-truyen/pham-nhan-tu-tien/viet-kinh-va-hinh-vuong-phu/",
+    "text": "Việt Kinh và Hinh Vương phủ"
   },
   "sections": [
     {
@@ -1511,6 +1510,163 @@ export const earlyArcGuides: Guide[] = [
       "related": {
         "href": "/nhan-vat/tan-nhu-am/",
         "text": "Hồ sơ Tân Như Âm"
+      }
+    }
+  ]
+},
+{
+  "slug": "viet-kinh-va-hinh-vuong-phu",
+  "title": "Việt Kinh và Hinh Vương phủ: người phàm gặp tiên duyên",
+  "description": "Giải đáp Bình Nhi, thế lực Việt Quốc, Dẫn Khí Thuật, Hộ Tâm Hoàn và việc tuyển người có linh căn.",
+  "intro": "Việt Kinh là nơi Hàn Lập tiếp xúc với các gia tộc người phàm, nhưng những cuộc gặp gỡ ở đây cũng hé lộ ảnh hưởng của giới tu tiên.",
+  "scope": "Tiết lộ những đoạn xem công khai chương 282–289 nguyên tác Vong Ngữ; chỉ đối chiếu các thông tin đã xuất hiện.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/kiem-soat-than-thuc-va-hac-sat-tu-la-cong/",
+    "text": "Khống Thần Thuật, liễm khí và Hắc Sát Tu La Công"
+  },
+  "sections": [
+    {
+      "id": "binh-nhi-mac-phuong-vu",
+      "title": "Bình Nhi ở Tần phủ là ai?",
+      "chapters": [
+        282,
+        283
+      ],
+      "body": "Người được gọi là Bình Nhi tại Tần phủ được Hàn Lập nhận ra là Mặc Phượng Vũ. Đây là cách xưng hô trong nhà họ Tần, không phải căn cứ để lập thêm một nhân vật riêng. Câu chuyện nối lại duyên cũ giữa Hàn Lập và những người còn sống của Mặc gia.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801131041732732",
+        "text": "Nguyên văn chương 282"
+      },
+      "related": {
+        "href": "/nhan-vat/mac-phuong-vu/",
+        "text": "Mặc Phượng Vũ"
+      }
+    },
+    {
+      "id": "the-luc-viet-quoc",
+      "title": "Vì sao môn phái tu tiên có ảnh hưởng đến thế lực giang hồ?",
+      "chapters": [
+        283
+      ],
+      "body": "Hàn Lập đánh giá việc báo thù của Mặc Phượng Vũ trong bối cảnh các môn phái và gia tộc tu tiên nắm ảnh hưởng lớn ở Việt Quốc. Lam Châu thuộc phạm vi ảnh hưởng của Linh Thú Sơn. Việc Ngũ Sắc Môn có chỗ dựa tu tiên là suy xét của Hàn Lập, chưa phải lời xác nhận trực tiếp về quan hệ đó.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801131041847421",
+        "text": "Nguyên văn chương 283"
+      }
+    },
+    {
+      "id": "dan-khi-thuat",
+      "title": "Dẫn Khí Thuật (引气术) che giấu tu vi như thế nào?",
+      "chapters": [
+        284
+      ],
+      "body": "Tu sĩ Trúc Cơ có thể học thuật thu lại linh khí quanh thân. Hàn Lập dùng nó khi gặp những tu sĩ Luyện Khí trong tửu lâu, khiến người có tu vi thấp hơn khó phân biệt anh với phàm nhân. Không nên đồng nhất thuật này với bí quyết liễm khí vô danh mà anh học sau đó.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801131041912956",
+        "text": "Nguyên văn chương 284"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hàn Lập"
+      }
+    },
+    {
+      "id": "ho-tam-hoan",
+      "title": "Hộ Tâm Hoàn (护心丸) xuất hiện ở đâu?",
+      "chapters": [
+        287
+      ],
+      "body": "Một vị trưởng giả họ Hoa tặng Hàn Lập Hộ Tâm Hoàn vì nể tình Tần Ngôn. Tần Ngôn đánh giá đây là thuốc bí chế quý; trong mắt tu sĩ Trúc Cơ như Hàn Lập, nó vẫn là thuốc của người phàm. Chương này chưa công bố thành phần hay công hiệu chi tiết.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801135337207932",
+        "text": "Nguyên văn chương 287"
+      }
+    },
+    {
+      "id": "kiem-tra-linh-can",
+      "title": "Tiên duyên ở Hinh Vương phủ có nghĩa gì?",
+      "chapters": [
+        289
+      ],
+      "body": "Buổi gặp mặt không bảo đảm mọi người đều có thể học tiên thuật. Ngô tiên sư kiểm tra tư chất, sau đó xác nhận Đồng Cảnh có linh căn và có cơ hội học cùng tiểu Vương gia. Đây là ví dụ về điều kiện tư chất, chưa phải một lần đột phá cảnh giới.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801135337355388",
+        "text": "Nguyên văn chương 289"
+      },
+      "related": {
+        "href": "/nhan-vat/dong-canh/",
+        "text": "Đồng Cảnh"
+      }
+    }
+  ]
+},
+{
+  "slug": "kiem-soat-than-thuc-va-hac-sat-tu-la-cong",
+  "title": "Khống Thần Thuật, bí quyết liễm khí và Hắc Sát Tu La Công",
+  "description": "Tra cứu ba phương diện thần thức, che giấu linh khí, bí quyết nhà họ Tiêu và lời giới thiệu đến Bách Dược Viên.",
+  "intro": "Những sự việc tại Việt Kinh đặt Hàn Lập trước các thuật pháp có giới hạn khác nhau. Nguyên tác cho thấy tu vi cao không khiến mọi pháp thuật đều hữu ích.",
+  "scope": "Tiết lộ các đoạn xem công khai chương 293, 296–299 nguyên tác Vong Ngữ; chưa kết luận số phận các nhân vật ở chương sau.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "khong-than-thuat",
+      "title": "Khống Thần Thuật (控神术) khác Khống Thần pháp trận ở điểm nào?",
+      "chapters": [
+        293
+      ],
+      "body": "Trong thế giới hư cấu, Khống Thần Thuật chỉ có hiệu quả với phàm nhân và yêu cầu người sử dụng đã Trúc Cơ, có thần thức mạnh. Vì tiêu hao tâm thần và không tác dụng với tu sĩ, nó ít được học. Không phải trận pháp khống chế trứng yêu thú ở chương 272.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801135337683068",
+        "text": "Nguyên văn chương 293"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/kim-co-nguyen-va-chien-su/#khong-than-phap-tran",
+        "text": "Khống thần pháp trận ở chương 272"
+      }
+    },
+    {
+      "id": "bi-quyet-liem-khi",
+      "title": "Cuốn sách cổ nhà họ Tiêu và bí quyết liễm khí vô danh",
+      "chapters": [
+        296,
+        297
+      ],
+      "body": "Lão nhân nhà họ Tiêu đưa ra một cuốn sách cũ màu vàng, chất liệu bền, văn tự cổ mà Hàn Lập không nhận ra. Bí quyết liễm khí được truyền lại từ đó; chương 297 ghi nhận Hàn Lập bước đầu lĩnh hội sau một đêm. Chưa có tên công pháp được xác nhận.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801139632912508",
+        "text": "Nguyên văn chương 296"
+      }
+    },
+    {
+      "id": "thu-gioi-thieu-bach-duoc-vien",
+      "title": "Vì sao Hàn Lập gửi người tới Bách Dược Viên thay vì nhận đồ đệ?",
+      "chapters": [
+        297
+      ],
+      "body": "Hàn Lập không nhận cô gái nhà họ Tiêu làm đồ đệ. Anh trao tín vật và truyền âm phù để nàng tìm Mã tiền bối tại Bách Dược Viên, cùng hai pháp khí thượng phẩm. Đây là một lời giới thiệu, chưa thể coi là việc bái sư thành công.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801139633027196",
+        "text": "Nguyên văn chương 297"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hàn Lập"
+      }
+    },
+    {
+      "id": "hac-sat-tu-la-cong",
+      "title": "Hắc Sát Tu La Công (黑煞修罗功) có rủi ro gì?",
+      "chapters": [
+        299
+      ],
+      "body": "Ở đoạn xuất hiện người trẻ che mặt, nhân vật này nói mình gặp phản phệ khi tu luyện. Người lớn tuổi suy đoán nguyên nhân có thể là nóng vội. Đây là thông tin qua lời nhân vật, chưa đủ để kết luận toàn bộ cơ chế công pháp hoặc căn tính người luyện.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801139633191036",
+        "text": "Nguyên văn chương 299"
       }
     }
   ]
