@@ -1607,9 +1607,8 @@ export const earlyArcGuides: Guide[] = [
   "intro": "Những sự việc tại Việt Kinh đặt Hàn Lập trước các thuật pháp có giới hạn khác nhau. Nguyên tác cho thấy tu vi cao không khiến mọi pháp thuật đều hữu ích.",
   "scope": "Tiết lộ các đoạn xem công khai chương 293, 296–299 nguyên tác Vong Ngữ; chưa kết luận số phận các nhân vật ở chương sau.",
   "next": {
-    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-    "text": "Về cẩm nang",
-    "label": "return"
+    "href": "/bo-truyen/pham-nhan-tu-tien/mong-son-ngu-huu-va-huyet-chu/",
+    "text": "Mông Sơn Ngũ Hữu và Huyết Chú"
   },
   "sections": [
     {
@@ -1667,6 +1666,201 @@ export const earlyArcGuides: Guide[] = [
       "originalSource": {
         "href": "https://www.webnovel.com/book/22305390000123802/95801139633191036",
         "text": "Nguyên văn chương 299"
+      }
+    }
+  ]
+},
+{
+  "slug": "mong-son-ngu-huu-va-huyet-chu",
+  "title": "Mông Sơn Ngũ Hữu, Huyết Chú và lời hứa Trúc Cơ",
+  "description": "Tra cứu nhóm Mông Sơn, Huyết Chú, Thanh Âm Viện, Thiên Lôi Tử và lý do Hắc Sát Giáo thu hút người tu luyện.",
+  "intro": "Mông Sơn Ngũ Hữu là một nhóm kết nghĩa, không phải tên một môn phái. Những lựa chọn tại Việt Kinh cho thấy lời hứa tiến vào Trúc Cơ có thể tác động mạnh đến quan hệ giữa các tán tu.",
+  "scope": "Có tiết lộ phần công khai chương 300–305 nguyên tác Vong Ngữ; các danh xưng trong nhóm chưa phải tên đầy đủ.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/hac-phong-tran-va-phu-bao-ngoc-xich/",
+    "text": "Hắc Phong Trận và phù bảo ngọc xích"
+  },
+  "sections": [
+    {
+      "id": "mong-son-ngu-huu",
+      "title": "Mông Sơn Ngũ Hữu là nhóm nào?",
+      "chapters": [
+        300
+      ],
+      "body": "Năm người từng kết nghĩa tại Mông Sơn. Người thứ hai và người thứ ba còn là đạo lữ; sự an nguy của người thứ ba dẫn tới bất đồng trong nhóm. Chương 300 xác nhận mối quan hệ này qua đối thoại, nhưng chưa nêu đầy đủ họ tên từng người.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801139633256572",
+        "text": "Nguyên văn, vị trí chương 300"
+      }
+    },
+    {
+      "id": "huyet-chu",
+      "title": "Huyết Chú và điều kiện Hàn Lập đặt ra",
+      "chapters": [
+        301
+      ],
+      "body": "Huyết Chú là ràng buộc mà các tu sĩ Mông Sơn đang muốn thoát khỏi. Hàn Lập cho biết việc nghiên cứu nó không đồng nghĩa với cam kết giải chú; nếu giúp thành công, anh yêu cầu nhóm cung cấp thông tin và tạm thời phối hợp chống thế lực truy đuổi. Đây là điều kiện trao đổi, không phải quan hệ sư đồ.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801139633371260",
+        "text": "Nguyên văn, vị trí chương 301"
+      },
+      "related": {
+        "href": "/nhan-vat/han-lap/",
+        "text": "Hồ sơ Hàn Lập"
+      }
+    },
+    {
+      "id": "thanh-am-vien",
+      "title": "Thanh Âm Viện (清音院) nằm ở đâu?",
+      "chapters": [
+        302
+      ],
+      "body": "Thanh Âm Viện là một khu nhà trong Tần phủ, gần chỗ Hàn Lập ở. Tần Ngôn sắp xếp nơi này cho các vị khách Hàn Lập đưa về; chương 303 tiếp tục dùng tên ấy khi nhóm Mông Sơn tập trung. Không nhầm đây với một môn phái hay động phủ riêng.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801139633551484",
+        "text": "Nguyên văn, vị trí chương 302"
+      },
+      "related": {
+        "href": "/nhan-vat/tan-ngon/",
+        "text": "Hồ sơ Tần Ngôn"
+      }
+    },
+    {
+      "id": "thien-loi-tu",
+      "title": "Thiên Lôi Tử (天雷子) trong vụ Mông Sơn",
+      "chapters": [
+        304
+      ],
+      "body": "Người thứ năm đem một viên châu xanh ra để đe dọa những người còn lại và đòi rời đi. Tên Thiên Lôi Tử đã xuất hiện trong cuộc giao đấu với Phong Nhạc trước đó; ở đây nó là vật được các thành viên nhận ra, không phải tên một thuật pháp của Hắc Sát Giáo.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801139633649788",
+        "text": "Nguyên văn, vị trí chương 304"
+      },
+      "related": {
+        "href": "/nhan-vat/phong-nhac/",
+        "text": "Thiên Lôi Tử trong trận với Phong Nhạc"
+      }
+    },
+    {
+      "id": "loi-hua-truc-co",
+      "title": "Vì sao Hắc Sát Giáo thu hút tu sĩ Luyện Khí?",
+      "chapters": [
+        305
+      ],
+      "body": "Lời độc thoại của người thứ năm giải thích sức hấp dẫn của lời hứa Trúc Cơ: nàng tin giáo chủ có thể giúp người Luyện Khí vượt qua giới hạn tư chất, nếu lập đủ công. Đây là động cơ và nhận thức của nhân vật, không phải sự bảo đảm rằng mọi đệ tử đều có thể Trúc Cơ.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801143928699004",
+        "text": "Nguyên văn, vị trí chương 305"
+      }
+    }
+  ]
+},
+{
+  "slug": "hac-phong-tran-va-phu-bao-ngoc-xich",
+  "title": "Hắc Phong Trận, Hỏa Diễm Liên Hoàn Phi Xoa và phù bảo ngọc xích",
+  "description": "Tra cứu trận pháp Hắc Sát Giáo, pháp khí Hàn Lập sử dụng tại Việt Kinh, giới hạn hóa yêu và nhận định về giáo chủ.",
+  "intro": "Các đoạn giao đấu tại Việt Kinh cho thấy sự khác nhau giữa pháp khí, phù bảo, trận pháp và năng lực thần thức của tu sĩ. Hắc Sát Giáo cũng chưa bộc lộ hết thực lực ở thời điểm này.",
+  "scope": "Tiết lộ phần công khai chương 307–312; số chương dùng vị trí mục lục WebNovel, vì nhan đề chữ Hán tại vị trí 310–311 lệch số. Không suy diễn từ hoạt hình.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "hac-phong-tran",
+      "title": "Hắc Phong Trận (黑风阵) nhằm đối phó ai?",
+      "chapters": [
+        307
+      ],
+      "body": "Vị Huyết Thị đầu trọc nhận thấy Hàn Lập là tu sĩ Trúc Cơ trung kỳ, cao hơn mình một bậc. Hắn đề nghị dùng Hắc Phong Trận để tăng khả năng bắt đối phương. Chương này xác nhận tên và mục đích của trận, chưa đủ căn cứ để mô tả toàn bộ cấu tạo trận pháp.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801143928846460",
+        "text": "Nguyên văn, vị trí chương 307"
+      }
+    },
+    {
+      "id": "hoa-diem-lien-hoan-phi-xoa",
+      "title": "Hỏa Diễm Liên Hoàn Phi Xoa (火焰连环飞叉)",
+      "chapters": [
+        308
+      ],
+      "body": "Đây là một bộ ba pháp khí dạng xiên đỏ. Hàn Lập giữ lại chiến lợi phẩm từ cuộc gặp nhện máu vì bộ pháp khí này thuận tiện điều khiển chung. Trong lần xuất hiện tại Việt Kinh, ba chiếc phối hợp công kích một pháp khí cờ đen.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801143928944764",
+        "text": "Nguyên văn, vị trí chương 308"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/linh-khoang-va-co-truyen-tong-tran/",
+        "text": "Linh khoáng và cổ truyền tống trận"
+      }
+    },
+    {
+      "id": "dai-dien-dieu-khien-phap-khi",
+      "title": "Đại Diễn Quyết giúp điều khiển nhiều pháp khí ra sao?",
+      "chapters": [
+        308
+      ],
+      "body": "Khác với công dụng điều khiển khôi lỗi đã được giới thiệu trước đó, đoạn này trực tiếp minh họa lợi ích của thần thức khi ngự đồng thời nhiều pháp khí. Hàn Lập có thể điều phối các bộ pháp khí khác nhau mà không rối loạn. Không nên biến số lượng trong một cảnh thành giới hạn tối đa của công pháp.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801143928944764",
+        "text": "Nguyên văn, vị trí chương 308"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/dai-dien-quyet-va-khoi-loi/",
+        "text": "Đại Diễn Quyết và khôi lỗi"
+      }
+    },
+    {
+      "id": "phu-bao-ngoc-xich",
+      "title": "Phù bảo ngọc xích và tốc độ kích hoạt",
+      "chapters": [
+        310
+      ],
+      "body": "Lá phù màu xanh hóa thành một thước ngọc nhỏ rồi phân hóa thành nhiều hình thước tương tự. Nguyên văn so sánh việc kích hoạt phù bảo ở Trúc Cơ trung kỳ nhanh hơn thời Luyện Khí. Chưa xác nhận tên riêng của phù bảo này; ngọc xích là cách gọi theo hình dạng.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801143929124988",
+        "text": "Nguyên văn, vị trí chương 310"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/phu-bao-va-thanh-giao-ky/",
+        "text": "Phân biệt phù bảo và pháp khí"
+      }
+    },
+    {
+      "id": "bach-lan-thuan",
+      "title": "Bạch Lân Thuẫn (白磷盾) có chống nổi yêu hóa không?",
+      "chapters": [
+        310
+      ],
+      "body": "Nhóm Mông Sơn dùng thuẫn để phòng thủ trước vị Huyết Thị đã yêu hóa. Tại thời điểm pháp lực của nhóm cạn dần, thuẫn bị đánh bật. Điều này cho thấy hiệu quả của vật phòng ngự còn phụ thuộc người vận dụng; không đủ để xếp hạng tuyệt đối so với tất cả pháp bảo khác.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801143929124988",
+        "text": "Nguyên văn, vị trí chương 310"
+      }
+    },
+    {
+      "id": "hoa-yeu-thuat",
+      "title": "Hóa Yêu Thuật (化妖术) có tiêu hao nguyên khí?",
+      "chapters": [
+        312
+      ],
+      "body": "Người tự xưng Thiết La báo cáo với giáo chủ rằng mình đã sử dụng Hóa Yêu Thuật và bị hao tổn nguyên khí. Đây là lời xác nhận trực tiếp về cái giá phải chịu của người thi triển. Chưa thể suy ra thời gian duy trì hoặc kết luận mọi người của Hắc Sát Giáo đều có khả năng ấy.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801143929321596",
+        "text": "Nguyên văn, vị trí chương 312"
+      }
+    },
+    {
+      "id": "tu-vi-giao-chu",
+      "title": "Hắc Sát giáo chủ đã Kết Đan chưa?",
+      "chapters": [
+        311
+      ],
+      "body": "Trong cuộc bàn bạc, người đứng đầu nhóm Mông Sơn nói còn chưa biết tu vi thật của giáo chủ. Hàn Lập nhận định đối thủ nhiều nhất là Trúc Cơ hậu kỳ, không phải Kết Đan. Cần phân biệt nhận định của Hàn Lập ở thời điểm này với xác nhận khách quan về cảnh giới ở các chương sau.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801143929206908",
+        "text": "Nguyên văn, vị trí chương 311"
       }
     }
   ]
