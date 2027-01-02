@@ -1762,10 +1762,9 @@ export const earlyArcGuides: Guide[] = [
   "intro": "Các đoạn giao đấu tại Việt Kinh cho thấy sự khác nhau giữa pháp khí, phù bảo, trận pháp và năng lực thần thức của tu sĩ. Hắc Sát Giáo cũng chưa bộc lộ hết thực lực ở thời điểm này.",
   "scope": "Tiết lộ phần công khai chương 307–312; số chương dùng vị trí mục lục WebNovel, vì nhan đề chữ Hán tại vị trí 310–311 lệch số. Không suy diễn từ hoạt hình.",
   "next": {
-    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
-    "text": "Về cẩm nang",
-    "label": "return"
-  },
+  "href": "/bo-truyen/pham-nhan-tu-tien/tu-quang-cau-va-cu-kiem-thuat/",
+  "text": "Tử Quang Cầu, Cự Kiếm Thuật và chân bảo ở Việt Kinh"
+},
   "sections": [
     {
       "id": "hac-phong-tran",
@@ -1861,6 +1860,193 @@ export const earlyArcGuides: Guide[] = [
       "originalSource": {
         "href": "https://www.webnovel.com/book/22305390000123802/95801143929206908",
         "text": "Nguyên văn, vị trí chương 311"
+      }
+    }
+  ]
+},
+{
+  "slug": "tu-quang-cau-va-cu-kiem-thuat",
+  "title": "Tử Quang Cầu, Cự Kiếm Thuật và chân bảo ở Việt Kinh",
+  "description": "Phân biệt pháp khí quan sát trận pháp, giới hạn ngự khí ở Trúc Cơ trung kỳ, phù bảo, chân bảo và Hóa Yêu tại Việt Kinh.",
+  "intro": "Tại hoàng cung, những công cụ tu tiên tưởng như quen thuộc lại bộc lộ giới hạn rất khác nhau. Các đoạn nguyên tác giúp phân biệt quan sát linh khí, điều khiển pháp khí và công dụng của chân bảo.",
+  "scope": "Có tiết lộ phần công khai chương 315–324. Không lấy tình tiết từ hoạt hình.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/viet-hoang-va-huyet-ngung-ngu-hanh-dan/",
+    "text": "Việt Hoàng và Huyết Ngưng Ngũ Hành Đan"
+  },
+  "sections": [
+    {
+      "id": "tran-phap-du-phong",
+      "title": "Điên Đảo Ngũ Hành Trận được dùng làm đường lui như thế nào?",
+      "chapters": [
+        315
+      ],
+      "body": "Trước khi cùng đồng môn vào hoàng cung, Hàn Lập bí mật chuẩn bị trận kỳ và trận bàn của bộ Điên Đảo Ngũ Hành Trận cải tiến do Tề Vân Tiêu tặng. Trận là phương án bảo hiểm riêng của anh trong trường hợp đánh giá sai thực lực Hắc Sát Giáo. Đó là lần sử dụng bộ trận khí đã có, không phải một trận pháp mới được sáng tạo ở Việt Kinh.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801143929534588",
+        "text": "Nguyên văn, chương 315"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/te-van-tieu-va-sua-truyen-tong-tran/",
+        "text": "Tề Vân Tiêu và nguồn gốc trận khí"
+      }
+    },
+    {
+      "id": "tu-quang-cau",
+      "title": "Tử Quang Cầu (紫光球) quan sát được gì?",
+      "chapters": [
+        318
+      ],
+      "body": "Hàn Lập đưa quả cầu cho Lưu Tĩnh để vị sư huynh tự quan sát một phương vị có dao động linh khí khác thường. Lưu Tĩnh nhận ra linh khí ở đó thưa hơn vùng lân cận. Cảnh này cho thấy công dụng hỗ trợ khảo sát trận pháp; không có căn cứ để xem quả cầu như một thần vật nhìn thấu tất cả cấm chế.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801148207986822",
+        "text": "Nguyên văn, chương 318"
+      }
+    },
+    {
+      "id": "gioi-han-ngu-khi",
+      "title": "Hàn Lập điều khiển được bao nhiêu pháp khí ở Trúc Cơ trung kỳ?",
+      "chapters": [
+        319
+      ],
+      "body": "Nguyên tác phân biệt lượng món hình thể và số pháp khí thực tế phải vận dụng: nhiều bộ đồng nhất được điều khiển chung nên tiêu hao tương ứng khoảng ba pháp khí. Với các pháp khí đỉnh giai riêng biệt, pháp lực lúc ấy chỉ đủ cho khoảng năm món, dù thần thức mạnh. Đây là giới hạn tại cảnh này, không cố định cho các cảnh giới sau.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801148208068742",
+        "text": "Nguyên văn, chương 319"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/dai-dien-quyet-va-khoi-loi/",
+        "text": "Đại Diễn Quyết và phân thần"
+      }
+    },
+    {
+      "id": "cu-kiem-thuat",
+      "title": "Cự Kiếm Thuật (巨剑术) trong lần đối đầu Thanh Văn",
+      "chapters": [
+        319
+      ],
+      "body": "Các pháp khí đang được Hàn Lập ngự hợp về một chỗ và sinh ra một quang kiếm lớn có ba sắc vàng, đen, đỏ. Đây là hiệu ứng hợp lực của những pháp khí trong cảnh, không phải tên riêng của một thanh kiếm vật chất mà Hàn Lập sở hữu.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801148208068742",
+        "text": "Nguyên văn, chương 319"
+      }
+    },
+    {
+      "id": "chan-bao-va-phu-bao",
+      "title": "Chân bảo khác phù bảo ở thời gian kích hoạt ra sao?",
+      "chapters": [
+        323
+      ],
+      "body": "Lời kể xác nhận chân bảo khó kích hoạt hơn phù bảo thông thường. Lưu Tĩnh cần đồng môn bảo vệ và dùng pháp khí phòng hộ trước khi ngồi truyền pháp lực vào lá phù có hình hỏa điểu. Điều này giải thích tại sao sức mạnh của một vật không đồng nghĩa với khả năng dùng ngay trong mọi tình huống.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801148208445574",
+        "text": "Nguyên văn, chương 323"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/phu-bao-va-thanh-giao-ky/",
+        "text": "Phân biệt phù bảo và pháp khí"
+      }
+    },
+    {
+      "id": "hoa-dieu-chan-bao",
+      "title": "Hỏa điểu chân bảo biểu hiện sức mạnh pháp bảo Kết Đan thế nào?",
+      "chapters": [
+        324
+      ],
+      "body": "Ngọn lửa của pháp bảo dưới hình thái chim lửa vượt xa hỏa diễm bình thường trong cảnh, tiêu diệt các huyết thị còn đang biến đổi. Phản ứng kinh ngạc của Hàn Lập nối kết biểu hiện ấy với uy lực pháp bảo của tu sĩ Kết Đan, nhưng không có thước đo để suy ra cấp độ cụ thể của mọi chân bảo.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801148208511110",
+        "text": "Nguyên văn, chương 324"
+      }
+    }
+  ]
+},
+{
+  "slug": "viet-hoang-va-huyet-ngung-ngu-hanh-dan",
+  "title": "Việt Hoàng, Huyết Luyện Thần Quang và Huyết Ngưng Ngũ Hành Đan",
+  "description": "Tra cứu cảnh giới Việt Hoàng, đặc tính huyết quang, Ô Long Đoạt, khả năng trận khí và nguồn gốc các đan của Hắc Sát Giáo.",
+  "intro": "Những gì Hàn Lập phát hiện ở cuối cuộc đối đầu tại Việt Kinh làm sáng tỏ nhiều bí ẩn của Hắc Sát Giáo. Cần phân biệt quan sát ban đầu với lời giải trong ngọc giản thu được sau đó.",
+  "scope": "Tiết lộ phần công khai chương 325–330; chỉ mô tả tính chất được nguyên tác xác nhận ở chặng này.",
+  "next": {
+    "href": "/bo-truyen/pham-nhan-tu-tien/#cam-nang",
+    "text": "Về cẩm nang",
+    "label": "return"
+  },
+  "sections": [
+    {
+      "id": "tu-vi-viet-hoang",
+      "title": "Việt Hoàng có tu vi gì khi lộ thân phận?",
+      "chapters": [
+        325
+      ],
+      "body": "Ban đầu các tu sĩ Hoàng Phong Cốc không nhận ra pháp lực của Việt Hoàng. Khi ông ta ra tay, Hàn Lập nhận biết dao động pháp lực ở mức Trúc Cơ hậu kỳ. Cách che giấu tu vi chưa được xác định tại đoạn này; không nên đồng nhất nó với khẩu quyết liễm khí của Hàn Lập.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801148208576645",
+        "text": "Nguyên văn, chương 325"
+      }
+    },
+    {
+      "id": "huyet-quang-va-o-long-doat",
+      "title": "Huyết quang làm pháp khí mất linh tính thế nào?",
+      "chapters": [
+        326
+      ],
+      "body": "Những món pháp khí thông thường của đồng môn bị giữ trong huyết quang và không còn hoạt động như trước. Hàn Lập nhận định hộ thể ma quang có khả năng làm ô uế pháp khí, còn bộ Ô Long Đoạt của mình không sợ hiệu ứng này. Nhận định gắn với các vật xuất hiện trong cảnh, không chứng minh mọi pháp bảo đều miễn nhiễm.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801152503642245",
+        "text": "Nguyên văn, chương 326"
+      }
+    },
+    {
+      "id": "dich-chuyen-tran-phap",
+      "title": "Điên Đảo Ngũ Hành Trận có tác dụng dịch chuyển không?",
+      "chapters": [
+        329
+      ],
+      "body": "Việt Hoàng tưởng mình đã xuyên qua màn sáng và tới được chỗ Hàn Lập, nhưng ngay sau đó lại thấy bản thân nằm ở vị trí trên không trước đó. Nguyên tác mô tả sự dịch chuyển vị trí trong trận. Hiện tượng ấy bổ sung cho khả năng phòng hộ được thể hiện ở chương 327, chứ không chứng minh bộ trận có thể truyền tống tùy ý ra ngoài phạm vi.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801152503920773",
+        "text": "Nguyên văn, chương 329"
+      }
+    },
+    {
+      "id": "huyen-am-kinh",
+      "title": "Huyền Âm Kinh (玄阴经) liên quan gì tới Hắc Sát Giáo?",
+      "chapters": [
+        330
+      ],
+      "body": "Trong ngọc giản, Hàn Lập phát hiện nhiều pháp quyết của giáo phái đều nhắc đến Huyền Âm Kinh, nên anh nghi chúng cùng bắt nguồn từ đó. Anh chưa tìm thấy nguyên bộ kinh trong ngọc giản. Vì vậy không thể nói anh đã sở hữu hoặc tu luyện hoàn chỉnh Huyền Âm Kinh từ thời điểm này.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801152503986309",
+        "text": "Nguyên văn, chương 330"
+      }
+    },
+    {
+      "id": "cong-phap-hac-sat-giao",
+      "title": "Sát Yêu Quyết và Huyết Luyện Thần Quang thuộc về ai?",
+      "chapters": [
+        330
+      ],
+      "body": "Ngọc giản phân biệt ba pháp môn: Hắc Sát Tu La Công của tiểu Vương gia, Sát Yêu Quyết (煞妖决) của bốn Huyết Thị và Huyết Luyện Thần Quang (血炼神光) của Việt Hoàng. Chúng có liên hệ được gợi ý với Huyền Âm Kinh, nhưng không phải ba tên gọi thay thế của cùng một công pháp.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801152503986309",
+        "text": "Nguyên văn, chương 330"
+      },
+      "related": {
+        "href": "/bo-truyen/pham-nhan-tu-tien/kiem-soat-than-thuc-va-hac-sat-tu-la-cong/",
+        "text": "Hắc Sát Tu La Công"
+      }
+    },
+    {
+      "id": "huyet-ngung-ngu-hanh-dan",
+      "title": "Huyết Ngưng Ngũ Hành Đan (血凝五行丹) là gì?",
+      "chapters": [
+        330
+      ],
+      "body": "Năm viên đan mà Hàn Lập thu được chứa linh lực lớn. Theo ngọc giản, loại đan này được hình thành trong cơ thể người tu Sát Yêu Quyết, tương tự nội đan yêu thú; nó liên quan đến việc hóa yêu và Trúc Cơ không qua Trúc Cơ Đan của bốn Huyết Thị. Hàn Lập mới tìm hiểu công dụng ở đây, nên chưa thể kết luận nó bảo đảm Kết Đan.",
+      "originalSource": {
+        "href": "https://www.webnovel.com/book/22305390000123802/95801152503986309",
+        "text": "Nguyên văn, chương 330"
       }
     }
   ]
